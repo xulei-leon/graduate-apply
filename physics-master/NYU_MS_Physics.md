@@ -288,3 +288,51 @@ GSAS Physics、FAQ和中央ARC恢复可读。ARC明确Spring／Summer／Fall 202
 - https://apply.gsas.nyu.edu/apply
 
 逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261113.md)。
+
+## 2027申请启动复核（2026-11-18）
+
+MS bulletin及公开申请入口可读，没有准确启动日；GSAS Physics、FAQ、中央ARC初次及重试均HTTP 403。本次未重现上轮校级Spring／Summer／Fall 2027已开放正文，不撤销既有证据；准确开放日及Physics MS学期选项仍待核。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-18**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://bulletins.nyu.edu/graduate/arts-science/programs/physics-ms/
+- https://gsas.nyu.edu/admissions/arc/programs/physics.html
+- https://as.nyu.edu/nyu-as/as/departments/physics/programs/graduate/physics-graduate-admissions-faq.html
+- https://gsas.nyu.edu/admissions/arc.html
+- https://apply.gsas.nyu.edu/apply
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261118.md)。
+
+## 2027申请启动复核（2026-11-20）
+
+MS bulletin及公开申请入口可读，没有准确启动日；GSAS Physics、FAQ、中央ARC初次及重试均HTTP 403。本次未重现上轮校级Spring／Summer／Fall 2027已开放正文，不撤销既有证据；准确开放日及Physics MS学期选项仍待核。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-20**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://bulletins.nyu.edu/graduate/arts-science/programs/physics-ms/
+- https://gsas.nyu.edu/admissions/arc/programs/physics.html
+- https://as.nyu.edu/nyu-as/as/departments/physics/programs/graduate/physics-graduate-admissions-faq.html
+- https://gsas.nyu.edu/admissions/arc.html
+- https://apply.gsas.nyu.edu/apply
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261120.md)。
+
+## 2027申请启动复核（2026-11-24）
+
+GSAS Physics、FAQ及中央ARC本次恢复可读。ARC明确Spring／Summer／Fall 2027校级申请已开放，但没有准确开放日；Physics MS学期可选状态仍未核实。Physics页更新October 2026，FAQ仍写Fall 2026；保留待核，不把本次访问日当启动日。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-24**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://bulletins.nyu.edu/graduate/arts-science/programs/physics-ms/
+- https://gsas.nyu.edu/admissions/arc/programs/physics.html
+- https://as.nyu.edu/nyu-as/as/departments/physics/programs/graduate/physics-graduate-admissions-faq.html
+- https://gsas.nyu.edu/admissions/arc.html
+- https://apply.gsas.nyu.edu/apply
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261124.md)。

@@ -1,5 +1,7 @@
 # 重点物理硕士推荐信使用方案｜2027 入学
 
+> **当前复盘（2026-12-11）：** [本周期限与执行缺项](../weekly-reviews/2026-12-11.md)。物理39校／19优先／8冲刺，DS62份／0 Verified；未见本周新增执行回执。当前重点为Toronto今日年度节点、McGill／EPFL12-15申请，以及UBC实际材料状态。EPFL推荐为申请截止后一周，具体以确认邮件为准；Queen’s明确B+／75–79%／GPA3.3，先核本人资格。UBC当前页未配置日期，与11-30留存证据不同，不据此判断延期。博士继续暂停。
+
 > 科研描述更新：2026-11-02。Higgs 采用[当前在研项目口径](../README.md#higgs-research-update-20261102)；原报告与招生／论文来源核查日期保留，本次未重新核查外部来源。
 
 **更新：2026-11-13，按11-08提交同步Brown替换NYU的重点冲刺安排。** [Overview](Physics_Masters_Overview.md)与[PDF](Physics_Masters_Overview.pdf)现为39所已选、19所重点申请，其中 **8所红色加粗重点冲刺**。本方案按用户指定优先级安排推荐；排期参考[时间表](Physics_Masters_Timeline.md)，招生要求见[本日HTTPS来源记录](audit/recommendation-source-audit-20261009.md)。仅预留额度，尚未发送邀请、提交申请或支付费用。
@@ -132,3 +134,8 @@ Brown来源（本轮直接HTTPS均200）：
 - https://physics.brown.edu/academics/graduate/masters-degree-program
 
 [本周复盘](../weekly-reviews/2026-11-13.md)记录来源冲突与执行优先级。旧10月说明保留原日期，本次只同步已存在的学校优先级决定及日期冲突，不证明所有招生字段重新核验。
+
+
+## 逐校执行复核（2026-11-30）
+
+[当前周报](../weekly-reviews/2026-11-30.md)。额度分配不变，仍未见新增邀请／submitted／received台账。UBC当前PS已于10-19明确Physics MSc，旧Astronomy咨询稿是不同目标记录；不得仅因导师研究天文而改PS学位。11-30分别读取Physics和Astronomy官方页，两者均12-01申请、12-15成绩单、12-31推荐；实际所选学位及真实推荐状态仍按portal记录。ETH既有11-30北京时间18:59节点已过，本轮404未重新核实；McGill／EPFL12-01是内部准备目标。请将已过内部目标落到真实状态，不沿用11月计划推定材料到齐。其他推荐数量、资格与额度边界保留原记录。

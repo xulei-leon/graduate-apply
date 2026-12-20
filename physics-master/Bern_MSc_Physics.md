@@ -250,3 +250,45 @@ Physics、国际Master及秋季日期页可读；只说每年01-01起处理秋�
 - https://www.unibe.ch/studium/daten/studierende/herbst/index_ger.html
 
 逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261113.md)。
+
+## 2027申请启动复核（2026-11-18）
+
+Physics、国际Master及秋季日期页可读；只说每年01-01起处理秋季申请，未明确2027准确开放日。处理起点不当作开窗，本次不改动在线／纸质材料截止。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-18**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.philnat.unibe.ch/studium/studienprogramme/master_physik/index_ger.html
+- https://www.unibe.ch/studium/studienangebote/master/bewerbung/international/index_ger.html
+- https://www.unibe.ch/studium/daten/studierende/herbst/index_ger.html
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261118.md)。
+
+## 2027申请启动复核（2026-11-20）
+
+Physics、国际Master及秋季日期页可读；只说每年01-01起处理秋季申请，未明确2027准确开放日。处理起点不当作开窗，本次不改动在线／纸质材料截止。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-20**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.philnat.unibe.ch/studium/studienprogramme/master_physik/index_ger.html
+- https://www.unibe.ch/studium/studienangebote/master/bewerbung/international/index_ger.html
+- https://www.unibe.ch/studium/daten/studierende/herbst/index_ger.html
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261120.md)。
+
+## 2027申请启动复核（2026-11-24）
+
+Physics、国际Master及秋季日期页可读；只说每年01-01起处理秋季申请，未明确2027准确开放日。处理起点不当作开窗，本次不改动在线／纸质材料截止。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-24**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.philnat.unibe.ch/studium/studienprogramme/master_physik/index_ger.html
+- https://www.unibe.ch/studium/studienangebote/master/bewerbung/international/index_ger.html
+- https://www.unibe.ch/studium/daten/studierende/herbst/index_ger.html
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261124.md)。

@@ -134,3 +134,11 @@ S4. **Financial support**：https://www.physics.utoronto.ca/graduate/prospective
 - https://www.physics.utoronto.ca/graduate/graduate-courses/
 
 **本字段Last-verified／last-attempted：2026-10-05；其他字段核查日期不变。**
+
+## 字段复核（2026-12-11）
+
+院系正文200，12-11为全部材料与2封推荐截止（不允许多于2封）；本页未明确年份、时刻或时区。今日须核实际Fall2027系统，不沿用旧23:59为本轮已核事实。 整份档案状态及其他字段不因本次抽查提高。
+
+官方来源：https://www.physics.utoronto.ca/graduate/prospective-students/graduate-admissions-department-physics/application-information/
+
+[本周复盘](../application/weekly-reviews/2026-12-11.md)。Last-verified（仅上述字段）：2026-12-11。

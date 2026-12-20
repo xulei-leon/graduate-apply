@@ -283,3 +283,51 @@ March及July 2027启动日仍待核。项目、entry requirements及how-to-apply
 - https://study.unimelb.edu.au/find/courses/graduate/master-of-science-physics/how-to-apply/#key-application-dates
 
 逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261113.md)。
+
+## 2027申请启动复核（2026-11-18）
+
+March／July 2027准确启动日未核实。项目、entry requirements及how-to-apply初次与重试均HTTP 403；原handbook URL初次404、重试200但为Pardon Our Interruption机器人拒绝页。保留2026-10-11用户提供官网原文的截止依据，不据访问失败撤销原证据。
+
+适用入学计划：**2027年March／July入学**；本字段最后核实／访问尝试：**2026-11-18**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://study.unimelb.edu.au/find/courses/graduate/master-of-science-physics/
+- https://study.unimelb.edu.au/find/courses/graduate/master-of-science-physics/entry-requirements/
+- https://handbook.unimelb.edu.au/2026/courses/mc-sci-phy
+- https://handbook.unimelb.edu.au/2027/courses/mc-sci-phy
+- https://study.unimelb.edu.au/find/courses/graduate/master-of-science-physics/how-to-apply/#key-application-dates
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261118.md)。
+
+## 2027申请启动复核（2026-11-20）
+
+March／July 2027准确启动日未核实。项目、entry requirements及how-to-apply初次与重试均HTTP 403；原handbook URL初次404、重试200但为Pardon Our Interruption机器人拒绝页。保留2026-10-11用户提供官网原文的截止依据，不据访问失败撤销原证据。
+
+适用入学计划：**2027年March／July入学**；本字段最后核实／访问尝试：**2026-11-20**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://study.unimelb.edu.au/find/courses/graduate/master-of-science-physics/
+- https://study.unimelb.edu.au/find/courses/graduate/master-of-science-physics/entry-requirements/
+- https://handbook.unimelb.edu.au/2026/courses/mc-sci-phy
+- https://handbook.unimelb.edu.au/2027/courses/mc-sci-phy
+- https://study.unimelb.edu.au/find/courses/graduate/master-of-science-physics/how-to-apply/#key-application-dates
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261120.md)。
+
+## 2027申请启动复核（2026-11-24）
+
+March／July 2027准确启动日未核实。项目、entry requirements及how-to-apply初次与重试均HTTP 403；2026／2027 handbook返回HTTP 200但正文为Incapsula拒绝页。保留2026-10-11用户提供官网原文的截止依据，不据访问失败撤销原证据。
+
+适用入学计划：**2027年March／July入学**；本字段最后核实／访问尝试：**2026-11-24**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://study.unimelb.edu.au/find/courses/graduate/master-of-science-physics/
+- https://study.unimelb.edu.au/find/courses/graduate/master-of-science-physics/entry-requirements/
+- https://handbook.unimelb.edu.au/2026/courses/mc-sci-phy
+- https://handbook.unimelb.edu.au/2027/courses/mc-sci-phy
+- https://study.unimelb.edu.au/find/courses/graduate/master-of-science-physics/how-to-apply/#key-application-dates
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261124.md)。

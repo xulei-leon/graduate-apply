@@ -261,3 +261,57 @@ S4. **Canada EEF 2027 calendar**：https://www.canada.campusfrance.org/fr/candid
 - https://u-paris.fr/candidature-via-ecandidat/
 
 逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261113.md)。
+
+## 2027申请启动复核（2026-11-18）
+
+联合PPM目录及中央申请说明可读，没有2027项目准确开放日；联合项目专属页仍TLS／HTTPS失败。与Sorbonne同步保留2026年10月底计划／具体日待定；只计一次申请，不套用EEF通用日期。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-18**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/physique-fondamentale-et-applications-K2VO0C50/master-physique-fondamentale-et-applications-m1-parcours-paris-physics-master-JS1XR1EO.html
+- https://u-paris.fr/candidater-a-universite-paris-cite/
+- https://www.canada.campusfrance.org/fr/candidature-eef
+- https://sciences.sorbonne-universite.fr/en/masters/master-fundamental-physics-and-applications/m1-first-year-master
+- https://master.physique.sorbonne-universite.fr/fr/candidatures-inscription.html
+- https://www.parisphysicsmaster.com/
+- https://u-paris.fr/candidature-via-ecandidat/
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261118.md)。
+
+## 2027申请启动复核（2026-11-20）
+
+联合PPM目录及中央申请说明可读，没有2027项目准确开放日；联合项目专属页仍TLS／HTTPS失败。与Sorbonne同步保留2026年10月底计划／具体日待定；只计一次申请，不套用EEF通用日期。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-20**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/physique-fondamentale-et-applications-K2VO0C50/master-physique-fondamentale-et-applications-m1-parcours-paris-physics-master-JS1XR1EO.html
+- https://u-paris.fr/candidater-a-universite-paris-cite/
+- https://www.canada.campusfrance.org/fr/candidature-eef
+- https://sciences.sorbonne-universite.fr/en/masters/master-fundamental-physics-and-applications/m1-first-year-master
+- https://master.physique.sorbonne-universite.fr/fr/candidatures-inscription.html
+- https://www.parisphysicsmaster.com/
+- https://u-paris.fr/candidature-via-ecandidat/
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261120.md)。
+
+## 2027申请启动复核（2026-11-24）
+
+联合PPM目录及中央申请说明可读，没有2027项目准确开放日；联合项目专属页仍TLS／HTTPS失败。与Sorbonne同步保留2026年10月底计划／具体日待定；只计一次申请，不套用EEF通用日期。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-24**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/physique-fondamentale-et-applications-K2VO0C50/master-physique-fondamentale-et-applications-m1-parcours-paris-physics-master-JS1XR1EO.html
+- https://u-paris.fr/candidater-a-universite-paris-cite/
+- https://www.canada.campusfrance.org/fr/candidature-eef
+- https://sciences.sorbonne-universite.fr/en/masters/master-fundamental-physics-and-applications/m1-first-year-master
+- https://master.physique.sorbonne-universite.fr/fr/candidatures-inscription.html
+- https://www.parisphysicsmaster.com/
+- https://u-paris.fr/candidature-via-ecandidat/
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261124.md)。

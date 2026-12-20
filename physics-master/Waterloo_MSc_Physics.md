@@ -216,3 +216,53 @@ Thesis MSc、院系申请及校级流程可读；September入学仍只列年度0
 - https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply
 
 逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261113.md)。
+
+## 2027申请启动复核（2026-11-18）
+
+Thesis MSc、院系及校级流程可读；September入学仍列年度01-09截止与提前申请建议，未见2027准确启动日。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-18**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://uwaterloo.ca/physics-astronomy/graduate-studies/msc-programs
+- https://uwaterloo.ca/physics-astronomy/graduate-studies/how-apply
+- https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261118.md)。
+
+## 2027申请启动复核（2026-11-20）
+
+Thesis MSc、院系及校级流程可读；September入学仍列年度01-09截止与提前申请建议，未见2027准确启动日。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-20**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://uwaterloo.ca/physics-astronomy/graduate-studies/msc-programs
+- https://uwaterloo.ca/physics-astronomy/graduate-studies/how-apply
+- https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261120.md)。
+
+## 2027申请启动复核（2026-11-24）
+
+Thesis MSc、院系及校级流程可读；September入学仍列年度01-09截止与提前申请建议，未见2027准确启动日。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-24**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://uwaterloo.ca/physics-astronomy/graduate-studies/msc-programs
+- https://uwaterloo.ca/physics-astronomy/graduate-studies/how-apply
+- https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261124.md)。
+
+## 字段复核（2026-12-11）
+
+院系正文200：September年度01-09，建议预留约2周完成材料和推荐；MSc共3位references，其中2位academic，第3位可academic或professional。2027精确批次仍须核。 整份档案状态及其他字段不因本次抽查提高。
+
+官方来源：https://uwaterloo.ca/physics-astronomy/graduate-studies/how-apply
+
+[本周复盘](../application/weekly-reviews/2026-12-11.md)。Last-verified（仅上述字段）：2026-12-11。

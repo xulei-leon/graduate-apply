@@ -118,10 +118,10 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 <tr style="background:#FFFF00;" data-priority-application="true">
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="Queens_MSc_Physics.md">Queen’s University — Master of Science in Physics</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">QS World University Rankings 2027综合 179；QS Physics &amp; Astronomy 2026 201-250；加拿大免全球排名过滤；本轮按用户更新后的12所清单选择，不宣称全国前八。</td>
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Academic / Research；2年；至少4门term courses、研究项目及thesis，2年内完成。<a href="https://www.queensu.ca/physics/grad-studies/admission-requirements" style="color:inherit"><br><br><strong>申请周期：</strong><br>启动待核 → 截止待核；2027项目窗口未核实</a></td>
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">官网最低second class standing in honours bachelor in Science；未将其转换成UofT具体GPA。 Typical admitted GPA未公开/未核；不以最低条件代替典型竞争水平。；Honours Science本科；MASc需要Engineering / Applied Science，HY应选MSc。</td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Academic / Research；2年；至少4门term courses、研究项目及thesis，2年内完成。<a href="https://www.queensu.ca/physics/grad-studies/admission-requirements" style="color:inherit"><br><br><strong>申请周期：</strong><br>11月起（年度） → 01-07 full consideration（年度）；2027批次待核</a></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">官方列four-year Honours/Bachelor’s Science及second-class standing（B+、75–79%、GPA3.3）；本人CGPA约3.0/3.01低于所列3.3，成绩统计口径及UofT等效待确认；不据此判已满足或已拒绝。；Honours Science本科；MASc需要Engineering / Applied Science，HY应选MSc。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">核心页面仅提示some programs require GRE，Physics-specific要求未明确。；申请前12个月内有至少完整1年英语大学学习可提出免试request；符合UofT背景，仍需申请确认。</td>
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2027项目和奖学金截止待核。（待核实）</td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">年度01-07 full consideration，此后按名额rolling；2027批次及奖学金资格／截止待核。（待核实）</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2027学费未核实；须使用本人国际学生费率报价。；接受的Master学生保证最低CAD31,000/year，2年；来源含TA、fellowships、supervisor支持；不是扣除学费后净额。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">High / Reach；条件备选；需研究名额</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">条件备选；需研究名额<br><br><strong><a href="https://www.queensu.ca/physics/grad-studies/current-students/grad-course-information">计算物理：高性能计算课程</a></strong></td>
@@ -763,7 +763,7 @@ WashU · MA Physics已确认Fall 2027校级统一开窗为2026-09-01；MA截止�
 
 ## 当前对账状态（2026-10-17）
 
-39所学校档案与本页39个学校行均存在且无重复；地区合计12＋2＋10＋5＋5＋5＝39。当前优先19所、其中冲刺8所，UBC标记与总览及推荐信方案同步；加拿大优先数为6。以上取代旧18／7统计，历史段落保留原日期。ANU条件录取及2027-07-26开学见[个人offer档案](../offers/ANU.md)；Sydney MCS另计offer、不增计物理项目。[本周复盘](../application/weekly-reviews/2026-10-17.md)。
+39所学校档案与本页39个学校行均存在且无重复；地区合计12＋2＋10＋5＋5＋5＝39。当前优先19所、其中冲刺8所，UBC标记与总览及推荐信方案同步；加拿大优先数为6。以上取代旧18／7统计，历史段落保留原日期。ANU条件录取及2027-07-26开学见[个人offer档案](../offers/ANU.md)；Sydney MCS另计offer、不增计物理项目。[最新周复盘](../application/weekly-reviews/2026-12-11.md)。
 
 ## 2027申请启动复核（2026-10-16）
 
@@ -795,3 +795,17 @@ NYU专项补核（2026-10-21）：Thesis是Physics MS毕业路线，未见独立
 ## 2027申请启动复核（2026-11-13）
 
 本轮按现行时间表核查1条往年项目（Paris-Saclay M1）及16组启动完全待核学校，并补核ENS普通M1暂定日期与联合PPM具体开放日，共19组项目／20份学校档案。未确认可更新的2027准确启动日。PSL现列11-23、ENS仍列11-26，新增具体日期冲突；保留运行开始时的11-26暂定待确认值及其余日期、月份、轮次、星号、单校换行、1条往年标记与16组完全待核名单。39所／19所优先／8所重点冲刺不变。 每项可见官方URL、适用入学计划及最后核实／访问尝试日期见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261113.md)。本节为最新启动核查说明；历史段落按其原日期阅读，其他字段保留原核验日期。
+
+
+## 每周执行复盘（2026-11-20）
+
+[本周进展、临近节点与下一周安排](../application/weekly-reviews/2026-11-20.md)。39校／19优先／8冲刺与总览一致；本轮核UBC Physics同时列September2027与January2028，两者均2026-12-01申请、12-15成绩单、12-31推荐截止。ENS／PSL11-23／26开窗冲突仍在，ETH本轮404保留既有节点。以上仅核特定字段，整份档案原核查日期及个人资格待核状态不变。
+
+
+## 本周复盘（2026-11-30）
+
+[申请进展、临近期限与12-01至07安排](../application/weekly-reviews/2026-11-30.md)。物理39校／19优先／8冲刺，DS62份／0 Verified；未见区间内新增提交或推荐received记录。UBC Physics与Astronomy已分别核12-01申请、12-15成绩单、12-31推荐；当前Physics PS无需因旧Astronomy邮件改名，但SOI两段超200词须压缩。UCSD12-02仍Tentative；ETH按此前核验的11-30北京时间18:59节点已过，本轮404未确认实际系统状态。博士保持暂停。
+
+## 本周复盘（2026-12-11）
+
+[本周核查与12-11至18安排](../application/weekly-reviews/2026-12-11.md)。物理39校／19优先／8冲刺，DS62份／0 Verified；未见本周新增执行回执。当前重点为Toronto今日年度节点、McGill／EPFL12-15申请，以及UBC实际材料状态。EPFL推荐为申请截止后一周，具体以确认邮件为准；Queen’s明确B+／75–79%／GPA3.3，先核本人资格。UBC当前页未配置日期，与11-30留存证据不同，不据此判断延期。博士继续暂停。

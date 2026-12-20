@@ -240,3 +240,42 @@ Physics项目及院系页可读，仅列年度non-EU冬季07-15截止，未公�
 - https://www.physik.uni-heidelberg.de/studium/master?lang=en
 
 逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261113.md)。
+
+## 2027申请启动复核（2026-11-18）
+
+Physics项目及院系页可读，仅列年度non-EU冬季07-15截止，未见2027冬季准确开放日。
+
+适用入学计划：**2027冬季入学**；本字段最后核实／访问尝试：**2026-11-18**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-master
+- https://www.physik.uni-heidelberg.de/studium/master?lang=en
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261118.md)。
+
+## 2027申请启动复核（2026-11-20）
+
+Physics项目及院系页可读，仅列年度non-EU冬季07-15截止，未见2027冬季准确开放日。
+
+适用入学计划：**2027冬季入学**；本字段最后核实／访问尝试：**2026-11-20**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-master
+- https://www.physik.uni-heidelberg.de/studium/master?lang=en
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261120.md)。
+
+## 2027申请启动复核（2026-11-24）
+
+Physics项目及院系页可读，仅列年度non-EU冬季07-15截止，未见2027冬季准确开放日。
+
+适用入学计划：**2027冬季入学**；本字段最后核实／访问尝试：**2026-11-24**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-master
+- https://www.physik.uni-heidelberg.de/studium/master?lang=en
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261124.md)。

@@ -218,3 +218,45 @@ TGS最低2封，允许项目增额；MS Physics公开页面未核到额外数量
 - https://physics.northwestern.edu/graduate/master-degree/admissions.html
 
 逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261113.md)。
+
+## 2027申请启动复核（2026-11-18）
+
+独立MS招生页仍明确Fall 2026已开放、2026-06-30截止。补查TGS Application Deadlines页写Applications for 2026-2027 open September 15, 2026，未明确Fall 2027独立MS适用性；与系级旧批次不能闭环，保留2027准确启动日待核，不据此填09-15。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-18**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.physics.northwestern.edu/graduate/master-degree/index.html
+- https://physics.northwestern.edu/graduate/master-degree/admissions.html
+- https://www.tgs.northwestern.edu/admission/application-procedures/application-deadlines.html
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261118.md)。
+
+## 2027申请启动复核（2026-11-20）
+
+独立MS招生页仍明确Fall 2026已开放、2026-06-30截止。补查TGS Application Deadlines页写Applications for 2026-2027 open September 15, 2026，未明确Fall 2027独立MS适用性；与系级旧批次不能闭环，保留2027准确启动日待核，不据此填09-15。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-20**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.physics.northwestern.edu/graduate/master-degree/index.html
+- https://physics.northwestern.edu/graduate/master-degree/admissions.html
+- https://www.tgs.northwestern.edu/admission/application-procedures/application-deadlines.html
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261120.md)。
+
+## 2027申请启动复核（2026-11-24）
+
+独立MS招生页仍明确Fall 2026已开放、2026-06-30截止。补查TGS Application Deadlines页写Applications for 2026-2027 open September 15, 2026，未明确Fall 2027独立MS适用性；与系级旧批次不能闭环，保留2027准确启动日待核，不据此填09-15。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-24**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.physics.northwestern.edu/graduate/master-degree/index.html
+- https://physics.northwestern.edu/graduate/master-degree/admissions.html
+- https://www.tgs.northwestern.edu/admission/application-procedures/application-deadlines.html
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261124.md)。

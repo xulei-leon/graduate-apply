@@ -148,4 +148,18 @@ Match评价方法匹配；Difficulty评价规划难度，不是保证。High不�
 - 2026-10-17核查快照为50项，当前档案总数以页首为准：43 In progress、3 Waiting on source、3 Not a fit、1 Rejected；0 Verified。Sydney DS已拒，MCS条件录取另见[offer档案](../offers/USYD.md)，不新增为第51个DS项目。
 - **PolyU DS and Analytics早轮2026-10-20，主轮2027-02-25**；2026-10-16直接HTTPS重核，两类申请人日期相同：https://www.polyu.edu.hk/study/pg/tpg/2027/62027-dfm-dpm 。
 - UCSD官网仍写Fall 2027 **Tentative** 2026-10-14开、12-02关；2026-10-16重核。开窗计划日已过，不据此认定个人申请已建立：https://datascience.ucsd.edu/graduate/graduate-admissions/ 。
-- [本周复盘与下一步](../application/weekly-reviews/2026-10-17.md)。其他字段沿原核查日期，PDF/JSON调研报告保留2026-10-02快照。
+- [最新周复盘与下一步](../application/weekly-reviews/2026-11-30.md)。其他字段沿原核查日期，PDF/JSON调研报告保留2026-10-02快照。
+
+
+## 每周执行复盘（2026-11-20）
+
+[本周进展、临近节点与下一周安排](../application/weekly-reviews/2026-11-20.md)。62份独立档案与索引一致，0 Verified；McMaster CSE新稿／1页PDF已经存在。11-20直接HTTPS核对X-HEC第二轮11-26 noon CET（北京时间19:00）、UCSD12-02仍Tentative、MMA in-person国际最终2027-01-15；各项目资格、材料与真实提交状态仍按独立档案及实际回执，不因本周核个别日期提高Verified状态。
+
+
+## 本周复盘（2026-11-30）
+
+[申请进展、临近期限与12-01至07安排](../application/weekly-reviews/2026-11-30.md)。物理39校／19优先／8冲刺，DS62份／0 Verified；未见区间内新增提交或推荐received记录。UBC Physics与Astronomy已分别核12-01申请、12-15成绩单、12-31推荐；当前Physics PS无需因旧Astronomy邮件改名，但SOI两段超200词须压缩。UCSD12-02仍Tentative；ETH按此前核验的11-30北京时间18:59节点已过，本轮404未确认实际系统状态。博士保持暂停。
+
+## 本周复盘（2026-12-11）
+
+[本周核查与12-11至18安排](../application/weekly-reviews/2026-12-11.md)。物理39校／19优先／8冲刺，DS62份／0 Verified；未见本周新增执行回执。当前重点为Toronto今日年度节点、McGill／EPFL12-15申请，以及UBC实际材料状态。EPFL推荐为申请截止后一周，具体以确认邮件为准；Queen’s明确B+／75–79%／GPA3.3，先核本人资格。UBC当前页未配置日期，与11-30留存证据不同，不据此判断延期。博士继续暂停。

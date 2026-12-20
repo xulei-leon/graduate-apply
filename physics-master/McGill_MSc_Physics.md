@@ -149,3 +149,22 @@ S4. **English proficiency**：https://www.mcgill.ca/gradapplicants/how-apply/app
 - https://www.physics.mcgill.ca/grads/courses.html
 
 **本字段Last-verified／last-attempted：2026-10-05；其他字段核查日期不变。**
+
+
+## 截止字段复核（2026-11-30）
+
+直接HTTPS取得院系正文：Fall仅考虑December15前收到的完整申请，未标2027年份。12-01为内部准备目标，不是官方截止；逐校材料及真实推荐状态仍待落实。
+
+官方来源：
+
+- https://www.physics.mcgill.ca/grads/application.html
+
+本字段Last-verified／last-attempted：2026-11-30；其他字段沿原核查日期，整份档案状态不变。
+
+## 字段复核（2026-12-11）
+
+院系正文200，Fall仅考虑12-15前收到的完整申请、2封推荐；年度规则，未明确2027批次和时刻。 整份档案状态及其他字段不因本次抽查提高。
+
+官方来源：https://www.physics.mcgill.ca/grads/application.html
+
+[本周复盘](../application/weekly-reviews/2026-12-11.md)。Last-verified（仅上述字段）：2026-12-11。

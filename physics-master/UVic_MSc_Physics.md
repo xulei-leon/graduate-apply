@@ -232,3 +232,53 @@ Physics MSc及校级日期页可读，只列September入学前一年12-01优先�
 - https://www.uvic.ca/graduate/admissions/dates-deadlines/index.php
 
 逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261113.md)。
+
+## 2027申请启动复核（2026-11-18）
+
+项目及校级日期页可读，September入学仍列前一年12-01优先、至08-01补录的年度节点，未见2027准确启动日。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-18**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/physics-and-astronomy-cred/physics-msc.php
+- https://www.uvic.ca/graduate/admissions/dates-deadlines/index.php
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261118.md)。
+
+## 2027申请启动复核（2026-11-20）
+
+项目及校级日期页可读，September入学仍列前一年12-01优先、至08-01补录的年度节点，未见2027准确启动日。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-20**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/physics-and-astronomy-cred/physics-msc.php
+- https://www.uvic.ca/graduate/admissions/dates-deadlines/index.php
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261120.md)。
+
+## 2027申请启动复核（2026-11-24）
+
+项目及校级日期页可读，September入学仍列前一年12-01优先、至08-01补录的年度节点，未见2027准确启动日。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-24**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/physics-and-astronomy-cred/physics-msc.php
+- https://www.uvic.ca/graduate/admissions/dates-deadlines/index.php
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261124.md)。
+
+
+## 截止字段复核（2026-11-30）
+
+直接HTTPS确认September入学年度规则为前一年December1；12-01至08-01可考虑但不享priority及UVic entrance scholarship。2027计划按2026-12-01准备，未确认准确2027启动日。
+
+官方来源：
+
+- https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/physics-and-astronomy-cred/physics-msc.php
+
+本字段Last-verified／last-attempted：2026-11-30；其他字段沿原核查日期，整份档案状态不变。

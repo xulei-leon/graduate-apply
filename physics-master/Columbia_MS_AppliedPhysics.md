@@ -219,3 +219,45 @@ Applied Physics MS及Engineering Bulletin可读，没有2027准确开放日；En
 - https://gradengineering.columbia.edu/admissions
 
 逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261113.md)。
+
+## 2027申请启动复核（2026-11-18）
+
+Applied Physics MS及Engineering Bulletin可读，没有2027准确启动日；Engineering admissions初次及重试均HTTP 403，保留待核。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-18**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/applied-physics-applied-mathematics/graduate-programs/applied-physics-ms/
+- https://bulletin.columbia.edu/columbia-engineering/graduate-studies/graduate-admissions/
+- https://gradengineering.columbia.edu/admissions
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261118.md)。
+
+## 2027申请启动复核（2026-11-20）
+
+Applied Physics MS及Engineering Bulletin可读，没有2027准确启动日；Engineering admissions初次及重试均HTTP 403，保留待核。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-20**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/applied-physics-applied-mathematics/graduate-programs/applied-physics-ms/
+- https://bulletin.columbia.edu/columbia-engineering/graduate-studies/graduate-admissions/
+- https://gradengineering.columbia.edu/admissions
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261120.md)。
+
+## 2027申请启动复核（2026-11-24）
+
+Applied Physics MS及Engineering Bulletin可读，没有2027准确启动日；Engineering admissions初次及重试均HTTP 403，保留待核。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-24**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/applied-physics-applied-mathematics/graduate-programs/applied-physics-ms/
+- https://bulletin.columbia.edu/columbia-engineering/graduate-studies/graduate-admissions/
+- https://gradengineering.columbia.edu/admissions
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261124.md)。

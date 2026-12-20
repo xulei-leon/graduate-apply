@@ -65,3 +65,17 @@
 ## 本周复盘（2026-11-13）
 
 [申请进展、近期节点与下周安排](application/weekly-reviews/2026-11-13.md)。物理39校／19优先／8冲刺，Brown已接替NYU，推荐额度同步；DS等62份研究档案、0 Verified。11月初CV／加拿大文书与UBC课程填写已具备基础材料；本周未见新增递交或received证据。优先处理MMA11-15、UBC11-17内部目标、X-HEC11-26及ETH11-30既有节点（本轮官网404，待再核）。两份既有条件录取：[ANU](offers/ANU.md)、[Sydney MCS](offers/USYD.md)。博士继续暂停。
+
+
+## 本周复盘（2026-11-20）
+
+[本周复盘与下周安排](application/weekly-reviews/2026-11-20.md)。本周新增39校非秋季入学说明和McMaster CSE新稿／1页PDF；物理39／19／8、DS62份／0 Verified未变。临近X-HEC11-26北京时间19:00、UBC12-01及UCSD12-02暂定；ETH11-30沿既有证据，本轮入口仍404。优先固定UBC具体学位、补齐推荐执行记录。博士继续暂停。
+
+
+## 本周复盘（2026-11-30）
+
+[申请进展、临近期限与12-01至07安排](application/weekly-reviews/2026-11-30.md)。物理39校／19优先／8冲刺，DS62份／0 Verified；未见区间内新增提交或推荐received记录。UBC Physics与Astronomy已分别核12-01申请、12-15成绩单、12-31推荐；当前Physics PS无需因旧Astronomy邮件改名，但SOI两段超200词须压缩。UCSD12-02仍Tentative；ETH按此前核验的11-30北京时间18:59节点已过，本轮404未确认实际系统状态。博士保持暂停。
+
+## 本周复盘（2026-12-11）
+
+[本周核查与12-11至18安排](application/weekly-reviews/2026-12-11.md)。物理39校／19优先／8冲刺，DS62份／0 Verified；未见本周新增执行回执。当前重点为Toronto今日年度节点、McGill／EPFL12-15申请，以及UBC实际材料状态。EPFL推荐为申请截止后一周，具体以确认邮件为准；Queen’s明确B+／75–79%／GPA3.3，先核本人资格。UBC当前页未配置日期，与11-30留存证据不同，不据此判断延期。博士继续暂停。

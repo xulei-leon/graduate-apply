@@ -47,3 +47,18 @@
 ## 近期日期复核（2026-10-16）
 
 2026-10-16直接HTTPS重核：官网仍标Tentative Application Opens October 14, 2026、Tentative Application Closes December 2, 2026，Fall 2027 Quarter Begins September 20, 2027。保持Tentative，不把计划开窗等同本人已建申请或已提交。其他字段沿2026-10-02记录。来源：https://datascience.ucsd.edu/graduate/graduate-admissions/ 。
+
+
+## 截止字段复核（2026-11-30）
+
+直接HTTPS取得Fall2027招生正文：Application now Open，仍标Tentative Application Closes December2,2026；保持Tentative。须选择on-campus Master of Science, Data Science，不能套online Master of Data Science；实际截止时刻与材料及3位推荐状态待核。
+
+官方来源：
+
+- https://datascience.ucsd.edu/graduate/graduate-admissions/
+
+本字段Last-verified／last-attempted：2026-11-30；其他字段沿原核查日期，整份档案状态不变。
+
+## 日期复核（2026-12-11）
+
+官方页仍写Fall2027 Application now Open，同时保留Tentative December 2, 2026；3封推荐须在deadline前提交。日期已过，页面Open不能解释为延期或重开；本人实际回执未见新增记录。官方来源：https://datascience.ucsd.edu/graduate/graduate-admissions/ 。Last-verified（仅上述字段）：2026-12-11。

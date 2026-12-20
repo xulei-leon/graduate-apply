@@ -221,3 +221,45 @@ Physics招生及MS catalog可读，仍列年度12-15截止，未见2027 MS准确
 - https://grad.gatech.edu/english-proficiency
 
 逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261113.md)。
+
+## 2027申请启动复核（2026-11-18）
+
+院系招生、MS catalog可读，仍只列年度12-15截止，未见2027 MS准确启动日；语言政策Fall 2027适用期不当作开窗。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-18**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://physics.gatech.edu/academics/graduate/admissions-info
+- https://catalog.gatech.edu/programs/physics-ms/
+- https://grad.gatech.edu/english-proficiency
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261118.md)。
+
+## 2027申请启动复核（2026-11-20）
+
+院系招生、MS catalog可读，仍只列年度12-15截止，未见2027 MS准确启动日；语言政策Fall 2027适用期不当作开窗。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-20**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://physics.gatech.edu/academics/graduate/admissions-info
+- https://catalog.gatech.edu/programs/physics-ms/
+- https://grad.gatech.edu/english-proficiency
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261120.md)。
+
+## 2027申请启动复核（2026-11-24）
+
+院系招生、MS catalog可读，仍只列年度12-15截止，未见2027 MS准确启动日；语言政策Fall 2027适用期不当作开窗。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-24**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://physics.gatech.edu/academics/graduate/admissions-info
+- https://catalog.gatech.edu/programs/physics-ms/
+- https://grad.gatech.edu/english-proficiency
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261124.md)。

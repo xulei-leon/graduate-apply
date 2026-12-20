@@ -4,7 +4,7 @@
 
 > **导出件状态（2026-11-02）：** [Statement of Interest-Hongyi Xu-McMaster physics.docx](Statement%20of%20Interest-Hongyi%20Xu-McMaster%20physics.docx) 已于 2026-11-02 同步当前科研描述，并完成正文与排版核验。报告保留原有招生信息核查日期。
 
-本目录保存 Fall 2027 两份文书：**M.Sc. in Computational Science and Engineering 通用 PS** 与 **M.Sc. in Physics and Astronomy（Thesis）PS**。原 CSE Thesis 与 Project 两稿于 **2026-10-25** 合并，统一使用 `McMaster_PS_MSc_CSE_en.md`；Project 单独稿已按用户要求删除。合并稿围绕两条路径共有的科学计算兴趣、方法训练与导师指导下的研究展开；正式申请仍需选择相应路径，通用文书不表示两条路径会被同时审理。
+本目录保存 Fall 2027 两份文书：**M.Sc. in Computational Science and Engineering 通用 PS** 与 **M.Sc. in Physics and Astronomy（Thesis）PS**。原 CSE Thesis 与 Project 两稿于 **2026-10-25** 合并，旧合并稿为 `McMaster_PS_MSc_CSE_en.md`；当前使用11-16提交的新稿 [McMaster_CSE_Statement.md](McMaster_CSE_Statement.md)／[1页PDF](McMaster_CSE_Statement.pdf)；Project 单独稿已按用户要求删除。合并稿围绕两条路径共有的科学计算兴趣、方法训练与导师指导下的研究展开；正式申请仍需选择相应路径，通用文书不表示两条路径会被同时审理。
 
 **Physics and Astronomy 原套磁材料：**整理与官方来源核查：**2026-10-03**。地区：Canada。目标：Fall 2027 **M.Sc. in Physics and Astronomy（Thesis）**，Department of Physics & Astronomy，McMaster University。首次联系草稿，**尚未发送**；既往联系历史待申请人确认。
 
@@ -12,7 +12,8 @@
 
 | 文件 | 用途 |
 |---|---|
-| [McMaster_PS_MSc_CSE_en.md](McMaster_PS_MSc_CSE_en.md) | Fall 2027 CSE M.Sc. 通用英文 PS；科学计算、方法训练与可靠推断；正文 479 词 |
+| [McMaster_CSE_Statement.md](McMaster_CSE_Statement.md) / [PDF](McMaster_CSE_Statement.pdf) | 当前 Fall 2027 CSE M.Sc. 文书；2026-11-20核对PDF为1页，提取文字与MD一致；实际申请路径仍待固定 |
+| [McMaster_PS_MSc_CSE_en.md](McMaster_PS_MSc_CSE_en.md) | 10-25历史合并稿，正文479词；当前入口已更新为上行新稿 |
 | [Statement of Interest-Hongyi Xu-McMaster physics.md](Statement%20of%20Interest-Hongyi%20Xu-McMaster%20physics.md) / [DOCX](Statement%20of%20Interest-Hongyi%20Xu-McMaster%20physics.docx) | Fall 2027 Physics and Astronomy thesis MSc 英文 PS；Wadsley / Parker 的模拟与观测研究匹配 |
 | [英文 CV](../../CV/CV_en.md) / [中文 CV](../../CV/CV_cn.md) | 共享的现行 CV；MaNGA 旋转曲线与暗物质晕为主 |
 | [letter-james-wadsley.md](letter-james-wadsley.md) | 英文 Fall 2027 thesis MSc 研究机会咨询信 |
@@ -36,7 +37,7 @@
 | 路径决定与审批 | https://cse.mcmaster.ca/graduate-studies/graduate-handbook/ — HTTP 200；路径由申请人与导师共同决定，并经 Director 批准。未据此认定入学后可自由转换 |
 | Calendar 访问限制 | https://academiccalendars.romcmaster.ca/preview_program.php?catoid=64&poid=32702 — HTTP 202、空正文；Handbook 说明如与 Calendar 冲突，以 Calendar 为准 |
 
-**篇幅与使用状态：**英文正文 **479 词**、六段，按空白分词统计，不含标题、姓名与联系信息。按已核实的 **1 页 Statement of Interest** 要求压缩，原 750–850 词内部目标不再作为本版标准。本次交付 Markdown，最终页数仍需在 PDF 排版后核实。正式提交时须使申请表所选路径与任何路径专属回答一致；若 portal 新增专门题目，按其要求调整。
+**10-25旧稿篇幅与使用状态（历史）：**英文正文 **479 词**、六段，按空白分词统计，不含标题、姓名与联系信息。按已核实的 **1 页 Statement of Interest** 要求压缩，原 750–850 词内部目标不再作为本版标准。本次交付 Markdown，最终页数仍需在 PDF 排版后核实。正式提交时须使申请表所选路径与任何路径专属回答一致；若 portal 新增专门题目，按其要求调整。
 
 **Last-verified：2026-10-25**，适用于本节已成功读取的官方页面；**Last-attempted：2026-10-25**，适用于 Calendar。
 
@@ -127,3 +128,8 @@ PS 以 [PS_MSc_en.md](../../CV/PS_MSc_en.md) 和 [CV_en.md](../../CV/CV_en.md) �
 - **本地对照：** [现有项目档案](../../../physics-master/McMaster_MSc_Physics_Astronomy.md)、[CV_en.md](../../CV/CV_en.md)、[选校总览](../Physics_Masters_Overview.md)、[本批索引](../README.md)
 
 **Last-verified：2026-10-03。** 无日期的通用招生邀请不代表当年名额；未返回正文的 Calendar 字段仍待核。
+
+
+## 当前CSE文书核对（2026-11-20）
+
+11-16提交新增的 [McMaster_CSE_Statement.md](McMaster_CSE_Statement.md) 与 [McMaster_CSE_Statement.pdf](McMaster_CSE_Statement.pdf) 为当前成稿。PDF为1页，含标题署名共590个空白分词；提取文字与Markdown按字母数字归一后完全一致，文本块均在页面内。旧479词稿保留历史；本轮未改写文书、未重导出PDF，Thesis／Course-Research Project仍须在真实申请表中固定。招生字段核查日期不因此更新。

@@ -247,3 +247,57 @@ https://psl.eu/en/education/master-s-degree-physics
 - https://espacecandidature.psl.eu/s/login/?language=fr&ec=302&startURL=%2Fs%2FformationsPSL%3Flanguage%3Den_US
 
 逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261113.md)。
+
+## 2027申请启动复核（2026-11-18）
+
+普通ICFP M1：PSL项目页初次及重试HTTP 503，ENS页两次超时，申请平台仍TLS证书验证失败；本次未取得新招生正文。保留上轮PSL 2026-11-23与ENS 2026-11-26的来源冲突、2026/27标题疑点，以及现行11-26暂定／2027-01-21暂定截止，不升级为已确认；不套用PhD Track或M2日历。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-18**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://psl.eu/en/education/master-s-degree-physics
+- https://www.phys.ens.fr/fr/formations/master-icfp
+- https://espacecandidature.psl.eu/s/login/?language=fr&ec=302&startURL=%2Fs%2FformationsPSL%3Flanguage%3Den_US
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261118.md)。
+
+## 2027申请启动复核（2026-11-20）
+
+普通ICFP M1：PSL与ENS项目页本次均恢复HTTP 200招生正文，仍分别列2026-11-23与2026-11-26开放，均列2027-01-21申请及推荐截止；标题仍为2026/27或2026/2027。申请平台仍TLS证书验证失败，日期及入学批次疑点未解除。保留现行11-26暂定／2027-01-21暂定截止，不升级为已确认；不套用PhD Track或M2日历。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-20**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://psl.eu/en/education/master-s-degree-physics
+- https://www.phys.ens.fr/fr/formations/master-icfp
+- https://espacecandidature.psl.eu/s/login/?language=fr&ec=302&startURL=%2Fs%2FformationsPSL%3Flanguage%3Den_US
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261120.md)。
+
+## 2027申请启动复核（2026-11-24）
+
+普通ICFP M1：PSL与ENS项目页本次均恢复HTTP 200招生正文，仍分别列2026-11-23与2026-11-26开放，均列2027-01-21申请及推荐截止；标题仍为2026/27或2026/2027。申请平台仍TLS证书验证失败，日期及入学批次疑点未解除。保留现行11-26暂定／2027-01-21暂定截止，不升级为已确认；不套用PhD Track或M2日历。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-24**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://psl.eu/en/education/master-s-degree-physics
+- https://www.phys.ens.fr/fr/formations/master-icfp
+- https://espacecandidature.psl.eu/s/login/?language=fr&ec=302&startURL=%2Fs%2FformationsPSL%3Flanguage%3Den_US
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261124.md)。
+
+
+## 截止字段复核（2026-11-30）
+
+ENS正文仍列普通M1于11-26开放、2027-01-21申请及推荐截止，标题2026/2027；PSL旧链接重定向www后404。此前PSL11-23与ENS11-26的冲突未消除，未查实际平台，不升级为已确认开放。不把PhD Track的12-14日期用于普通M1。
+
+官方来源：
+
+- https://www.phys.ens.fr/fr/formations/master-icfp
+- https://psl.eu/en/education/master-s-degree-physics
+
+本字段Last-verified／last-attempted：2026-11-30；其他字段沿原核查日期，整份档案状态不变。

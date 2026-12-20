@@ -45,3 +45,14 @@
 6. [QS2026相关学科官方公开XLSX](https://assets.foleon.com/eu-central-1/de-uploads-7e3kk3/49580/qs_world_university_rankings_by_subject_2026_-_public_results_v1.2f9796007052.xlsx) - https://assets.foleon.com/eu-central-1/de-uploads-7e3kk3/49580/qs_world_university_rankings_by_subject_2026_-_public_results_v1.2f9796007052.xlsx
 
 字段中“未提及”仅描述已读页面，不等于明确免除；“未核实”不等于官网没有要求。数值、费用与日期按所标年度使用。来源访问受限的记录未标Verified。
+
+
+## 截止字段复核（2026-11-30）
+
+直接HTTPS确认Round2于2026-11-26 noon CET已过；下一轮Round3为2027-02-17 noon CET（北京时间19:00），Round4为2027-04-28 noon CEST。本地未见第二轮回执，不推断已申请或自动放弃；是否准备下一轮须落到保留计划。
+
+官方来源：
+
+- https://www.hec.edu/en/master-s-programs/master-science-data-science-ai-business-x-hec/admissions
+
+本字段Last-verified／last-attempted：2026-11-30；其他字段沿原核查日期，整份档案状态不变。

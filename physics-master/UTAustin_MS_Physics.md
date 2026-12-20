@@ -216,3 +216,48 @@ Physics招生、校级流程及公开申请入口可读；只有年度Fall 12-01
 - https://gradschool.utexas.edu/degrees-programs
 
 逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261113.md)。
+
+## 2027申请启动复核（2026-11-18）
+
+院系、校级流程及公开入口可读，仍列年度Fall 12-01截止，未见2027 MS准确启动日。中央Physics仅列Ph.D.的既有差异保留，2027 MS可选状态未核；不据此判定停招。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-18**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://physics.utexas.edu/academics/admissions
+- https://students.gradschool.utexas.edu/portal/app
+- https://gradschool.utexas.edu/how-to-apply
+- https://gradschool.utexas.edu/degrees-programs
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261118.md)。
+
+## 2027申请启动复核（2026-11-20）
+
+院系、校级流程及公开入口可读，仍列年度Fall 12-01截止，未见2027 MS准确启动日。中央Physics仅列Ph.D.的既有差异保留，2027 MS可选状态未核；不据此判定停招。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-20**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://physics.utexas.edu/academics/admissions
+- https://students.gradschool.utexas.edu/portal/app
+- https://gradschool.utexas.edu/how-to-apply
+- https://gradschool.utexas.edu/degrees-programs
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261120.md)。
+
+## 2027申请启动复核（2026-11-24）
+
+院系、校级流程及公开入口可读，仍列年度Fall 12-01截止，未见2027 MS准确启动日。中央Physics仅列Ph.D.的既有差异保留，2027 MS可选状态未核；不据此判定停招。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-24**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://physics.utexas.edu/academics/admissions
+- https://students.gradschool.utexas.edu/portal/app
+- https://gradschool.utexas.edu/how-to-apply
+- https://gradschool.utexas.edu/degrees-programs
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261124.md)。

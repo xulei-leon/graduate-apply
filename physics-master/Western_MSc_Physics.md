@@ -268,3 +268,48 @@ S6. **Physics research themes**：https://physics.uwo.ca/research/physics/index.
 - https://grad.uwo.ca/admissions/program.cfm?p=122
 
 逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261113.md)。
+
+## 2027申请启动复核（2026-11-18）
+
+院系列国际生2027-03-01截止，Physics MSc及校级流程未给准确启动日；Fall 2027项目当前可选状态未核实。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-18**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://physics.uwo.ca/graduate/future_students/admission_requirements.html
+- https://physics.uwo.ca/graduate/future_students/how_to_apply.html
+- https://grad.uwo.ca/admissions/apply.html
+- https://grad.uwo.ca/admissions/program.cfm?p=122
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261118.md)。
+
+## 2027申请启动复核（2026-11-20）
+
+院系列国际生2027-03-01截止，Physics MSc及校级流程未给准确启动日；Fall 2027项目当前可选状态未核实。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-20**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://physics.uwo.ca/graduate/future_students/admission_requirements.html
+- https://physics.uwo.ca/graduate/future_students/how_to_apply.html
+- https://grad.uwo.ca/admissions/apply.html
+- https://grad.uwo.ca/admissions/program.cfm?p=122
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261120.md)。
+
+## 2027申请启动复核（2026-11-24）
+
+院系列国际生2027-03-01截止，Physics MSc及校级流程未给准确启动日；Fall 2027项目当前可选状态未核实。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-24**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://physics.uwo.ca/graduate/future_students/admission_requirements.html
+- https://physics.uwo.ca/graduate/future_students/how_to_apply.html
+- https://grad.uwo.ca/admissions/apply.html
+- https://grad.uwo.ca/admissions/program.cfm?p=122
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261124.md)。

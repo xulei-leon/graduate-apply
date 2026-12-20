@@ -166,3 +166,14 @@ Graduate Studies及For applicants本轮恢复可读；旧admissions页HTTP 404�
 - https://www.ualberta.ca/en/physics/graduate-studies/information-for-prospective-students-and-applicants/how-to-apply.html
 
 逐项证据及访问缺口见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261016.md)。
+
+
+## 截止字段复核（2026-11-30）
+
+院系招生页本轮403，未取得招生条款。旧年度12-01计划不升级为2027已确认截止，GPA、导师、资助及当前截止仍待核。
+
+官方来源：
+
+- https://www.ualberta.ca/en/physics/graduate-studies/admissions.html
+
+本字段Last-verified／last-attempted：2026-11-30；其他字段沿原核查日期，整份档案状态不变。

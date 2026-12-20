@@ -105,7 +105,7 @@ Schutz、Liu未入选的公开招生限制及多大天文取消决定仍保留�
 
 ## 当前入口与执行状态（2026-10-17）
 
-当前CV为[中文](CV/CV_cn.md)、[英文](CV/CV_en.md)、[PDF](CV/Hongyi_Xu-CV.pdf)；通用PS中英文存在，仍含学校专属占位；[Sorbonne动机信](phy-master-plan/21-Sorbonne/Sorbonne_Motivation_Letter.md)已有独立草稿。旧文中的双版本CV说明属于历史整理记录。当前导师材料为7校7目标＋1备选；推荐信按[最新额度方案](phy-master-plan/Physics_Masters_Recommendation_Plan.md)执行。ANU与Sydney各有一份条件录取，见[ANU](../offers/ANU.md)、[Sydney MCS](../offers/USYD.md)。[最新周复盘及下一步](weekly-reviews/2026-11-13.md)。
+当前CV为[中文](CV/CV_cn.md)、[英文](CV/CV_en.md)、[PDF](CV/Hongyi_Xu-CV.pdf)；通用PS中英文存在，仍含学校专属占位；[Sorbonne动机信](phy-master-plan/21-Sorbonne/Sorbonne_Motivation_Letter.md)已有独立草稿。旧文中的双版本CV说明属于历史整理记录。当前导师材料为7校7目标＋1备选；推荐信按[最新额度方案](phy-master-plan/Physics_Masters_Recommendation_Plan.md)执行。ANU与Sydney各有一份条件录取，见[ANU](../offers/ANU.md)、[Sydney MCS](../offers/USYD.md)。[最新周复盘及下一步](weekly-reviews/2026-12-11.md)。
 
 ## 历史进展（2026-10-30）
 
@@ -114,3 +114,17 @@ Schutz、Liu未入选的公开招生限制及多大天文取消决定仍保留�
 ## 本周进展（2026-11-13）
 
 [本周复盘与下周安排](weekly-reviews/2026-11-13.md)。本周11-08提交将Brown列入8所重点冲刺、NYU改为备选；本次同步推荐额度和ENS暂定01-21节点，物理总览Brown匹配与独立档案对齐。现有CV／四份加拿大文书及UBC课程填写稿作为递交基础；真实推荐人邀请／received和逐校材料清单仍须落实。博士保持暂停；本轮未发送或代提交。
+
+
+## 本周进展（2026-11-20）
+
+[本周复盘与下周安排](weekly-reviews/2026-11-20.md)。McMaster CSE新MD／PDF已入库，本轮核对确为1页且文字一致；目录入口已同步，不再把旧稿待排版视为当前状态。非秋季入学专题为备选政策，不改变2027主计划。UBC项目口径及真实推荐邀请／收信记录仍需落实；X-HEC11-26北京时间19:00、UCSD12-02暂定、ETH11-30既有记录需优先处理。博士保持暂停。
+
+
+## 本周复盘（2026-11-30）
+
+[申请进展、临近期限与12-01至07安排](weekly-reviews/2026-11-30.md)。物理39校／19优先／8冲刺，DS62份／0 Verified；未见区间内新增提交或推荐received记录。UBC Physics与Astronomy已分别核12-01申请、12-15成绩单、12-31推荐；当前Physics PS无需因旧Astronomy邮件改名，但SOI两段超200词须压缩。UCSD12-02仍Tentative；ETH按此前核验的11-30北京时间18:59节点已过，本轮404未确认实际系统状态。博士保持暂停。
+
+## 本周复盘（2026-12-11）
+
+[本周核查与12-11至18安排](weekly-reviews/2026-12-11.md)。物理39校／19优先／8冲刺，DS62份／0 Verified；未见本周新增执行回执。当前重点为Toronto今日年度节点、McGill／EPFL12-15申请，以及UBC实际材料状态。EPFL推荐为申请截止后一周，具体以确认邮件为准；Queen’s明确B+／75–79%／GPA3.3，先核本人资格。UBC当前页未配置日期，与11-30留存证据不同，不据此判断延期。博士继续暂停。

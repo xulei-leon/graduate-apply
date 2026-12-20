@@ -162,3 +162,23 @@ Physics MSc官网将Matthew Choptuik的领域列为Relativity/Computational Phys
 - https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-physics
 
 逐项证据及访问缺口见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261016.md)。
+
+
+## 截止字段复核（2026-11-30）
+
+直接HTTPS确认Physics MSc的September2027及January2028均2026-10-15开放、2026-12-01申请、12-15成绩单、12-31推荐截止；独立读取Astronomy MSc页也为同一组日期。当前Physics PS与10-19口径一致；旧Astronomy咨询稿另存，实际所选学位仍按portal记录。SOI前两段213／214词超200词，提交前压缩并同步附件。本轮未核精确截止时刻／时区。
+
+官方来源：
+
+- https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-physics
+- https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-astronomy
+
+本字段Last-verified／last-attempted：2026-11-30；其他字段沿原核查日期，整份档案状态不变。
+
+## 字段复核（2026-12-11）
+
+G+PS正文200但现写upcoming intake日期尚未配置；院系200为blocked正文。保留11-30所存2027/2028 intake的12-01申请／12-15成绩单／12-31推荐证据，当前不构成延期或重开证明；实际回执及系统清单优先。当前PS目标已经用户明确为Physics MSc。 整份档案状态及其他字段不因本次抽查提高。
+
+官方来源：https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-physics
+
+[本周复盘](../application/weekly-reviews/2026-12-11.md)。Last-verified（仅上述字段）：2026-12-11。

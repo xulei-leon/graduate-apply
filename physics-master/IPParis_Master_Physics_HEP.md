@@ -204,3 +204,11 @@ National Master三轮仍为2026入学：2025-10-29、2026-01-09、2026-03-27启�
 - https://candidatures.polytechnique.fr/candidatures-mutualisees/logincandidature/?lang=en&dc=ok&cursus=IPP
 
 逐项证据及访问缺口见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261016.md)。
+
+## 字段复核（2026-12-11）
+
+正确官方admissions入口正文200，National Master首轮2026-10-28至2027-01-14、第二轮01-15至03-31；2位academic references。本轮错误猜测入口404已弃用；不启动PhD Track。 整份档案状态及其他字段不因本次抽查提高。
+
+官方来源：https://www.ip-paris.fr/en/education/useful-information/admissions
+
+[本周复盘](../application/weekly-reviews/2026-12-11.md)。Last-verified（仅上述字段）：2026-12-11。

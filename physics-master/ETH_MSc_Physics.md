@@ -152,3 +152,14 @@ Physics-specific application材料及推荐信要求尚未核清；课程admissi
 ## 近期日期复核（2026-10-16）
 
 2026-10-16直接HTTPS重核Autumn Semester 2027：国际本科学位申请窗口2026-11-01至11-30，最终11:59 AM CET（北京时间18:59）；完整材料须在该时点前提交。仅重核日期，不改变其余字段日期或个人资格待核状态。来源：https://ethz.ch/en/studies/master/application/dates.html 。
+
+
+## 截止字段复核（2026-11-30）
+
+日期页、www变体、ETH首页及Physics页均404，未取得新招生正文。沿此前2026-10-16核验的Autumn2027国际本科11-30 11:59 AM CET（北京时间18:59）；本轮北京时间22时后执行，按既有证据节点已过。未见本轮提交回执，不据404判定系统关闭、本人错过或可获延期。
+
+官方来源：
+
+- https://ethz.ch/en/studies/master/application/dates.html
+
+本字段Last-verified／last-attempted：2026-11-30；其他字段沿原核查日期，整份档案状态不变。

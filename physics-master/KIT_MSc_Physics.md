@@ -247,3 +247,48 @@ Physics及国际Master、中央日期页可读；明确2026-12-01是summer term�
 - https://www.intl.kit.edu/istudies/15207.php
 
 逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261113.md)。
+
+## 2027申请启动复核（2026-11-18）
+
+Physics及国际Master、中央日期页可读。明确2026-12-01为summer term开放，不能用于目标2027冬季；交换项目日历与2027/28授课时间也不能作为学位申请开窗证据。
+
+适用入学计划：**2027冬季入学**；本字段最后核实／访问尝试：**2026-11-18**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.sle.kit.edu/english/vorstudium/master-physics.php
+- https://www.intl.kit.edu/istudies/9074.php
+- https://www.sle.kit.edu/english/vorstudium/3968.php
+- https://www.intl.kit.edu/istudies/15207.php
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261118.md)。
+
+## 2027申请启动复核（2026-11-20）
+
+Physics及国际Master、中央日期页可读。明确2026-12-01为summer term开放，不能用于目标2027冬季；交换项目日历与2027/28授课时间也不能作为学位申请开窗证据。
+
+适用入学计划：**2027冬季入学**；本字段最后核实／访问尝试：**2026-11-20**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.sle.kit.edu/english/vorstudium/master-physics.php
+- https://www.intl.kit.edu/istudies/9074.php
+- https://www.sle.kit.edu/english/vorstudium/3968.php
+- https://www.intl.kit.edu/istudies/15207.php
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261120.md)。
+
+## 2027申请启动复核（2026-11-24）
+
+Physics及国际Master、中央日期页可读。明确2026-12-01为summer term开放，不能用于目标2027冬季；交换项目日历与2027/28授课时间也不能作为学位申请开窗证据。
+
+适用入学计划：**2027冬季入学**；本字段最后核实／访问尝试：**2026-11-24**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.sle.kit.edu/english/vorstudium/master-physics.php
+- https://www.intl.kit.edu/istudies/9074.php
+- https://www.sle.kit.edu/english/vorstudium/3968.php
+- https://www.intl.kit.edu/istudies/15207.php
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261124.md)。

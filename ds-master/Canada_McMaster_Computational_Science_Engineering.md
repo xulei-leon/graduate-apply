@@ -54,3 +54,8 @@
 6. 申请入口；HTTPS 可读正文未显示 CSE 各批次开放／截止日期：https://applygrad.mcmaster.ca/portal/start_your_app
 
 Last-verified / Last-attempted：2026-10-19，分别适用于已取得正文的字段和访问受限项。完整比较见[CS / DS与计算科学项目总览](../application/ds-master-plan/CSDS_Master_Overview.md)。
+
+
+### 申请材料进展（2026-11-20，仅本地文件核对）
+
+[当前CSE文书](../application/phy-master-plan/04-mcmaster/McMaster_CSE_Statement.md)与[1页PDF](../application/phy-master-plan/04-mcmaster/McMaster_CSE_Statement.pdf)已于11-16提交入库；本轮核对PDF单页及与MD文字一致。旧479词稿保留历史，实际Thesis／Course-Research Project选择及资格／导师仍待核，不据此提高项目状态。

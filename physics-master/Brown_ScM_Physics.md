@@ -245,3 +245,45 @@ ScM项目、院系和申请入口可读；Fall仅列未标2027年份的02-01优�
 - https://apply.professional.brown.edu/portal/app-management
 
 逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261113.md)。
+
+## 2027申请启动复核（2026-11-18）
+
+ScM项目、院系及公开入口可读，Fall列未标2027年份的02-01优先、04-01最终截止，未见准确启动日；Fifth-year窗口不适用于外校申请。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-18**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://graduateprograms.brown.edu/graduate-program/physics-scm
+- https://physics.brown.edu/academics/graduate/masters-degree-program
+- https://apply.professional.brown.edu/portal/app-management
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261118.md)。
+
+## 2027申请启动复核（2026-11-20）
+
+ScM项目、院系及公开入口可读，Fall列未标2027年份的02-01优先、04-01最终截止，未见准确启动日；Fifth-year窗口不适用于外校申请。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-20**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://graduateprograms.brown.edu/graduate-program/physics-scm
+- https://physics.brown.edu/academics/graduate/masters-degree-program
+- https://apply.professional.brown.edu/portal/app-management
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261120.md)。
+
+## 2027申请启动复核（2026-11-24）
+
+ScM项目、院系及公开入口可读，Fall列未标2027年份的02-01优先、04-01最终截止，未见准确启动日；Fifth-year窗口不适用于外校申请。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-24**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://graduateprograms.brown.edu/graduate-program/physics-scm
+- https://physics.brown.edu/academics/graduate/masters-degree-program
+- https://apply.professional.brown.edu/portal/app-management
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261124.md)。

@@ -141,3 +141,23 @@ Physics项目概览未确认独立Computational Physics方向；课程计划URL�
 - https://www.epfl.ch/education/master/programs/physics/
 
 **本字段Last-verified／last-attempted：2026-10-05；其他字段核查日期不变。**
+
+
+## 截止字段复核（2026-11-30）
+
+申请入口及online application均403，未重新确认2027周期；沿既有年度12-15首轮及12-01内部准备目标。登记3位／至少收到2封及第3人资格继续按现行方案待核，不据访问失败撤销既有证据。
+
+官方来源：
+
+- https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/
+- https://www.epfl.ch/education/admission/master-admission-criteria-application/online-application/
+
+本字段Last-verified／last-attempted：2026-11-30；其他字段沿原核查日期，整份档案状态不变。
+
+## 字段复核（2026-12-11）
+
+官方申请正文200：年度首轮12-15、次轮03-31；3位academic referees，至少收到2封。推荐信为申请截止后一周，精确日期见申请验证确认邮件；12-22仅为12-15加一周的规划推算。 整份档案状态及其他字段不因本次抽查提高。
+
+官方来源：https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/online-application/
+
+[本周复盘](../application/weekly-reviews/2026-12-11.md)。Last-verified（仅上述字段）：2026-12-11。

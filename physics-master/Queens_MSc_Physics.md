@@ -15,7 +15,7 @@
 | Master type / 项目类型 | Academic / Research |
 | Duration / 学制 | 2年 |
 | Research / thesis | 至少4门term courses、研究项目及thesis，2年内完成。 |
-| GPA / academic eligibility | 官网最低second class standing in honours bachelor in Science；未将其转换成UofT具体GPA。 Typical admitted GPA未公开/未核；不以最低条件代替典型竞争水平。 |
+| GPA / academic eligibility | 官方列four-year Honours/Bachelor’s Science及second-class standing（B+、75–79%、GPA3.3）；本人CGPA约3.0/3.01低于所列3.3，成绩统计口径及UofT等效待确认；不据此判已满足或已拒绝。 |
 | GRE | 核心页面仅提示some programs require GRE，Physics-specific要求未明确。 |
 | TOEFL / IELTS / 授课语言 | 申请前12个月内有至少完整1年英语大学学习可提出免试request；符合UofT背景，仍需申请确认。 |
 | Prerequisites / 先修 | Honours Science本科；MASc需要Engineering / Applied Science，HY应选MSc。 |
@@ -24,7 +24,7 @@
 | Recommendation count / 推荐数量 | 2份（校级） |
 | Recommendation policy / 提交与例外 | 研究型项目校级要求2份current academic recommendations，通常来自最近任课教授；推荐人完成在线表单，信件可上传。系级附加数量待申请系统确认。 |
 | Cohort size / 年度规模 | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。 |
-| Deadline / 主申请与奖学金 | 2027项目和奖学金截止待核。 |
+| Deadline / 主申请与奖学金 | 年度01-07 full consideration，此后按名额rolling；2027批次及奖学金资格／截止待核。 |
 | Deadline evidence / 时间依据 | 待核实 |
 | International tuition / 学费 | 2027学费未核实；须使用本人国际学生费率报价。 |
 | Funding / TA / RA | 接受的Master学生保证最低CAD31,000/year，2年；来源含TA、fellowships、supervisor支持；不是扣除学费后净额。 |
@@ -44,7 +44,7 @@ QS World University Rankings 2027综合 179；QS Physics & Astronomy 2026 201-25
 | Match | High — Physics / Astronomy研究训练与科研型硕士目标重合；具体计算或暗物质课题需导师确认。 |
 | Difficulty | Reach；申请规划判断，非百分比录取率。 |
 | 申请优先级 | 条件备选；需研究名额；计算物理：高性能计算课程 |
-| 当前资格焦点 | Honours Science second class；导师及名额未落实。 |
+| 当前资格焦点 | Honours Science；官方B+／75–79%／GPA3.3，CGPA约3.0/3.01的统计口径及等效待核；导师及名额未落实。 |
 | 下一步 | 先取得second-class等效结论与导师方向，再核2027截止和材料。 |
 
 HY：UofT Physics，CGPA3.0/4.0，GRE General317/Q166，预计2027年6月毕业。MaNGA暗物质晕c–M Bayesian/PyMC与Higgs四轻子统计推断可作为本人研究证据；手稿提交、作者顺序与强推荐按最新背景记录，不将探索性结果包装为已发表成果。CGPA不能代替final-year/last-two-years/major average，English degree不自动代表每校免试。
@@ -157,3 +157,13 @@ S2. **MSc structure / funding**：https://www.queensu.ca/physics/grad-studies/ms
 - https://www.queensu.ca/grad-postdoc/grad-studies/apply
 
 逐项证据及访问缺口见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261016.md)。
+
+## 字段复核（2026-12-11）
+
+官方新正文明确second-class standing为B+／75–79%／GPA3.3；本人CGPA约3.0/3.01不能据旧second-class表述判达标，统计口径及UofT等效待确认。流程页列11月起申请、01-07 full consideration，此后名额内rolling；年度规则，2份近期academic recommendations。 整份档案状态及其他字段不因本次抽查提高。
+
+官方来源：https://www.queensu.ca/physics/grad-studies/applicants/admission-requirements
+
+https://www.queensu.ca/physics/grad-studies/how-to-apply
+
+[本周复盘](../application/weekly-reviews/2026-12-11.md)。Last-verified（仅上述字段）：2026-12-11。

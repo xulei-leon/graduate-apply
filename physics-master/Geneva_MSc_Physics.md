@@ -231,3 +231,48 @@ Physics及中央招生四个URL均返回HTTP 200但正文为Access Denied，没�
 - https://www.unige.ch/etudiants/master/
 
 逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261113.md)。
+
+## 2027申请启动复核（2026-11-18）
+
+Physics及中央招生四个URL均返回HTTP 200但为Security Check验证码页，未取得招生正文；2027准确启动日无法核实，保留原年度日期依据与待核状态。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-18**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.unige.ch/sciences/physique/enseignement/master
+- https://www.unige.ch/admissions/englishcorner/general
+- https://www.unige.ch/admissions/sinscrire/
+- https://www.unige.ch/etudiants/master/
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261118.md)。
+
+## 2027申请启动复核（2026-11-20）
+
+Physics及中央招生四个URL均返回HTTP 200但为Security Check验证码页，未取得招生正文；2027准确启动日无法核实，保留原年度日期依据与待核状态。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-20**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.unige.ch/sciences/physique/enseignement/master
+- https://www.unige.ch/admissions/englishcorner/general
+- https://www.unige.ch/admissions/sinscrire/
+- https://www.unige.ch/etudiants/master/
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261120.md)。
+
+## 2027申请启动复核（2026-11-24）
+
+Physics及中央招生四个URL初次及重试均HTTP 403，正文为Access Denied，未取得招生信息；2027准确启动日无法核实，保留原年度日期依据与待核状态。
+
+适用入学计划：**2027入学**；本字段最后核实／访问尝试：**2026-11-24**。保留原日期／待核状态，其他字段仍按原核验日期。
+
+官方来源：
+
+- https://www.unige.ch/sciences/physique/enseignement/master
+- https://www.unige.ch/admissions/englishcorner/general
+- https://www.unige.ch/admissions/sinscrire/
+- https://www.unige.ch/etudiants/master/
+
+逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261124.md)。

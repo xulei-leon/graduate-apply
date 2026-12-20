@@ -1,5 +1,7 @@
 # Summary · 申请数量汇总
 
+> **当前复盘（2026-12-11）：** [本周期限与执行缺项](../weekly-reviews/2026-12-11.md)。物理39校／19优先／8冲刺，DS62份／0 Verified；未见本周新增执行回执。当前重点为Toronto今日年度节点、McGill／EPFL12-15申请，以及UBC实际材料状态。EPFL推荐为申请截止后一周，具体以确认邮件为准；Queen’s明确B+／75–79%／GPA3.3，先核本人资格。UBC当前页未配置日期，与11-30留存证据不同，不据此判断延期。博士继续暂停。
+
 > 科研描述更新：2026-11-02。Higgs 采用[当前在研项目口径](../README.md#higgs-research-update-20261102)；原报告与招生／论文来源核查日期保留，本次未重新核查外部来源。
 
 黄色或粉红色标记学校为优先申请；浅绿色ANU表示已获offer。红色加粗学校名表示用户指定的重点冲刺学校，共8所（新增UBC）。
@@ -89,8 +91,8 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 </tr>
 <tr style="background:#FFFF00;" data-priority-application="true">
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="../../physics-master/Queens_MSc_Physics.md">Queen’s · MSc Physics</a><br>Reach / High<br>QS综合179 / 物理201-250<br><br><strong>冬季（1–2月）入学：</strong>未列常规选项。系里申请页按 September start公布流程，未核得1–2月新生批次；滚动审理不等于可在任意月份入学。 <a href="https://www.queensu.ca/physics/grad-studies/how-to-apply">官方来源（2026-11-15）</a></td>
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2年；至少4门term courses、研究项目及thesis，2年内完成。<a href="https://www.queensu.ca/physics/grad-studies/admission-requirements" style="color:inherit"><br><br><strong>申请周期：</strong><br>启动待核 → 截止待核；2027项目窗口未核实</a></td>
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Honours Science second class；导师及名额未落实。</td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2年；至少4门term courses、研究项目及thesis，2年内完成。<a href="https://www.queensu.ca/physics/grad-studies/admission-requirements" style="color:inherit"><br><br><strong>申请周期：</strong><br>11月起（年度） → 01-07 full consideration（年度）；2027批次待核</a></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Honours Science；官方B+／75–79%／GPA3.3，CGPA约3.0/3.01的统计口径及等效待核；导师及名额未落实。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">条件备选；需研究名额<br><br><strong><a href="https://www.queensu.ca/physics/grad-studies/current-students/grad-course-information">计算物理：高性能计算课程</a></strong></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">必需<br><br><strong>申请前联系导师：</strong><br><a href="https://www.queensu.ca/physics/grad-studies/admission-requirements">申请前要求待核</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2份（校级）</td>
@@ -736,3 +738,26 @@ Brown匹配按2026-10-22独立档案及学校索引由Medium同步为High，计�
 普通ICFP M1存在新来源差异：PSL现列2026-11-23开放，ENS仍列2026-11-26；两页均列2027-01-21申请及推荐截止，但标题仍为2026/27。两次读取一致，申请平台TLS证书验证失败，不能消除日期及入学批次疑点。保留时间表11-26暂定值和待核标记，不升级为已确认，也不套PhD Track或M2日期。建议开窗前向applicationicfp@phys.ens.fr确认普通M1的2027入学批次及准确开放日；本轮未发送邮件。
 
 官方来源：https://psl.eu/en/education/master-s-degree-physics 、https://www.phys.ens.fr/fr/formations/master-icfp 。本字段最后核实／访问尝试：**2026-11-13**；适用目标：2027入学，批次疑点未解除。其余每项官方URL、适用年份及访问缺口见[本轮核查记录](audit/application-opening-source-audit-20261113.md)。较早核查段按原日期作为历史记录阅读；11-07核查记录链接目标缺失的文档问题亦在本轮记录列明。
+
+## 2027申请启动复核（2026-11-18）
+
+本轮按运行时文件核查1项“（往年）”（Paris-Saclay M1 General Physics）及16组启动完全待核学校；补核普通ENS／PSL M1冲突和联合PPM具体日，共19组项目／20份学校档案。未确认新的2027准确启动日，全部月度单元格、月份、轮次、星号、单校换行及16组完全待核清单保持；39所学校、19所优先、8所重点冲刺不变。
+
+普通ICFP M1本次PSL页HTTP 503、ENS页超时、平台TLS失败，仍无法消除上轮11-23／11-26冲突与批次标题疑点；保留11-26暂定。Northwestern系级仍为Fall 2026，校级2026–2027的09-15表述不足以确认Fall 2027独立MS，不填入时间表。未产生新增用户待办。各项可见官方URL、适用年份与本字段最后核实／访问尝试日期见[本轮核查记录](audit/application-opening-source-audit-20261118.md)；其他字段及历史核验日期不变。
+
+## 2027申请启动复核（2026-11-20）
+
+本轮按运行时文件核查1项“（往年）”（Paris-Saclay M1 General Physics）及16组启动完全待核学校；补核普通ENS／PSL M1冲突和联合PPM具体日，共19组项目／20份学校档案。未确认新的2027准确启动日，全部月度单元格、月份、轮次、星号、单校换行及16组完全待核清单保持；39所学校、19所优先、8所重点冲刺不变。
+
+普通ICFP M1的PSL与ENS页本次恢复可读，仍分别列11-23／11-26，批次标题疑点及平台TLS失败未解除；保留11-26暂定。Northwestern系级仍为Fall 2026，校级2026–2027的09-15表述不足以确认Fall 2027独立MS，不填入时间表。未产生新增用户待办。各项可见官方URL、适用年份与本字段最后核实／访问尝试日期见[本轮核查记录](audit/application-opening-source-audit-20261120.md)；其他字段及历史核验日期不变。
+
+## 2027申请启动复核（2026-11-24）
+
+本轮按运行时文件核查1项“（往年）”（Paris-Saclay M1 General Physics）及16组启动完全待核学校；补核普通ENS／PSL M1冲突和联合PPM具体日，共19组项目／20份学校档案。未确认新的2027准确启动日，全部月度单元格、月份、轮次、星号、单校换行及16组完全待核清单保持；39所学校、19所优先、8所重点冲刺不变。
+
+NYU招生页恢复可读，仅确认校级Spring／Summer／Fall 2027申请已开放，仍无准确启动日。ENS与PSL普通M1仍分别列11-26／11-23，标题及批次疑点、平台TLS失败未消除，保留11-26暂定。未产生新增用户待办。各项可见官方URL、适用入学计划及本字段最后核实／访问尝试日期见[本轮核查记录](audit/application-opening-source-audit-20261124.md)；其他字段与历史核验日期不变。
+
+
+## 临近节点周复核（2026-11-30）
+
+[当前复盘与逐项官方来源](../weekly-reviews/2026-11-30.md)。UBC Physics及Astronomy分别核实：September2027／January2028均12-01申请、12-15成绩单、12-31推荐；UCSD12-02仍Tentative。ETH按此前核验的11-30北京时间18:59节点已过，本轮四入口404，实际系统／本人提交状态未核。UVic12-01仍年度优先规则；McGill12-15为年度完整申请截止，EPFL403沿既有年度12-15。X-HEC11-26轮已过，下一轮2027-02-17 noon CET。11-24的16组启动待核未消除，ENS01-21仍暂定。本节为当前执行提示，保留原月度表、轮次、星号及历史来源边界；本轮未重导出PDF／JSON。
