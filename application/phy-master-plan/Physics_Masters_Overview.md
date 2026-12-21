@@ -1,6 +1,8 @@
 # Summary · 申请数量汇总
 
-> **当前复盘（2026-12-11）：** [本周期限与执行缺项](../weekly-reviews/2026-12-11.md)。物理39校／19优先／8冲刺，DS62份／0 Verified；未见本周新增执行回执。当前重点为Toronto今日年度节点、McGill／EPFL12-15申请，以及UBC实际材料状态。EPFL推荐为申请截止后一周，具体以确认邮件为准；Queen’s明确B+／75–79%／GPA3.3，先核本人资格。UBC当前页未配置日期，与11-30留存证据不同，不据此判断延期。博士继续暂停。
+> **申请进展（截至 2026-12-21）**　申请人确认 UBC、McGill、Alberta、McMaster、Sorbonne 和 IP Paris 的 **6 项物理硕士申请已提交，待结果**。Brown 物理为**计划申请**。McMaster CSE 已提交，另计 1 项，见[申请进展表](../README.md#submissions)。
+
+[12 月 11 日复盘及当时的截止日期核查](../weekly-reviews/2026-12-11.md)
 
 > 科研描述更新：2026-11-02。Higgs 采用[当前在研项目口径](../README.md#higgs-research-update-20261102)；原报告与招生／论文来源核查日期保留，本次未重新核查外部来源。
 
@@ -22,7 +24,7 @@
 
 申请周期补核：2026-10-03。“年度”日期仅为官方固定月日，2027批次仍须确认；2026参考周期不当作2027公告。启动或截止未公布时明确留待核；ANU按个人offer期限办理。
 
-本轮共 **39所学校记录**：加拿大12、澳大利亚2、美国10、法国5、德国5、瑞士5。含ANU已获普通版Astronomy and Astrophysics offer，其他38所保留为候选。Sorbonne与Paris Cité共同开设Paris Physics Master，不能把39所学校当作39次独立申请机会。目标为2027年6月本科毕业后的入学，实际ANU offer入学期仍以个人录取信为准。核查/访问尝试日期：2026-10-02。
+本轮共 **39所学校记录**：加拿大12、澳大利亚2、美国10、法国5、德国5、瑞士5。含ANU已获普通版Astronomy and Astrophysics offer。Sorbonne与Paris Cité共同开设Paris Physics Master，不能把39所学校当作39次独立申请机会。目标为2027年6月本科毕业后的入学，实际ANU offer入学期仍以个人录取信为准。核查/访问尝试日期：2026-10-02。
 
 本版已合并用户全部追加条件。加拿大按指定扩展名单，澳洲只留ANU/Melbourne；美国用Tufts和Texas A&M替换UIUC/BU；法国按旧小文档开头五校；德国与瑞士只保留已核查为英语授课、无非英语入学语言要求的具体路径。LMU改选Astrophysics，RWTH换为Hamburg英语Physics。排名是大学/学科筛选依据，不能称为硕士项目官方排名；更新后不再机械宣称各国原始top5。
 
@@ -58,7 +60,7 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2封</td>
 </tr>
 <tr style="background:#FFD9E6;" data-priority-application="true">
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点冲刺</strong><br><a href="../../physics-master/UBC_MSc_Physics.md" style="color:#C62828"><strong>UBC · MSc Physics</strong></a><br>Reach / High<br>QS综合45 / 物理50<br><br><strong>冬季（1–2月）入学：</strong>有。官网明确列 January 2028 Intake；申请截止2026-12-01，成绩单12-15、推荐12-31。2027年6月毕业后可考虑此批次；不代表January 2027仍可申请。 <a href="https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-physics">官方来源（2026-11-15）</a></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点冲刺</strong><br><a href="../../physics-master/UBC_MSc_Physics.md" style="color:#C62828"><strong>UBC · MSc Physics</strong></a><br>Reach / High<br>QS综合45 / 物理50<br><br><strong>冬季（1–2月）入学：</strong>有。官网明确列 January 2028 Intake；申请截止2026-12-01，成绩单12-15、推荐12-31。2027年6月毕业后可考虑此批次；不代表January 2027仍可申请。 <a href="https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-physics">官方来源（2026-11-15）</a><br><strong>已提交，待结果</strong></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">通常约2年；官网历史平均2.3年；至少30 credits，其中18-credit thesis、12 credits graduate coursework；须public research presentation。<a href="https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-physics" style="color:inherit"><br><br><strong>申请周期：</strong><br>2027 September：2026-10-15 → 2026-12-01；成绩单2026-12-15、推荐2026-12-31（官网已公布；核实2026-10-16）</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">项目期望三、四年级平均80%+；3.0须分段审查。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">重点冲刺；P/B推荐预留；导师方向先匹配<br><br><strong><a href="https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-physics">计算物理：导师研究提及</a></strong></td>
@@ -66,7 +68,7 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">3份</td>
 </tr>
 <tr style="background:#FFD9E6;" data-priority-application="true">
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="../../physics-master/McGill_MSc_Physics.md">McGill · MSc Physics</a><br>Reach / High<br>QS综合30 / 物理61<br><br><strong>冬季（1–2月）入学：</strong>有。官网列 Fall / Winter；Winter申请2月15日开放、8月1日截止（年度规则）。Winter为1月学期；具体入学年份和导师名额以门户为准。 <a href="https://www.mcgill.ca/gradapplicants/program/physics-msc">官方来源（2026-11-15）</a></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="../../physics-master/McGill_MSc_Physics.md">McGill · MSc Physics</a><br>Reach / High<br>QS综合30 / 物理61<br><br><strong>冬季（1–2月）入学：</strong>有。官网列 Fall / Winter；Winter申请2月15日开放、8月1日截止（年度规则）。Winter为1月学期；具体入学年份和导师名额以门户为准。 <a href="https://www.mcgill.ca/gradapplicants/program/physics-msc">官方来源（2026-11-15）</a><br><strong>已提交，待结果</strong></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2年；45 credits；5门课共15 credits，另30 credits研究论文。<a href="https://www.mcgill.ca/gradapplicants/program/physics-msc" style="color:inherit"><br><br><strong>申请周期：</strong><br>年度09-15 → 12-15；2027批次待确认</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">大学最低3.0；系级门槛及竞争分布未公开。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">冲刺；门槛边缘<br><br><strong><a href="https://www.physics.mcgill.ca/grads/courses.html">计算物理：列有课程</a></strong></td>
@@ -82,7 +84,7 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">3份</td>
 </tr>
 <tr style="background:#FFFF00;" data-priority-application="true">
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="../../physics-master/McMaster_MSc_Physics_Astronomy.md">McMaster · MSc Physics &amp; Astronomy</a><br>Reach / High<br>QS综合174 / 物理201-250<br><br><strong>冬季（1–2月）入学：</strong>未列常规选项。项目页仅列 Typical Entry September，不能由奖学金1月截止推断1月入学；例外安排待系里确认。 <a href="https://gs.mcmaster.ca/program/physics-and-astronomy/">官方来源（2026-11-15）</a></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="../../physics-master/McMaster_MSc_Physics_Astronomy.md">McMaster · MSc Physics &amp; Astronomy</a><br>Reach / High<br>QS综合174 / 物理201-250<br><br><strong>冬季（1–2月）入学：</strong>未列常规选项。项目页仅列 Typical Entry September，不能由奖学金1月截止推断1月入学；例外安排待系里确认。 <a href="https://gs.mcmaster.ca/program/physics-and-astronomy/">官方来源（2026-11-15）</a><br><strong>已提交，待结果</strong></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Thesis 2年；coursework 1年；两条路线；本轮优先2年thesis研究。<a href="https://gs.mcmaster.ca/program/physics-and-astronomy/" style="color:inherit"><br><br><strong>申请周期：</strong><br>启动未公布 → 年度04-30；奖学金优先01-31，2027待确认</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Honours Physics/Astronomy；数值GPA未核闭环。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">条件备选；先核成绩<br><br><strong><a href="https://gs.mcmaster.ca/program/physics-and-astronomy/">计算物理：与理论物理合列</a></strong></td>
@@ -122,10 +124,10 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2封</td>
 </tr>
 <tr style="background:#FFFF00;" data-priority-application="true">
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="../../physics-master/UAlberta_MSc_Physics.md">Alberta · MSc Physics</a><br>Unknown / Medium<br>QS综合96 / 物理201-250<br><br><strong>冬季（1–2月）入学：</strong>待核。项目招生页和专门deadline页均返回403，未能核实1–2月新生入学政策；不能据此判定没有。 <a href="https://www.ualberta.ca/en/physics/graduate-studies/admissions.html">官方来源（2026-11-15）</a></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="../../physics-master/UAlberta_MSc_Physics.md">Alberta · MSc Physics</a><br>Unknown / Medium<br>QS综合96 / 物理201-250<br><br><strong>冬季（1–2月）入学：</strong>待核。项目招生页和专门deadline页均返回403，未能核实1–2月新生入学政策；不能据此判定没有。 <a href="https://www.ualberta.ca/en/physics/graduate-studies/admissions.html">官方来源（2026-11-15）</a><br><strong>已提交，待结果</strong></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">旧档约2年；本轮未重新核实；旧档为thesis MSc；当前学位规则待恢复后核实。<a href="https://www.ualberta.ca/en/physics/graduate-studies/admissions.html" style="color:inherit"><br><br><strong>申请周期：</strong><br>启动待核 → 截止待核；官方正文访问受限</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">当前GPA与招生条款无法重新核实。</td>
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">待核心官网恢复<br><br><strong><a href="https://www.ualberta.ca/en/physics/graduate-studies/index.html">计算物理：待核</a></strong></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">提交后跟进<br><br><strong><a href="https://www.ualberta.ca/en/physics/graduate-studies/index.html">计算物理：待核</a></strong></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">待核<br><br><strong>申请前联系导师：</strong><br><a href="https://www.ualberta.ca/en/physics/graduate-studies/admissions.html">待核：官网访问受限</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">待核</td>
 </tr>
@@ -277,7 +279,7 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 <th style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">推荐信数量要求</th>
 </tr>
 <tr style="background:#FFD9E6;" data-priority-application="true">
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="../../physics-master/Brown_ScM_Physics.md">Brown · ScM Physics</a><br>Reach / High<br>QS综合66 / 物理137<br><br><strong>冬季（1–2月）入学：</strong>无。项目页明确 Entry Fall，仅列Fall Start申请流程；2月1日是优先申请截止，不是入学时间。 <a href="https://graduateprograms.brown.edu/graduate-program/physics-scm">官方来源（2026-11-15）</a></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="../../physics-master/Brown_ScM_Physics.md">Brown · ScM Physics</a><br><strong>计划申请</strong><br>Reach / High<br>QS综合66 / 物理137<br><br><strong>冬季（1–2月）入学：</strong>无。项目页明确 Entry Fall，仅列Fall Start申请流程；2月1日是优先申请截止，不是入学时间。 <a href="https://graduateprograms.brown.edu/graduate-program/physics-scm">官方来源（2026-11-15）</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">1-2年，可2 /3 /4 semesters；8门课；department明确coursework与thesis option，thesis recommended；另main page称including thesis，存在表述差异。<a href="https://graduateprograms.brown.edu/graduate-program/physics-scm" style="color:inherit"><br><br><strong>申请周期：</strong><br>启动未公布 → 04-01；优先02-01（Fall；年份按系统复核）</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">无公开数值最低；强Physics准备，3.0偏弱。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">优先冲刺；自费<br><br><strong><a href="https://graduateprograms.brown.edu/graduate-program/physics-scm">计算物理：PHYS2600/2640；ML：2550</a></strong></td>
@@ -425,7 +427,7 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2封（M1）</td>
 </tr>
 <tr style="background:#FFD9E6" data-priority-application="true">
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="../../physics-master/IPParis_Master_Physics_HEP.md">IP Paris · High Energy Physics</a><br>Reach / High<br>QS综合43 / 物理45<br>US News Physics #46<br><br><strong>冬季（1–2月）入学：</strong>未列常规选项。官方招生页说明在autumn term抵校；各轮session是同一秋季入学的申请轮次，不是多个开学期。 <a href="https://www.ip-paris.fr/en/education/useful-information/admissions">官方来源（2026-11-15）</a></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="../../physics-master/IPParis_Master_Physics_HEP.md">IP Paris · High Energy Physics</a><br>Reach / High<br>QS综合43 / 物理45<br>US News Physics #46<br><br><strong>冬季（1–2月）入学：</strong>未列常规选项。官方招生页说明在autumn term抵校；各轮session是同一秋季入学的申请轮次，不是多个开学期。 <a href="https://www.ip-paris.fr/en/education/useful-information/admissions">官方来源（2026-11-15）</a><br><strong>已提交，待结果</strong></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">M1+M2 2年 /120 ECTS；M1至少16周internship；M2至少4个月thesis / internship，30 ECTS。<a href="https://www.ip-paris.fr/en/education/useful-information/admissions" style="color:inherit"><br><br><strong>申请周期：</strong><br>2027入学IP Paris平台三轮：2026-10-28 → 2027-01-14；2027-01-15 → 2027-03-31；2027-04-01 → 2027-05-31（核实2026-10-16）</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">扎实Physics与数学；本科入口M1。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">科研最贴近；强冲刺<br><br><strong><a href="https://www.ip-paris.fr/en/education/graduate-programs/masters-science/physics-program/master-year-1-high-energy-physics">计算相关：数值物理课程</a></strong><br><br><strong>双学位选项（2026-10-06核）：</strong><br><a href="https://www.ip-paris.fr/en/education/graduate-programs/masters-science/physics-program/master-year-1-high-energy-physics">攻读巴黎综合理工学院（École polytechnique）与苏黎世联邦理工学院（ETH Zürich）的双学位。</a><br>International Track 第二年在 ETH Zürich 就读；选拔条件待核。</td>
@@ -433,7 +435,7 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2份academic references</td>
 </tr>
 <tr style="background:#FFFF00;" data-priority-application="true">
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="../../physics-master/Sorbonne_Master_FundamentalPhysics.md">Sorbonne · Paris Physics Master</a><br>Match / High<br>QS综合73 / 物理32<br>US News Physics #31<br><br><strong>冬季（1–2月）入学：</strong>待核。Sorbonne项目招生页与Paris Physics Master站点本次均未能连通；未确认冬季新生入口。与Paris Cité为联办项目。 <a href="https://master.physique.sorbonne-universite.fr/fr/candidatures-inscription.html">官方来源（2026-11-15）</a></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="../../physics-master/Sorbonne_Master_FundamentalPhysics.md">Sorbonne · Paris Physics Master</a><br>Match / High<br>QS综合73 / 物理32<br>US News Physics #31<br><br><strong>冬季（1–2月）入学：</strong>待核。Sorbonne项目招生页与Paris Physics Master站点本次均未能连通；未确认冬季新生入口。与Paris Cité为联办项目。 <a href="https://master.physique.sorbonne-universite.fr/fr/candidatures-inscription.html">官方来源（2026-11-15）</a><br><strong>已提交，待结果</strong></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">M1+M2 2年 /120 ECTS；核心Physics、numerical methods与research internship；joint Paris Physics Master路线。<a href="https://master.physique.sorbonne-universite.fr/fr/candidatures-inscription.html" style="color:inherit"><br><br><strong>申请周期：</strong><br>启动待核 → 截止待核；2027 English M1专属窗口未核实</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">English Physics M1；课程与研究背景适合。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">法国重点；核专属M1入口<br><br><strong><a href="https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/physique-fondamentale-et-applications-K2VO0C50/master-physique-fondamentale-et-applications-m1-parcours-paris-physics-master-JS1XR1EO.html">计算相关：PPM数值物理课程</a></strong></td>

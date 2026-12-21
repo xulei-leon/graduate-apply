@@ -1,6 +1,8 @@
 # McMaster University — Computational Science and Engineering
 
-地区：Canada | 目标：Fall 2027 | 方法匹配：High | 申请难度：Unknown | 状态：In progress
+**申请状态：已提交，待结果**（申请人于 2026-12-20 确认）。与 McMaster 物理分开登记，CSE 只计一项。[申请进展表](../application/README.md#submissions)
+
+地区：Canada | 目标：Fall 2027 | 方法匹配：High | 申请难度：Unknown | 档案核查：In progress
 
 本档案按用户指定，将同一 Computational Science and Engineering 项目页下的硕士路径合并记录；计作一个项目组，不将 MSc、MASc、MEng 重复计数。学科定位为计算科学与工程，不是通用 CS 转专业硕士。
 
@@ -27,7 +29,7 @@
 | Supervisor / Outreach | 是否需录取前落实导师、各路径匹配流程及 Fall 2027 名额待核。Thesis 应重点核查与 Computational Physical Sciences 相关导师；当前未联系 |
 | Ranking filter | 加拿大项目豁免学校排名筛选，按资格、课程、导师、资金及申请目标评估 |
 | Match | High：数值建模、模拟和优化能承接 MaNGA Bayesian 推断与 Higgs 计算分析；具体物理课题与导师匹配仍待核 |
-| Difficulty / Status | Unknown / In progress；课程及学位路径有官方依据，但 GPA、个人资格和招生细则未闭合，不列 Safe 或已确认可投递 |
+| Difficulty / Research status | Unknown / In progress；课程及学位路径有官方依据，但 GPA、个人资格和招生细则未闭合，个人资格仍由学校审核 |
 | Last verified | 2026-10-19：中央项目页正文已读取；其余来源访问边界见下 |
 
 ## 与 Brown DECES 的比较及毕业方向
@@ -42,7 +44,7 @@
 
 以上为根据官方学科定位作出的发展方向分析，非本项目就业统计。未核实项目专属就业率、博士去向比例、雇主或薪资分布。
 
-下一步：先取得 CSE 专属 GPA 与先修要求，确定 Physics BSc 可申请的路径，再核导师时点、Fall 2027 起止日期、语言豁免和费用；不因专业相似而降低资格核查标准。
+下一步：按回执核对所选学位和 Thesis／Project 路径，跟进 CSE 的推荐信、补件及结果通知。
 
 ## 官方来源与访问记录
 

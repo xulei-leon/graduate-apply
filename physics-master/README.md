@@ -1,9 +1,11 @@
 # Physics Master — 2027六国学校索引
 
+> **申请进展（截至 2026-12-21）**　申请人确认 UBC、McGill、Alberta、McMaster、Sorbonne 和 IP Paris 的 **6 项物理硕士申请已提交，待结果**。Brown 物理为**计划申请**。McMaster CSE 已提交，另计 1 项，见[申请进展表](../application/README.md#submissions)。
+
 法国五校国际生数据：[2020—2025 五年统计与证据](../application/phy-master-plan/20-france/Five_Universities_Physics_Master_International_2020_2025.md)。四校有连续五年 SISE 国际流动物理硕士主要注册数；IP Paris 有官方国际生占比范围，未核逐年人数。国际新生、申请、offer 和录取率序列未核实。General Physics 的 2026—2027 项目总容量为 35，非国际专属配额；不改变学校数量。**Last-verified：2026-10-07。**
 
 
-本轮共 **39所学校记录**：加拿大12、澳大利亚2、美国10、法国5、德国5、瑞士5。含ANU已获普通版Astronomy and Astrophysics offer，其他38所保留为候选。Sorbonne与Paris Cité共同开设Paris Physics Master，不能把39所学校当作39次独立申请机会。目标为2027年6月本科毕业后的入学，实际ANU offer入学期仍以个人录取信为准。核查/访问尝试日期：2026-10-02。
+本轮共 **39所学校记录**：加拿大12、澳大利亚2、美国10、法国5、德国5、瑞士5。含ANU已获普通版Astronomy and Astrophysics offer。Sorbonne与Paris Cité共同开设Paris Physics Master，不能把39所学校当作39次独立申请机会。目标为2027年6月本科毕业后的入学，实际ANU offer入学期仍以个人录取信为准。核查/访问尝试日期：2026-10-02。
 
 本版已合并用户全部追加条件。加拿大按指定扩展名单，澳洲只留ANU/Melbourne；美国用Tufts和Texas A&M替换UIUC/BU；法国按旧小文档开头五校；德国与瑞士只保留已核查为英语授课、无非英语入学语言要求的具体路径。LMU改选Astrophysics，RWTH换为Hamburg英语Physics。排名是大学/学科筛选依据，不能称为硕士项目官方排名；更新后不再机械宣称各国原始top5。
 
@@ -64,7 +66,7 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2封</td>
 </tr>
 <tr style="background:#FFD9E6;" data-priority-application="true">
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>★★重点冲刺</strong><br><a href="UBC_MSc_Physics.md">University of British Columbia — Master of Science in Physics</a></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>★★重点冲刺</strong><br><a href="UBC_MSc_Physics.md">University of British Columbia — Master of Science in Physics</a><br><strong>已提交，待结果</strong></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">QS World University Rankings 2027综合 45；QS Physics &amp; Astronomy 2026 50；加拿大免全球排名过滤；本轮按用户更新后的12所清单选择，不宣称全国前八。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Academic / Research；通常约2年；官网历史平均2.3年；至少30 credits，其中18-credit thesis、12 credits graduate coursework；须public research presentation。<a href="https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-physics" style="color:inherit"><br><br><strong>申请周期：</strong><br>2027 September：2026-10-15 → 2026-12-01；成绩单2026-12-15、推荐2026-12-31（官网已公布；核实2026-10-16）</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Graduate School一般B+（76% at UBC）；现行Physics Academic Calendar明确third- and fourth-year courses overall average 80% or better is expected，按更严格项目标准评估。 Typical admitted GPA未公开/未核；不以最低条件代替典型竞争水平。；Physics本科或等效；研究方向包含dark matter、astronomy、particle physics；须核核心课程。</td>
@@ -77,7 +79,7 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">3份</td>
 </tr>
 <tr style="background:#FFD9E6;" data-priority-application="true">
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="McGill_MSc_Physics.md">McGill University — Master of Science (M.Sc.) Physics (Thesis)</a></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="McGill_MSc_Physics.md">McGill University — Master of Science (M.Sc.) Physics (Thesis)</a><br><strong>已提交，待结果</strong></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">QS World University Rankings 2027综合 30；QS Physics &amp; Astronomy 2026 61；加拿大免全球排名过滤；本轮按用户更新后的12所清单选择，不宣称全国前八。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Academic / Research；2年；45 credits；5门课共15 credits，另30 credits研究论文。<a href="https://www.mcgill.ca/gradapplicants/program/physics-msc" style="color:inherit"><br><br><strong>申请周期：</strong><br>年度09-15 → 12-15；2027 Fall按规则对应2026-09-15 → 2026-12-15，具体批次待系统确认；未公布分轮（重核2026-10-19）</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">大学最低CGPA 3.0/4.0；所查Physics页未核到更高明确最低值，不代表3.0有充分竞争力。 Typical admitted GPA未公开/未核；不以最低条件代替典型竞争水平。；Physics本科或等效；需研究背景和扎实高级物理。</td>
@@ -103,7 +105,7 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">3份</td>
 </tr>
 <tr style="background:#FFFF00;" data-priority-application="true">
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="McMaster_MSc_Physics_Astronomy.md">McMaster University — M.Sc. in Physics and Astronomy</a></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="McMaster_MSc_Physics_Astronomy.md">McMaster University — M.Sc. in Physics and Astronomy</a><br><strong>已提交，待结果</strong></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">QS World University Rankings 2027综合 174；QS Physics &amp; Astronomy 2026 201-250；加拿大免全球排名过滤；本轮按用户更新后的12所清单选择，不宣称全国前八。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Academic / Research；Thesis 2年；coursework 1年；两条路线；本轮优先2年thesis研究。<a href="https://gs.mcmaster.ca/program/physics-and-astronomy/" style="color:inherit"><br><br><strong>申请周期：</strong><br>启动未公布 → 年度04-30；奖学金优先01-31，2027待确认</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">官方项目页要求Honours Physics / Astronomy / related；当前对应calendar未返回正文，数值最低GPA待核。 Typical admitted GPA未公开/未核；不以最低条件代替典型竞争水平。；Honours bachelor；四大力学和数学；研究方向含Computational / Theoretical / Astrophysics / Particle Physics。</td>
@@ -168,15 +170,15 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2封</td>
 </tr>
 <tr style="background:#FFFF00;" data-priority-application="true">
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="UAlberta_MSc_Physics.md">University of Alberta — Master of Science in Physics</a></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="UAlberta_MSc_Physics.md">University of Alberta — Master of Science in Physics</a><br><strong>已提交，待结果</strong></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">QS World University Rankings 2027综合 96；QS Physics &amp; Astronomy 2026 201-250；加拿大免全球排名过滤；本轮按用户更新后的12所清单选择，不宣称全国前八。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Academic / Research；旧档约2年；本轮未重新核实；旧档为thesis MSc；当前学位规则待恢复后核实。<a href="https://www.ualberta.ca/en/physics/graduate-studies/admissions.html" style="color:inherit"><br><br><strong>申请周期：</strong><br>启动待核 → 截止待核；官方正文访问受限</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">旧档记录last 60 credits 3.0/4.0；当前官方招生页403，不能作为2027已核要求。 Typical admitted GPA未公开/未核；不以最低条件代替典型竞争水平。；旧档Physics / related degree；必须核对现行课业及导师要求。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">当前未核实。；当前英语学位豁免未核实；不要仅凭UofT背景自动勾选豁免。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2027主截止与资助截止均未核实。（年度规则，2027批次待确认）</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2027学费未核实；须使用本人国际学生费率报价。；当前MSc资助承诺、期限、是否接受self-funded及2027金额未核实。</td>
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Medium / Unknown；待核心官网恢复</td>
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">待核心官网恢复<br><br><strong><a href="https://www.ualberta.ca/en/physics/graduate-studies/index.html">计算物理：待核</a></strong></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Medium / Unknown；提交后跟进</td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">提交后跟进<br><br><strong><a href="https://www.ualberta.ca/en/physics/graduate-studies/index.html">计算物理：待核</a></strong></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">待核<br><br><strong>申请前联系导师：</strong><br><a href="https://www.ualberta.ca/en/physics/graduate-studies/admissions.html">待核：官网访问受限</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">待核</td>
 </tr>
@@ -213,15 +215,15 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 | 项目 | Cohort / 推荐与导师 / 状态 |
 |---|---|
 | Toronto · MSc Physics | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；2封academic references；官网要求不要多于2封。；官方核心页面已访问；2027未发布字段待更新 |
-| UBC · MSc Physics | 官网显示50名在读学生；不是年度cohort。；3封；申请时列感兴趣faculty，不要求事先获得导师承诺，鼓励联系。；官方核心页面已访问；2027未发布字段待更新 |
-| McGill · MSc Physics | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；2封来自任课教师的推荐；鼓励预先了解/联系potential supervisor。；官方核心页面已访问；2027未发布字段待更新 |
+| UBC · MSc Physics | **已提交**（2026-12-20 申请人确认）；官网显示50名在读学生；不是年度cohort。；3封；申请时列感兴趣faculty，不要求事先获得导师承诺，鼓励联系。；官方核心页面已访问；2027未发布字段待更新 |
+| McGill · MSc Physics | **已提交**（2026-12-20 申请人确认）；未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；2封来自任课教师的推荐；鼓励预先了解/联系potential supervisor。；官方核心页面已访问；2027未发布字段待更新 |
 | Waterloo · MSc Physics | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；3封，其中至少2封academic；入学前需确定supervisor。；官方核心页面已访问；2027未发布字段待更新 |
-| McMaster · MSc Physics & Astronomy | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；研究生院要求至少2位熟悉学术工作的推荐人完成eReference；个别项目可要求3位，Physics专属增额本轮未核。 研究名额需与导师方向匹配。；官方核心页面已访问；2027未发布字段待更新 |
+| McMaster · MSc Physics & Astronomy | **已提交**（2026-12-20 申请人确认）；未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；研究生院要求至少2位熟悉学术工作的推荐人完成eReference；个别项目可要求3位，Physics专属增额本轮未核。 研究名额需与导师方向匹配。；官方核心页面已访问；2027未发布字段待更新 |
 | Queen’s · MSc Physics | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；研究型项目校级要求2份current academic recommendations，通常来自最近任课教授；推荐人完成在线表单，信件可上传。系级附加数量待申请系统确认。 研究名额须落实。；官方核心页面已访问；2027未发布字段待更新 |
 | York · MSc Physics & Astronomy | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；中央页2封推荐、Statement of Interest、CV；Thesis有supervisor与supervisory committee，申请前必须获导师承诺的规则本轮未确认。；官方核心页面已访问；申请资格、导师和2027资金package仍须个案确认 |
 | SFU · MSc Physics | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；Physics Applying页明确3位scientists的姓名及联系信息，由推荐人完成在线recommendations；相关学科及获认可的industry referee规则见FAQ。 申请前不必须有supervisor，鼓励联系，第一学期末确认senior supervisor。；官方核心页面已访问；申请资格、导师和2027资金package仍须个案确认 |
 | Calgary · MSc Physics & Astronomy | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；2封推荐；supervisor required但not required prior to start of program，鼓励先确认真实研究机会。；官方核心页面已访问；申请资格、导师和2027资金package仍须个案确认 |
-| Alberta · MSc Physics | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；当前推荐信数量和supervisor流程未核实。；排名已核；核心招生来源403，信息未闭环 |
+| Alberta · MSc Physics | **已提交**（2026-12-21 申请人确认）；未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；当前推荐信数量和supervisor流程未核实。；排名已核；核心招生来源403，信息未闭环 |
 | Western · MSc Physics | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；系里明确截止包含reference letters，Western以在线推荐表收集；本轮公开核心页未列Physics MSc固定封数。 录取与faculty supervisor共同作出，强烈鼓励先联系。；官方核心页面已访问；申请资格、导师和2027资金package仍须个案确认 |
 | UVic · MSc Physics | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；2位推荐人姓名及邮箱、personal statement、CV、post-secondary transcripts；申请不要求列supervisor，研究学位仍须实际建立指导关系。；官方核心页面已访问；申请资格、导师和2027资金package仍须个案确认 |
 
@@ -297,7 +299,7 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 <th style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">推荐信数量要求</th>
 </tr>
 <tr style="background:#FFD9E6;" data-priority-application="true">
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="Brown_ScM_Physics.md">Brown University — Master of Science (Sc.M.) in Physics</a></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="Brown_ScM_Physics.md">Brown University — Master of Science (Sc.M.) in Physics</a><br><strong>计划申请</strong></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">QS World University Rankings 2027综合 66；QS Physics &amp; Astronomy 2026 137；最新QS综合或Physics &amp; Astronomy前100已核。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Academic / Research或coursework option；1-2年，可2 /3 /4 semesters；8门课；department明确coursework与thesis option，thesis recommended；另main page称including thesis，存在表述差异。<a href="https://graduateprograms.brown.edu/graduate-program/physics-scm" style="color:inherit"><br><br><strong>申请周期：</strong><br>启动未公布 → 04-01；优先02-01（Fall；年份按系统复核）</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">未公开数值最低或硕士录取典型GPA；需强Physics background。 Typical admitted GPA未公开/未核；不以最低条件代替典型竞争水平。；经典、电磁、量子、统计核心课程，research experience与SOP。</td>
@@ -432,7 +434,7 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 
 | 项目 | Cohort / 推荐与导师 / 状态 |
 |---|---|
-| Brown · ScM Physics | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；主program page列3封；department MSc page列2封，存在冲突，准备3封并以申请系统最终清单为准。；官方核心页面已访问；2027未发布字段待更新 |
+| Brown · ScM Physics | **计划申请**（2026-12-21 申请人确认）；未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；主program page列3封；department MSc page列2封，存在冲突，准备3封并以申请系统最终清单为准。；官方核心页面已访问；2027未发布字段待更新 |
 | UT Austin · MS Physics | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；3封；硕士没有官方先获导师承诺要求，研究安排另谈。；官方核心页面已访问；2027未发布字段待更新 |
 | Georgia Tech · MS Physics | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；校级graduate招生流程将letters列为申请材料；Physics MS专属数量未在可读官方正文确认，不把PhD数量套给MS。 thesis需Physics faculty指导。；官方核心页面已访问；2027未发布字段待更新 |
 | Columbia · MS Applied Physics | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；Columbia Engineering Graduate Admissions明确普通申请者须3封；仅限本校等身份的MS Express豁免不适用于UofT外部申请。；degree规则已核；部分招生核心字段待核 |
@@ -475,7 +477,7 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2封（M1）</td>
 </tr>
 <tr style="background:#FFD9E6" data-priority-application="true">
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="IPParis_Master_Physics_HEP.md">Institut Polytechnique de Paris — Master Physics — M1 / M2 High Energy Physics</a></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="IPParis_Master_Physics_HEP.md">Institut Polytechnique de Paris — Master Physics — M1 / M2 High Energy Physics</a><br><strong>已提交，待结果</strong></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">QS World University Rankings 2027综合 43；QS Physics &amp; Astronomy 2026 45；最新QS综合或Physics &amp; Astronomy前100已核。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Academic / Research；M1+M2 2年 /120 ECTS；M1至少16周internship；M2至少4个月thesis / internship，30 ECTS。<a href="https://www.ip-paris.fr/en/education/useful-information/admissions" style="color:inherit"><br><br><strong>申请周期：</strong><br>2027入学IP Paris平台三轮：2026-10-28 → 2027-01-14；2027-01-15 → 2027-03-31；2027-04-01 → 2027-05-31（核实2026-10-16）</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Bachelor Physics / equivalent，excellent preparation；未公布数值最低或平均录取GPA。 Typical admitted GPA未公开/未核；不以最低条件代替典型竞争水平。；QM / EM / classical / statistical /数学；Higgs / likelihood / ML科研可对接HEP申请。</td>
@@ -488,7 +490,7 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2份academic references</td>
 </tr>
 <tr style="background:#FFFF00;" data-priority-application="true">
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="Sorbonne_Master_FundamentalPhysics.md">Sorbonne Université — Master Physique fondamentale et applications — Paris Physics Master</a></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="Sorbonne_Master_FundamentalPhysics.md">Sorbonne Université — Master Physique fondamentale et applications — Paris Physics Master</a><br><strong>已提交，待结果</strong></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">QS World University Rankings 2027综合 73；QS Physics &amp; Astronomy 2026 32；最新QS综合或Physics &amp; Astronomy前100已核。</td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Academic / Research；M1+M2 2年 /120 ECTS；核心Physics、numerical methods与research internship；joint Paris Physics Master路线。<a href="https://master.physique.sorbonne-universite.fr/fr/candidatures-inscription.html" style="color:inherit"><br><br><strong>申请周期：</strong><br>启动待核 → 截止待核；2027 English M1专属窗口未核实</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Physics licence / equivalent；未公开数值最低或典型录取GPA。 Typical admitted GPA未公开/未核；不以最低条件代替典型竞争水平。；Physics核心与数学；astro / cosmology / high-energy / numerical methods适合现有研究。</td>
@@ -533,8 +535,8 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 | 项目 | Cohort / 推荐与导师 / 状态 |
 |---|---|
 | PSL / ENS · ICFP | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；ICFP官方材料清单明确M1需2 Letters of Reference；M2是两位referees联系信息。本科学历申请M1，2027平台及推荐提交截止仍需复核。 有interview。；官方核心页面已访问；2027未发布字段待更新 |
-| IP Paris · High Energy Physics | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；2名academic references在线提交；CV / motivation /transcripts。；官方核心页面已访问；2027未发布字段待更新 |
-| Sorbonne · Paris Physics Master | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；PPM-specific references与专属eCandidat入口待核；不统一套MonMaster。；官方核心页面已访问；2027未发布字段待更新 |
+| IP Paris · High Energy Physics | **已提交**（2026-12-20 申请人确认）；未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；2名academic references在线提交；CV / motivation /transcripts。；官方核心页面已访问；2027未发布字段待更新 |
+| Sorbonne · Paris Physics Master | **已提交**（2026-12-20 申请人确认）；未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；PPM-specific references与专属eCandidat入口待核；不统一套MonMaster。；官方核心页面已访问；2027未发布字段待更新 |
 | Paris-Saclay · General Physics | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；M1 General Physics入学清单未列必交推荐信，只列Referring contact information且括注compulsory for non-international applicants；固定人数未列。国际奖学金如适用须2位references在线推荐。不能把奖学金要求套成入学必交2封。；官方核心页面已访问；2027未发布字段待更新 |
 | Paris Cité · Paris Physics Master | 未公开硕士年度录取规模；不以全系研究生人数或奖学金名额替代。；联合英语项目推荐信数量、导师要求及完整申请清单待核；准备成绩、在读/学位证明、CV、动机信与课程说明。；已核官方项目与招生正文；个人资格、研究名额和2027资金仍需审核 |
 

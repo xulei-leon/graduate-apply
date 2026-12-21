@@ -1,8 +1,10 @@
 # McGill University — Master of Science (M.Sc.) Physics (Thesis)
 
+**申请状态：已提交，待结果**（申请人于 2026-12-20 确认）。[申请进展表](../application/README.md#submissions)
+
 **2027入学学校记录｜加拿大｜核查/访问尝试：2026-10-02**
 
-本轮状态：**官方核心页面已访问；2027未发布字段待更新**。申请资格仍以学校对正式成绩、课程及学位的审核为准。
+招生信息核查状态：**官方核心页面已访问；2027未发布字段待更新**。申请资格仍以学校对正式成绩、课程及学位的审核为准。
 
 ## 项目事实
 
@@ -45,7 +47,7 @@ QS World University Rankings 2027综合 30；QS Physics & Astronomy 2026 61。
 | Difficulty | Reach；申请规划判断，非百分比录取率。 |
 | 申请优先级 | 冲刺；门槛边缘；计算物理：列有课程 |
 | 当前资格焦点 | 大学最低3.0；系级门槛及竞争分布未公开。 |
-| 下一步 | 准备可信的科研贡献说明和2封推荐，先核当前导师接收情况。 |
+| 下一步 | 核对 2 封推荐信是否收到、材料是否齐全，跟进院系通知。 |
 
 HY：UofT Physics，CGPA3.0/4.0，GRE General317/Q166，预计2027年6月毕业。MaNGA暗物质晕c–M Bayesian/PyMC与Higgs四轻子统计推断可作为本人研究证据；手稿提交、作者顺序与强推荐按最新背景记录，不将探索性结果包装为已发表成果。CGPA不能代替final-year/last-two-years/major average，English degree不自动代表每校免试。
 

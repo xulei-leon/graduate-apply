@@ -1,8 +1,10 @@
 # University of Alberta — Master of Science in Physics
 
+**申请状态：已提交，待结果**（申请人于 2026-12-21 确认）。[申请进展表](../application/README.md#submissions)
+
 **2027入学学校记录｜加拿大｜核查/访问尝试：2026-10-02**
 
-本轮状态：**排名已核；核心招生来源403，信息未闭环**。申请资格仍以学校对正式成绩、课程及学位的审核为准。
+招生信息核查状态：**排名已核；核心招生来源403，信息未闭环**。申请资格仍以学校对正式成绩、课程及学位的审核为准。
 
 ## 项目事实
 
@@ -43,9 +45,9 @@ QS World University Rankings 2027综合 96；QS Physics & Astronomy 2026 201-250
 |---|---|
 | Match | Medium — 旧分析显示物理研究方向可作候选；未得到当前方法/课题证据，保守降为Medium。 |
 | Difficulty | Unknown；申请规划判断，非百分比录取率。 |
-| 申请优先级 | 待核心官网恢复；计算物理：待核 |
+| 申请优先级 | 提交后跟进；计算物理：待核 |
 | 当前资格焦点 | 当前GPA与招生条款无法重新核实。 |
-| 下一步 | 恢复官网后优先核GPA、导师、截止和资助；目前只保留排名候选，不标成可申请主申。 |
+| 下一步 | 按申请系统核对推荐信要求和材料接收情况，跟进补件、资助及录取通知。 |
 
 HY：UofT Physics，CGPA3.0/4.0，GRE General317/Q166，预计2027年6月毕业。MaNGA暗物质晕c–M Bayesian/PyMC与Higgs四轻子统计推断可作为本人研究证据；手稿提交、作者顺序与强推荐按最新背景记录，不将探索性结果包装为已发表成果。CGPA不能代替final-year/last-two-years/major average，English degree不自动代表每校免试。
 

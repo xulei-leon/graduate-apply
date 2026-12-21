@@ -1,10 +1,12 @@
 # McMaster — 硕士申请材料
 
+**申请进展（2026-12-20 申请人确认）**  [MSc Physics and Astronomy](../../../physics-master/McMaster_MSc_Physics_Astronomy.md) 已提交，待结果。[Computational Science and Engineering](../../../ds-master/Canada_McMaster_Computational_Science_Engineering.md) 也已提交，待结果。两项分别跟进，CSE 具体路径待核。[申请进展表](../../README.md#submissions)
+
 > 科研描述更新：2026-11-02。Higgs 采用[当前在研项目口径](../../README.md#higgs-research-update-20261102)；原报告与招生／论文来源核查日期保留，本次未重新核查外部来源。
 
 > **导出件状态（2026-11-02）：** [Statement of Interest-Hongyi Xu-McMaster physics.docx](Statement%20of%20Interest-Hongyi%20Xu-McMaster%20physics.docx) 已于 2026-11-02 同步当前科研描述，并完成正文与排版核验。报告保留原有招生信息核查日期。
 
-本目录保存 Fall 2027 两份文书：**M.Sc. in Computational Science and Engineering 通用 PS** 与 **M.Sc. in Physics and Astronomy（Thesis）PS**。原 CSE Thesis 与 Project 两稿于 **2026-10-25** 合并，旧合并稿为 `McMaster_PS_MSc_CSE_en.md`；当前使用11-16提交的新稿 [McMaster_CSE_Statement.md](McMaster_CSE_Statement.md)／[1页PDF](McMaster_CSE_Statement.pdf)；Project 单独稿已按用户要求删除。合并稿围绕两条路径共有的科学计算兴趣、方法训练与导师指导下的研究展开；正式申请仍需选择相应路径，通用文书不表示两条路径会被同时审理。
+本目录保存 Fall 2027 两份文书：**M.Sc. in Computational Science and Engineering 通用 PS** 与 **M.Sc. in Physics and Astronomy（Thesis）PS**。原 CSE Thesis 与 Project 两稿于 **2026-10-25** 合并，旧合并稿为 `McMaster_PS_MSc_CSE_en.md`；当前使用11-16提交的新稿 [McMaster_CSE_Statement.md](McMaster_CSE_Statement.md)／[1页PDF](McMaster_CSE_Statement.pdf)；Project 单独稿已按用户要求删除。合并稿围绕两条路径共有的科学计算兴趣、方法训练与导师指导下的研究展开；实际申报路径待查回执，通用文书不表示两条路径会被同时审理。
 
 **Physics and Astronomy 原套磁材料：**整理与官方来源核查：**2026-10-03**。地区：Canada。目标：Fall 2027 **M.Sc. in Physics and Astronomy（Thesis）**，Department of Physics & Astronomy，McMaster University。首次联系草稿，**尚未发送**；既往联系历史待申请人确认。
 
@@ -12,7 +14,7 @@
 
 | 文件 | 用途 |
 |---|---|
-| [McMaster_CSE_Statement.md](McMaster_CSE_Statement.md) / [PDF](McMaster_CSE_Statement.pdf) | 当前 Fall 2027 CSE M.Sc. 文书；2026-11-20核对PDF为1页，提取文字与MD一致；实际申请路径仍待固定 |
+| [McMaster_CSE_Statement.md](McMaster_CSE_Statement.md) / [PDF](McMaster_CSE_Statement.pdf) | 当前 Fall 2027 CSE M.Sc. 文书；2026-11-20核对PDF为1页，提取文字与MD一致；实际申请路径待核 |
 | [McMaster_PS_MSc_CSE_en.md](McMaster_PS_MSc_CSE_en.md) | 10-25历史合并稿，正文479词；当前入口已更新为上行新稿 |
 | [Statement of Interest-Hongyi Xu-McMaster physics.md](Statement%20of%20Interest-Hongyi%20Xu-McMaster%20physics.md) / [DOCX](Statement%20of%20Interest-Hongyi%20Xu-McMaster%20physics.docx) | Fall 2027 Physics and Astronomy thesis MSc 英文 PS；Wadsley / Parker 的模拟与观测研究匹配 |
 | [英文 CV](../../CV/CV_en.md) / [中文 CV](../../CV/CV_cn.md) | 共享的现行 CV；MaNGA 旋转曲线与暗物质晕为主 |
@@ -132,4 +134,4 @@ PS 以 [PS_MSc_en.md](../../CV/PS_MSc_en.md) 和 [CV_en.md](../../CV/CV_en.md) �
 
 ## 当前CSE文书核对（2026-11-20）
 
-11-16提交新增的 [McMaster_CSE_Statement.md](McMaster_CSE_Statement.md) 与 [McMaster_CSE_Statement.pdf](McMaster_CSE_Statement.pdf) 为当前成稿。PDF为1页，含标题署名共590个空白分词；提取文字与Markdown按字母数字归一后完全一致，文本块均在页面内。旧479词稿保留历史；本轮未改写文书、未重导出PDF，Thesis／Course-Research Project仍须在真实申请表中固定。招生字段核查日期不因此更新。
+11-16提交新增的 [McMaster_CSE_Statement.md](McMaster_CSE_Statement.md) 与 [McMaster_CSE_Statement.pdf](McMaster_CSE_Statement.pdf) 为当前成稿。PDF为1页，含标题署名共590个空白分词；提取文字与Markdown按字母数字归一后完全一致，文本块均在页面内。旧479词稿保留历史；本轮未改写文书、未重导出PDF，Thesis／Course-Research Project 的实际选择待查回执。招生字段核查日期不因此更新。

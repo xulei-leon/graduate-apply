@@ -1,8 +1,10 @@
 # McMaster University — M.Sc. in Physics and Astronomy
 
+**申请状态：已提交，待结果**（申请人于 2026-12-20 确认）。与同校计算科学申请分别跟进。[申请进展表](../application/README.md#submissions)
+
 **2027入学学校记录｜加拿大｜核查/访问尝试：2026-10-02**
 
-本轮状态：**官方核心页面已访问；2027未发布字段待更新**。申请资格仍以学校对正式成绩、课程及学位的审核为准。
+招生信息核查状态：**官方核心页面已访问；2027未发布字段待更新**。申请资格仍以学校对正式成绩、课程及学位的审核为准。
 
 ## 项目事实
 
@@ -45,7 +47,7 @@ QS World University Rankings 2027综合 174；QS Physics & Astronomy 2026 201-25
 | Difficulty | Reach；申请规划判断，非百分比录取率。 |
 | 申请优先级 | 条件备选；先核成绩；计算物理：与理论物理合列 |
 | 当前资格焦点 | Honours Physics/Astronomy；数值GPA未核闭环。 |
-| 下一步 | 补查正式graduate calendar数值要求；以研究课题和推荐信质量决定是否升级优先。 |
+| 下一步 | 核对物理项目的推荐信和补件通知，单独跟进导师及资助消息。 |
 
 HY：UofT Physics，CGPA3.0/4.0，GRE General317/Q166，预计2027年6月毕业。MaNGA暗物质晕c–M Bayesian/PyMC与Higgs四轻子统计推断可作为本人研究证据；手稿提交、作者顺序与强推荐按最新背景记录，不将探索性结果包装为已发表成果。CGPA不能代替final-year/last-two-years/major average，English degree不自动代表每校免试。
 

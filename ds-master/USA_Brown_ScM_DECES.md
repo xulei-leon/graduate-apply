@@ -1,5 +1,7 @@
 # Brown University — Master of Science in Data-Enabled Computational Engineering and Science
 
+**申请状态：计划申请**（2026-12-21 申请人确认）。与 [Brown 物理](../physics-master/Brown_ScM_Physics.md) 分开准备，见[申请计划](../application/README.md#planned)。
+
 地区：United States | 目标：Fall 2027 | 匹配：High | 难度：Reach
 
 | 字段 | 官方事实 / 证据边界 |
@@ -28,6 +30,10 @@
 | Match | High：数值建模、应用数学、data assimilation 与 scientific ML 可衔接两项物理计算研究 |
 | Difficulty / Priority | Reach；应撤销“比较容易”，若继续计算科学/Physics PhD 值得有针对性申请 |
 | Last verified | 2026-10-19：项目、2026–2027 费用及 QS 官方表格均已读；补核 Admission、FAQ、校级截止表及公开申请入口，确认年度 09-01 开放规则 |
+
+## 申请准备
+
+核对 Fall 2027 申请清单，确定培养路径，单独落实 3 位推荐人。文书重点说明物理建模、统计推断和科学计算经历。
 
 ## 对申请人的判断
 

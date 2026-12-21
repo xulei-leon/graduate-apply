@@ -194,11 +194,11 @@
         ]
       ],
       "reason": "官网明确覆盖暗物质、天文及粒子研究，适合Bayesian和Higgs科研叙述。",
-      "action": "先计算三、四年级课程均分并核80%等效，再谈faculty匹配；2027deadline尚未配置。",
+      "action": "核对成绩单和 3 封推荐信的接收状态。此前记录的推荐截止日为 2026-12-31，以本人申请系统为准。",
       "notes": "",
       "kind": "Academic / Research",
       "tuition": "官网当前International first-year tuition CAD10,081.65；页面未承诺这是2027费率。",
-      "status": "官方核心页面已访问；2027未发布字段待更新",
+      "status": "已提交，待结果（申请人于 2026-12-20 确认）；官方核心页面已访问；2027未发布字段待更新",
       "deadline_status": "待发布",
       "cohort": "官网显示50名在读学生；不是年度cohort。",
       "verified": "2026-10-02",
@@ -278,7 +278,9 @@
       "priority_before_computational_audit": "冲刺；导师方向先匹配",
       "summary_high_rank": true,
       "highlight_color": "#FFD9E6",
-      "priority_marker_updated": "2026-10-09"
+      "priority_marker_updated": "2026-10-09",
+      "application_status": "已提交",
+      "application_status_confirmed": "2026-12-20"
     },
     {
       "country": "Canada",
@@ -319,11 +321,11 @@
         ]
       ],
       "reason": "粒子、宇宙学及天体物理研究与申请人的两段科研方向相符；具体课题和导师名额尚未落实。",
-      "action": "准备可信的科研贡献说明和2封推荐，先核当前导师接收情况。",
+      "action": "核对 2 封推荐信是否收到、材料是否齐全，跟进院系通知。",
       "notes": "系与大学Winter截止存在差异，本轮只规划Fall，不混用Winter日历。",
       "kind": "Academic / Research",
       "tuition": "2027学费未核实；须使用本人国际学生费率报价。",
-      "status": "官方核心页面已访问；2027未发布字段待更新",
+      "status": "已提交，待结果（申请人于 2026-12-20 确认）；官方核心页面已访问；2027未发布字段待更新",
       "deadline_status": "年度规则，2027批次待确认",
       "cohort": "未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。",
       "verified": "2026-10-02",
@@ -420,7 +422,9 @@
       },
       "priority_before_computational_audit": "冲刺；门槛边缘",
       "summary_high_rank": true,
-      "highlight_color": "#FFD9E6"
+      "highlight_color": "#FFD9E6",
+      "application_status": "已提交",
+      "application_status_confirmed": "2026-12-20"
     },
     {
       "country": "Canada",
@@ -547,7 +551,7 @@
       "rank_key": "University of Alberta",
       "match": "Medium",
       "difficulty": "Unknown",
-      "priority": "待核心官网恢复；计算物理：待核",
+      "priority": "提交后跟进；计算物理：待核",
       "qualification": "当前GPA与招生条款无法重新核实。",
       "duration": "旧档约2年；本轮未重新核实",
       "research": "旧档为thesis MSc；当前学位规则待恢复后核实。",
@@ -569,11 +573,11 @@
         ]
       ],
       "reason": "旧分析显示物理研究方向可作候选；未得到当前方法/课题证据，保守降为Medium。",
-      "action": "恢复官网后优先核GPA、导师、截止和资助；目前只保留排名候选，不标成可申请主申。",
+      "action": "按申请系统核对推荐信要求和材料接收情况，跟进补件、资助及录取通知。",
       "notes": "此档保留历史值且逐项标明未更新；last-verified表示本轮访问尝试，不表示403页面条款已核。",
       "kind": "Academic / Research",
       "tuition": "2027学费未核实；须使用本人国际学生费率报价。",
-      "status": "排名已核；核心招生来源403，信息未闭环",
+      "status": "已提交，待结果（申请人于 2026-12-21 确认）；排名已核；核心招生来源403，信息未闭环",
       "deadline_status": "年度规则，2027批次待确认",
       "cohort": "未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。",
       "verified": "2026-10-02",
@@ -652,7 +656,9 @@
       },
       "priority_before_computational_audit": "待核心官网恢复",
       "summary_high_rank": false,
-      "highlight_color": "#FFFF00"
+      "highlight_color": "#FFFF00",
+      "application_status": "已提交",
+      "application_status_confirmed": "2026-12-21"
     },
     {
       "country": "Canada",
@@ -689,11 +695,11 @@
         ]
       ],
       "reason": "官网明确计算/理论、天体和粒子研究，能承接科学计算与推断经历。",
-      "action": "补查正式graduate calendar数值要求；以研究课题和推荐信质量决定是否升级优先。",
+      "action": "核对物理项目的推荐信和补件通知，单独跟进导师及资助消息。",
       "notes": "",
       "kind": "Academic / Research",
       "tuition": "2027学费未核实；须使用本人国际学生费率报价。",
-      "status": "官方核心页面已访问；2027未发布字段待更新",
+      "status": "已提交，待结果（申请人于 2026-12-20 确认）；官方核心页面已访问；2027未发布字段待更新",
       "deadline_status": "年度规则，2027批次待确认",
       "cohort": "未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。",
       "verified": "2026-10-02",
@@ -786,7 +792,9 @@
       },
       "priority_before_computational_audit": "条件备选；先核成绩",
       "summary_high_rank": false,
-      "highlight_color": "#FFFF00"
+      "highlight_color": "#FFFF00",
+      "application_status": "已提交",
+      "application_status_confirmed": "2026-12-20"
     },
     {
       "country": "Canada",
@@ -2181,11 +2189,11 @@
         ]
       ],
       "reason": "2026-10-22独立档案确认暗物质/统计、Higgs/AI及PHYS2600/2640/2550；2027硕士指导名额待核。",
-      "action": "选thesis route，准备3封推荐并确认论文/推荐数量冲突；GPA低于常见竞争者，定位冲刺。",
+      "action": "按优先轮准备物理文书和 3 位推荐人，核对申请系统要求的封数、论文选项及 2027 批次截止日期。",
       "notes": "",
       "kind": "Academic / Research或coursework option",
       "tuition": "2027学费未核实；须使用本人国际学生费率报价。",
-      "status": "官方核心页面已访问；2027未发布字段待更新",
+      "status": "计划申请（申请人于 2026-12-21 确认）；官方核心页面已访问；2027未发布字段待更新",
       "deadline_status": "年度规则；2027批次待核",
       "cohort": "未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。",
       "verified": "2026-10-02",
@@ -2264,7 +2272,9 @@
       },
       "priority_before_computational_audit": "优先冲刺；自费",
       "summary_high_rank": false,
-      "highlight_color": "#FFD9E6"
+      "highlight_color": "#FFD9E6",
+      "application_status": "计划申请",
+      "application_status_confirmed": "2026-12-21"
     },
     {
       "country": "USA",
@@ -3920,11 +3930,11 @@
         ]
       ],
       "reason": "英语研究路径含数值方法、astro/cosmology与HEP，适合申请人科研方向。",
-      "action": "确认English PPM具体注册学校及M1渠道；保持joint Paris Cité只算同一候选，不重复增加名额。",
+      "action": "跟进索邦的补件和录取通知。联合项目只记录一次，Paris Cité 不另计。",
       "notes": "Sorbonne专属站本轮TLS证书验证失败，未关闭TLS验证；学位内容由Sorbonne及共同授予方Paris Cité官方正文交叉确认。",
       "kind": "Academic / Research",
       "tuition": "2027学费未核实；须使用本人国际学生费率报价。",
-      "status": "官方核心页面已访问；2027未发布字段待更新",
+      "status": "已提交，待结果（申请人于 2026-12-20 确认）；官方核心页面已访问；2027未发布字段待更新",
       "deadline_status": "专属2027入口待重新核实",
       "cohort": "未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。",
       "verified": "2026-10-02",
@@ -4021,7 +4031,9 @@
         "source": "france/France_Physics_Masters_Rankings_2026_2027.md",
         "recorded": "2026-10-07",
         "display_label": "US News Physics"
-      }
+      },
+      "application_status": "已提交",
+      "application_status_confirmed": "2026-12-20"
     },
     {
       "country": "France",
@@ -4062,11 +4074,11 @@
         ]
       ],
       "reason": "HEP、长研究实习和M2 thesis直接对应H→ZZ*推断项目，是本轮研究主题最贴近的法国冲刺。",
-      "action": "以National Master M1申请，突出本人完成的统计推断贡献；不申请错为自动带资助PhD Track。",
+      "action": "按回执核对所选方向、轮次及推荐信接收情况，跟进结果通知。",
       "notes": "",
       "kind": "Academic / Research",
       "tuition": "2027学费未核实；须使用本人国际学生费率报价。",
-      "status": "官方核心页面已访问；2027未发布字段待更新",
+      "status": "已提交，待结果（申请人于 2026-12-20 确认）；官方核心页面已访问；2027未发布字段待更新",
       "deadline_status": "仅公布2026周期，2027待发布",
       "cohort": "未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。",
       "verified": "2026-10-02",
@@ -4183,7 +4195,9 @@
         "source": "france/France_Physics_Masters_Rankings_2026_2027.md",
         "recorded": "2026-10-07",
         "display_label": "US News Physics"
-      }
+      },
+      "application_status": "已提交",
+      "application_status_confirmed": "2026-12-20"
     },
     {
       "country": "France",
@@ -6010,7 +6024,8 @@
           "McMaster",
           "Queen’s",
           "Western"
-        ]
+        ],
+        "submitted_count": 4
       },
       {
         "country": "Australia",
@@ -6030,7 +6045,8 @@
           "Northwestern",
           "Brown",
           "UT Austin"
-        ]
+        ],
+        "planned_count": 1
       },
       {
         "country": "France",
@@ -6042,7 +6058,8 @@
           "PSL / ENS",
           "Sorbonne",
           "IP Paris"
-        ]
+        ],
+        "submitted_count": 2
       },
       {
         "country": "Germany",
@@ -6069,7 +6086,9 @@
     "selected_total": 39,
     "priority_total": 19,
     "count_basis": "学校记录数；黄色或粉红色标记学校为优先申请。ANU浅绿色表示已获offer，不计入优先申请。",
-    "reach_priority_total": 8
+    "reach_priority_total": 8,
+    "submitted_total": 6,
+    "planned_total": 1
   },
   "computational_physics_audit": {
     "checked": "2026-10-05",

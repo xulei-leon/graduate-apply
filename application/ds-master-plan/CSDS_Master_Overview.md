@@ -1,5 +1,9 @@
 # Summary · 项目数量汇总
 
+**申请计划（2026-12-21）**　申请人确认[布朗大学 DECES](../../ds-master/USA_Brown_ScM_DECES.md) 为**计划申请**，与物理项目分开跟进。
+
+**申请进展（2026-12-20）**　申请人确认 [McMaster CSE](../../ds-master/Canada_McMaster_Computational_Science_Engineering.md) 已提交，待结果。具体学位及培养路径待核。与同校物理硕士分别列入[申请进展表](../README.md#submissions)。
+
 > 科研描述更新：2026-11-02。Higgs 采用[当前在研项目口径](../README.md#higgs-research-update-20261102)；原报告与招生／论文来源核查日期保留，本次未重新核查外部来源。
 
 本总览参照 [Physics_Masters_Overview.md](../phy-master-plan/Physics_Masters_Overview.md) 的信息结构，汇总 **Chicago、USC、Brown、McMaster四校的五个硕士项目／项目组**，覆盖美国与加拿大。McMaster CSE 的 MSc、MASc、MEng 路径合并为一个项目组，不重复计数。
@@ -84,8 +88,8 @@
 | 项目 | 当前优先级 | 与申请目标的关系 |
 |---|---|---|
 | Chicago、USC两项 | 保留用户冲刺意向；**先补核心官方条件** | 未核学制、资格和研究安排前，不列为已确认可投递项目；三项Match/Difficulty均保持Unknown |
-| Brown DECES | **学术方向契合的Reach**，撤销“比较容易”判断 | 若继续scientific computing或准备Physics/相关PhD，优先比较Thesis；若行业目标，比较Professional与Non-Thesis |
-| McMaster CSE | **优先补核资格与路径，High / Unknown** | 若读博优先核MSc Thesis及相关导师；若就业比较MSc Project／MEng的资格与项目训练，不将专业相似视为录取容易 |
+| Brown DECES | **计划申请**，High / Reach | 若继续scientific computing或准备Physics/相关PhD，优先比较Thesis；若行业目标，比较Professional与Non-Thesis |
+| McMaster CSE | **已提交，待结果**；High / Unknown | 若读博优先核MSc Thesis及相关导师；若就业比较MSc Project／MEng的资格与项目训练，不将专业相似视为录取容易 |
 
 **USC并申：** 中央每term最多3个项目，使用同一账号；撤回不重置上限。指定两项未超过中央上限，Viterbi组合、各自材料及收费仍待核。不能推断一份费用覆盖三项。
 

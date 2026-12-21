@@ -1,5 +1,7 @@
 # Alberta — Marie-Cécile Piro 定制材料
 
+**申请进展（2026-12-21 申请人确认）**　[MSc Physics](../../../physics-master/UAlberta_MSc_Physics.md) 已提交，待结果。[申请进展表](../../README.md#submissions)
+
 > 科研描述更新：2026-11-02。Higgs 采用[当前在研项目口径](../../README.md#higgs-research-update-20261102)；原报告与招生／论文来源核查日期保留，本次未重新核查外部来源。
 
 > **导出件状态（2026-11-02）：** [SoP-Hongyi Xu-Alberta.docx](SoP-Hongyi%20Xu-Alberta.docx) 已于 2026-11-02 同步当前科研描述，并完成正文与排版核验。报告保留原有招生信息核查日期。
@@ -62,7 +64,7 @@ PS 以 [PS_MSc_en.md](../../CV/PS_MSc_en.md) 和 [CV_en.md](../../CV/CV_en.md) �
 | 近三年代表作：首读 | *Directional dark matter signatures of the Large Magellanic Cloud*（2026），Piro 为三位作者之一：https://arxiv.org/abs/2606.12535 |
 | 近三年代表作：补充 | *Demonstration of Efficient Radon Removal by Silver-Zeolite in a Dark Matter Detector*（arXiv 初版 2025；2026 修订），Piro 合著：https://arxiv.org/abs/2505.07979 。只作仪器方向背景，不列为本批必读 |
 | 招生 | 未核到 Fall 2027 MSc 名额或停止招生声明；**名额未知**，不能标成已开放 |
-| 是否联系 | 建议联系，先问 MSc 计算／分析课题及经费，再投入正式申请 |
+| 是否联系 | 建议联系，了解 MSc 计算／分析课题及经费 |
 | 邮箱 | 学校目录：`mariecci@ualberta.ca` |
 | 联系状态 | Not contacted（本轮未发送；既往历史待本人确认），不是已回复或已接收 |
 

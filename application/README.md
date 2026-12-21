@@ -1,5 +1,32 @@
 # 申请材料与硕士申请规划
 
+<a id="submissions"></a>
+## 2027 入学硕士申请进展
+
+截至 2026-12-21，**6 所学校的 7 项申请已提交，待结果**。其中加拿大 5 项、法国 2 项，按专业分为物理 6 项、计算科学 1 项。另计划申请[布朗大学的 2 个硕士项目](#planned)。
+
+申请人于 12 月 20 日确认首批 6 项，12 月 21 日补充确认 University of Alberta 物理硕士。确认日期不代表实际提交日。各项提交日期、回执编号、推荐信及材料接收情况尚未登记。
+
+| 地区 | 学校 | 申请项目 | 申请状态 | 后续跟进 |
+|---|---|---|---|---|
+| 加拿大 | UBC | [MSc Physics](../physics-master/UBC_MSc_Physics.md) | **已提交** | 核对成绩单和 3 封推荐信的接收状态。此前记录的推荐截止日为 2026-12-31，以本人申请系统为准。 |
+| 加拿大 | McGill | [MSc Physics](../physics-master/McGill_MSc_Physics.md) | **已提交** | 核对 2 封推荐信是否收到、材料是否齐全，跟进院系通知。 |
+| 加拿大 | University of Alberta | [MSc Physics](../physics-master/UAlberta_MSc_Physics.md) | **已提交** | 按申请系统核对推荐信要求和材料接收情况，跟进补件、资助及录取通知。 |
+| 加拿大 | McMaster | [MSc Physics and Astronomy](../physics-master/McMaster_MSc_Physics_Astronomy.md) | **已提交** | 核对物理项目的推荐信和补件通知，单独跟进导师及资助消息。 |
+| 加拿大 | McMaster | [Computational Science and Engineering](../ds-master/Canada_McMaster_Computational_Science_Engineering.md) | **已提交** | 核对实际学位及 Thesis／Project 路径，单独跟进 CSE 材料。 |
+| 法国 | Sorbonne Université（索邦） | [Paris Physics Master](../physics-master/Sorbonne_Master_FundamentalPhysics.md) | **已提交** | 跟进索邦的补件和录取通知。联合项目只记录一次，Paris Cité 不另计。 |
+| 法国 | Institut Polytechnique de Paris（IP Paris） | [M1 Physics](../physics-master/IPParis_Master_Physics_HEP.md) | **已提交** | 按回执核对所选方向、轮次及推荐信接收情况，跟进结果通知。 |
+
+<a id="planned"></a>
+### 计划申请
+
+2026-12-21，申请人确认计划申请美国 Brown University（布朗大学）的两个硕士项目。
+
+| 申请项目 | 状态 | 下一步 |
+|---|---|---|
+| [Sc.M. in Physics](../physics-master/Brown_ScM_Physics.md) | **计划申请** | 物理项目的推荐信要求有 2 封和 3 封两种说法，先准备 3 位推荐人，再按系统清单确认。 |
+| [Sc.M. in Data-Enabled Computational Engineering and Science（DECES）](../ds-master/USA_Brown_ScM_DECES.md) | **计划申请** | 确定培养路径，准备计算工程文书及 3 封推荐信，单独跟进邀请。 |
+
 <a id="higgs-research-update-20261102"></a>
 ## Higgs 科研描述更新（2026-11-02）
 

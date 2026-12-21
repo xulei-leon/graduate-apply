@@ -1,8 +1,10 @@
 # Institut Polytechnique de Paris — Master Physics — M1 / M2 High Energy Physics
 
+**申请状态：已提交，待结果**（申请人于 2026-12-20 确认）。按物理硕士登记，HEP 是原计划首选方向，实际填报方向和轮次待核。[申请进展表](../application/README.md#submissions)
+
 **2027入学学校记录｜法国｜核查/访问尝试：2026-10-02**
 
-本轮状态：**2027申请窗口已确认（2026-10-16）；其余未发布字段待更新**。申请资格仍以学校对正式成绩、课程及学位的审核为准。
+招生信息核查状态：**2027申请窗口已确认（2026-10-16）；其余未发布字段待更新**。申请资格仍以学校对正式成绩、课程及学位的审核为准。
 
 ## 项目事实
 
@@ -44,7 +46,7 @@ QS World University Rankings 2027综合 43；QS Physics & Astronomy 2026 45。
 | Difficulty | Reach；申请规划判断，非百分比录取率。 |
 | 申请优先级 | 科研最贴近；强冲刺；计算相关：数值物理课程 |
 | 当前资格焦点 | 扎实Physics与数学；本科入口M1。 |
-| 下一步 | 以National Master M1申请，突出本人完成的统计推断贡献；不申请错为自动带资助PhD Track。 |
+| 下一步 | 按回执核对所选方向、轮次及推荐信接收情况，跟进结果通知。 |
 
 HY：UofT Physics，CGPA3.0/4.0，GRE General317/Q166，预计2027年6月毕业。MaNGA暗物质晕c–M Bayesian/PyMC与Higgs四轻子统计推断可作为本人研究证据；手稿提交、作者顺序与强推荐按最新背景记录，不将探索性结果包装为已发表成果。CGPA不能代替final-year/last-two-years/major average，English degree不自动代表每校免试。
 

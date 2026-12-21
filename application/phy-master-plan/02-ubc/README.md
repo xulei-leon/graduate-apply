@@ -1,6 +1,8 @@
 # UBC — Ludovic Van Waerbeke 定制材料
 
-> **现行 SOI 篇幅核对（2026-11-02）：** 按空白分词、不含小标题，Perseverance 213 词、Independence 214 词，均为原稿已有超出 200 词要求的情况；本轮保留这两节 MaNGA 内容。涉及 Higgs 的 Teamwork and community 为 196 词，Research experience and research fit with UBC 为 496 词，分别在 200／500 词范围内。提交前仍需压缩前两节。要求依据随原 DOCX 保存的[截图](assets/UBC-statement-of-interest-requirements.png)，未重新核查 portal。
+**申请进展（2026-12-20 申请人确认）**  [MSc Physics](../../../physics-master/UBC_MSc_Physics.md) 已提交，待结果。[申请进展表](../../README.md#submissions)
+
+> **现行 SOI 篇幅核对（2026-11-02）：** 按空白分词、不含小标题，Perseverance 213 词、Independence 214 词，均为原稿已有超出 200 词要求的情况；本轮保留这两节 MaNGA 内容。涉及 Higgs 的 Teamwork and community 为 196 词，Research experience and research fit with UBC 为 496 词，分别在 200／500 词范围内。以上字数仅对应本地稿，实际递交版本未核。要求依据随原 DOCX 保存的[截图](assets/UBC-statement-of-interest-requirements.png)，未重新核查 portal。
 
 > 科研描述更新：2026-11-02。Higgs 采用[当前在研项目口径](../../README.md#higgs-research-update-20261102)；原报告与招生／论文来源核查日期保留，本次未重新核查外部来源。
 
@@ -8,7 +10,7 @@
 
 整理与最后核查：2026-09-29。地区：Canada。目标：Fall 2027 **Master of Science in Astronomy (MSc)**，The University of British Columbia，Department of Physics & Astronomy。
 
-**本批 UBC 目标导师。** 用户指定以 MaNGA 项目为主要申请依据；Alison Lister 保留为[粒子物理备选](../ubc-alison-lister/README.md)。这是导师咨询材料包，邮件未发送，正式申请未提交；既往联系记录仍待申请人确认。
+**本批 UBC 目标导师。** 用户指定以 MaNGA 项目为主要申请依据；Alison Lister 保留为[粒子物理备选](../ubc-alison-lister/README.md)。这是导师咨询材料包，咨询邮件未发送，Physics MSc 申请已提交；既往联系记录仍待申请人确认。
 
 ## 材料
 
@@ -41,7 +43,7 @@ PS 以 [PS_MSc_en.md](../../CV/PS_MSc_en.md) 和 [CV_en.md](../../CV/CV_en.md) �
 
 最新访问状态以本次复核为准：G+PS 项目及两位导师资料取得相关正文；两条 PHAS 链接虽为 HTTP 200，但返回 blocked 提示，不能算作本次已取得项目／导师正文。Fall 2027 导师名额未核实；Van Waerbeke 的 Students Wanted 为 N/A，Lister 的 interested in collaborations 不能解释为学生招生公告。项目页 Statement of Interest 段为通用提示，https://phas.ubc.ca/graduate-program-prospective-students 亦未给出 PS 专属题目或字数上限；提交前仍需按 portal 题目和长度调整。**本节 Last-verified：2026-10-19**；下文 Astronomy 历史记录的日期与适用范围不变。
 
-正式申请还需按系统要求准备成绩单、3 位推荐人及其他文书；当前包不等于完成申请门户全部要求。
+申请已提交，成绩单和 3 封推荐信的接收状态以申请系统为准。
 
 ## 选择与定制依据
 

@@ -1,5 +1,9 @@
 # 数据科学硕士申请规划
 
+**申请计划（2026-12-21）**　申请人确认[布朗大学 DECES](../../ds-master/USA_Brown_ScM_DECES.md) 为**计划申请**，与物理项目分开跟进。
+
+**申请进展（2026-12-20）**　申请人确认 [McMaster CSE](../../ds-master/Canada_McMaster_Computational_Science_Engineering.md) 已提交，待结果。具体学位及培养路径待核。与同校物理硕士分别列入[申请进展表](../README.md#submissions)。
+
 > 科研描述更新：2026-11-02。Higgs 采用[当前在研项目口径](../README.md#higgs-research-update-20261102)；原报告与招生／论文来源核查日期保留，本次未重新核查外部来源。
 
 > **导出件状态（2026-11-02）：** [DS_Masters_Global_Survey_20261002.pdf](DS_Masters_Global_Survey_20261002.pdf) 已于 2026-11-02 同步当前科研描述，并完成正文与排版核验。报告保留原有招生信息核查日期。

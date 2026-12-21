@@ -1,5 +1,7 @@
 # IP Paris M1 Physics 动机信
 
+**申请进展（2026-12-20 申请人确认）**  [M1 Physics](../../../physics-master/IPParis_Master_Physics_HEP.md) 已提交，待结果。HEP 为文书中的首选方向，实际填报方向待核。[申请进展表](../../README.md#submissions)
+
 > 科研描述更新：2026-11-02。Higgs 采用[当前在研项目口径](../../README.md#higgs-research-update-20261102)；原报告与招生／论文来源核查日期保留，本次未重新核查外部来源。
 
 撰写及来源核查日期：**2026-10-19（Asia/Shanghai）**。目标入学时间：2027 年秋季。
