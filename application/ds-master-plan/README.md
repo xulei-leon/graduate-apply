@@ -16,6 +16,8 @@
 
 ## 调研与规划文档
 
+- [美国 ML 研究与技术型 DS 硕士 20 项决策表](US_ML_20_20261224/README.md) · [PDF](../../output/pdf/US_ML_20_Fall2027.pdf)　2026-12-24 核对，含 UCI ECE 专题、原七项对照和 3–5 项申请组合。独立比较，未更改申请状态。
+
 - [NYU计算物理与计算科学五项目分析](NYU_Computational_Masters_20261021.md)：Physics、Scientific Computing、GSAS Mathematics、Tandon Mathematical Sciences、Data Science，含2027招生缺口、论文门槛与学院政策差异。
 
 - [Brown DECES：培养设置与毕业去向](Brown_DECES_Outcomes.md)：精简培养设置，重点分析就业与读博；保留官网 60%／40% 去向汇总的统计边界和校友案例，不新增候选计数。
