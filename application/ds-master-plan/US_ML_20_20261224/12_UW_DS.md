@@ -1,9 +1,10 @@
-# 18　University of Wisconsin-Madison · M.S. in Data Science
+# 12　University of Wisconsin-Madison · M.S. in Data Science
 
 [返回 20 项比较](README.md)　/　United States　/　Fall 2027　/　最近核对 2026-12-24
 
 | 项目 | 说明 |
 |---|---|
+| 申请优先级 | 12 · 技术型补充（原序 18） |
 | 国家 / 学校 | United States · University of Wisconsin-Madison |
 | 学位 / 院系 | M.S. in Data Science · Statistics 与 Computer Sciences 联办 |
 | 方向 / 类型 | DS · 课程或实践主导 · 限额研究 |
@@ -12,12 +13,16 @@
 | 推荐 / GRE / GPA | 2 封，GRE 不要求，末 60 学分 GPA ≥3.0。 |
 | 英语要求与豁免 | 全英语授课有豁免路径，申请时点和具体审批待核。 |
 | 费用与资助（USD） | 当前 $1,600 × 30 = $48,000 纯学费。助研助教岗位不带本项目学费减免。 未获书面资助按自费。 |
-| 届别人数 / 典型录取成绩 | 未核实 |
-| 匹配 / 难度 | 高 / 条件匹配。统计计算扎实，研究上限低。 |
+| 新生人数 / 平均 GPA | 未核实 |
+| 匹配 / 难度 | 高 / 条件匹配。统计计算扎实，研究限 3 学分。 |
 | 学校初筛参考 | QS 学科 2026 统计 51–100 |
 | 数学统计（建议组合） | 统计推断、Bayesian Statistics |
 | 机器学习（建议组合） | ML 核心 |
 | 计算与实现（建议组合） | 算法、优化与数据管理 |
+
+## 本轮排序理由
+
+统计推断、算法与 ML 训练均衡，学费也有优势。可计入学位的研究只有 3 学分。
 
 ## 研究机制与读博准备
 

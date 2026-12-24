@@ -1,9 +1,10 @@
-# 13　New York University · M.S. in Computer Science
+# 17　New York University · M.S. in Computer Science
 
 [返回 20 项比较](README.md)　/　United States　/　Fall 2027　/　最近核对 2026-12-24
 
 | 项目 | 说明 |
 |---|---|
+| 申请优先级 | 17 · 有条件再选（原序 13） |
 | 国家 / 学校 | United States · New York University |
 | 学位 / 院系 | M.S. in Computer Science · Tandon / Computer Science and Engineering |
 | 方向 / 类型 | CS · 研究可选 · 课程 / 论文 |
@@ -12,12 +13,16 @@
 | 推荐 / GRE / GPA | 院级最低 3.0、信可选。GRE 见下。 |
 | 英语要求与豁免 | Tandon 国际生请主动申请英语豁免，勿假设自动免考。 |
 | 费用与资助（USD） | 学费单价未核，按 30 × 当届费率另加纽约食宿、保险。 未获书面资助按自费。 |
-| 届别人数 / 典型录取成绩 | 未核实 |
+| 新生人数 / 平均 GPA | 未核实 |
 | 匹配 / 难度 | 高 / 高冲刺。理科可申，补体系结构证据。 |
 | 学校初筛参考 | QS 学科 2026 CS 22 |
 | 数学统计（建议组合） | 算法与数据科学 |
 | 机器学习（建议组合） | Machine Learning |
 | 计算与实现（建议组合） | 系统、计算机基础与软件实现 |
+
+## 本轮排序理由
+
+有论文选项，物理背景可以申请。体系结构和 CS 辅修水平是缺口，优先同校 Courant。
 
 ## 研究机制与读博准备
 

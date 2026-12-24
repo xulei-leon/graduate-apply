@@ -16,7 +16,7 @@
 
 ## 调研与规划文档
 
-- [美国 ML 研究与技术型 DS 硕士 20 项决策表](US_ML_20_20261224/README.md) · [PDF](../../output/pdf/US_ML_20_Fall2027.pdf)　2026-12-24 核对，含 UCI ECE 专题、原七项对照和 3–5 项申请组合。独立比较，未更改申请状态。
+- [美国 ML 研究与技术型 DS 硕士 20 项决策表](US_ML_20_20261224/README.md) · [PDF](../../output/pdf/US_ML_20_Fall2027.pdf)　[九项申请难度与 Duke 录取统计](US_Nine_Admissions_20261224.md)　2026-12-24 更新。重点六项为 USC ECE MLDS、UCI ECE、Georgia Tech CSE、Brown DECES、Duke ECE ML/AI 和 NYU Courant Scientific Computing。含新旧排名对照与 3–5 项申请组合，未更改申请状态。
 
 - [NYU计算物理与计算科学五项目分析](NYU_Computational_Masters_20261021.md)：Physics、Scientific Computing、GSAS Mathematics、Tandon Mathematical Sciences、Data Science，含2027招生缺口、论文门槛与学院政策差异。
 

@@ -1,9 +1,10 @@
-# 12　Texas A&M University · M.S. in Computer Science
+# 15　Texas A&M University · M.S. in Computer Science
 
 [返回 20 项比较](README.md)　/　United States　/　Fall 2027　/　最近核对 2026-12-24
 
 | 项目 | 说明 |
 |---|---|
+| 申请优先级 | 15 · 有条件再选（原序 12） |
 | 国家 / 学校 | United States · Texas A&M University |
 | 学位 / 院系 | M.S. in Computer Science · College of Engineering / Computer Science and Engineering |
 | 方向 / 类型 | CS · 学术研究 · 论文必修 |
@@ -12,12 +13,16 @@
 | 推荐 / GRE / GPA | 信数、GRE 及跨系补课待核，勿套统计系规则。 |
 | 英语要求与豁免 | 多大在读的豁免与材料时点待核。 |
 | 费用与资助（USD） | 国际生全程金额未核。资助会被考虑，不能预先计入。 未获书面资助按自费。 |
-| 届别人数 / 典型录取成绩 | 未核实 |
-| 匹配 / 难度 | 高 / 高冲刺。论文必修，先核跨专业基础。 |
+| 新生人数 / 平均 GPA | 未核实 |
+| 匹配 / 难度 | 高 / 高冲刺。论文必修，CS 背景风险高。 |
 | 学校初筛参考 | QS 学科 2026 统计 46 |
 | 数学统计（建议组合） | 算法分析、概率方法需选配 |
 | 机器学习（建议组合） | CSCE 633、636 |
 | 计算与实现（建议组合） | 629 算法、626 并行算法 |
+
+## 本轮排序理由
+
+必修论文有吸引力，但不确定本科 CS 基础能否支撑录取和研究型高阶课程。
 
 ## 研究机制与读博准备
 

@@ -1,9 +1,10 @@
-# 14　Georgia Institute of Technology · M.S. in Computer Science · Machine Learning specialization
+# 19　Georgia Institute of Technology · M.S. in Computer Science · Machine Learning specialization
 
 [返回 20 项比较](README.md)　/　United States　/　Fall 2027　/　最近核对 2026-12-24
 
 | 项目 | 说明 |
 |---|---|
+| 申请优先级 | 19 · 有条件再选（原序 14） |
 | 国家 / 学校 | United States · Georgia Institute of Technology |
 | 学位 / 院系 | M.S. in Computer Science · Machine Learning specialization · College of Computing / Atlanta 校内 |
 | 方向 / 类型 | CS · 研究可选 · 课程 / 论文 |
@@ -12,12 +13,16 @@
 | 推荐 / GRE / GPA | 3 封，GRE 可选。期望最低 3.0，多数更高。 |
 | 英语要求与豁免 | 已取得学位可凭英语授课证明或认可地区路径核验。在读时点及院系更高要求须复核。 |
 | 费用与资助（USD） | 校内国际生学费未核，不能采用线上 OMSCS 费率。 未获书面资助按自费。 |
-| 届别人数 / 典型录取成绩 | 未核实 |
-| 匹配 / 难度 | 高 / 高冲刺。论文量大，先修跨度也大。 |
+| 新生人数 / 平均 GPA | 未核实 |
+| 匹配 / 难度 | 高 / 高冲刺。同校更适合 CSE，系统课缺口大。 |
 | 学校初筛参考 | QS 学科 2026 CS 34 |
 | 数学统计（建议组合） | 学习算法与优化 |
 | 机器学习（建议组合） | Machine Learning 专门方向 |
 | 计算与实现（建议组合） | 深度学习、算法和系统 |
+
+## 本轮排序理由
+
+ML 与论文深度高，系统、算法及多语言的先修跨度大。优先把同校精力留给 CSE。
 
 ## 研究机制与读博准备
 

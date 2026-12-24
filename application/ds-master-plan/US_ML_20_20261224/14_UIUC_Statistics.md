@@ -1,9 +1,10 @@
-# 17　University of Illinois Urbana-Champaign · M.S. in Statistics · Analytics Concentration
+# 14　University of Illinois Urbana-Champaign · M.S. in Statistics · Analytics Concentration
 
 [返回 20 项比较](README.md)　/　United States　/　Fall 2027　/　最近核对 2026-12-24
 
 | 项目 | 说明 |
 |---|---|
+| 申请优先级 | 14 · 技术型补充（原序 17） |
 | 国家 / 学校 | United States · University of Illinois Urbana-Champaign |
 | 学位 / 院系 | M.S. in Statistics · Analytics Concentration · College of Liberal Arts and Sciences / Department of Statistics |
 | 方向 / 类型 | DS · 课程或实践主导 · 技术课程 |
@@ -12,12 +13,16 @@
 | 推荐 / GRE / GPA | 至少 3 封，GRE 可选。末 60 学分 GPA ≥3.0。 |
 | 英语要求与豁免 | 近五年内在加拿大已完成至少两年高等学习符合校级豁免路径。 |
 | 费用与资助（USD） | 当届费率待核，不能沿用 iSchool 的收费。小时岗位不自动免学费。 未获书面资助按自费。 |
-| 届别人数 / 典型录取成绩 | 未核实 |
-| 匹配 / 难度 | 高 / 条件匹配。同校优于 MSIM，统计先行。 |
+| 新生人数 / 平均 GPA | 未核实 |
+| 匹配 / 难度 | 高 / 条件匹配。统计学习扎实，论文渠道未核。 |
 | 学校初筛参考 | QS 学科 2026 CS 32 |
 | 数学统计（建议组合） | 数学统计、概率与回归 |
 | 机器学习（建议组合） | Statistical Learning |
 | 计算与实现（建议组合） | 统计计算、大型数据建模 |
+
+## 本轮排序理由
+
+统计计算和学习比 MSIM 更对口。STAT 400 等值及可持续研究路径仍需核实。
 
 ## 研究机制与读博准备
 

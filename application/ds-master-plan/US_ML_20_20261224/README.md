@@ -1,41 +1,41 @@
 # 美国 ML 研究与技术型 DS 硕士 · 20 项决策表
 
-**Fall 2027　/　2026-12-24 核对　/　14 校 20 项　/　申请 3–5 项**　[PDF 阅读版](../../../output/pdf/US_ML_20_Fall2027.pdf) · [UCI 专题](02_UCI_ECE.md) · [原七项费用及资料](../US_Seven_20261224/README.md)
+**Fall 2027　/　2026-12-24 核对　/　14 校 20 项　/　申请 3–5 项**　[PDF 阅读版](../../../output/pdf/US_ML_20_Fall2027.pdf) · [UCI 专题](02_UCI_ECE.md) · [原七项费用及资料](../US_Seven_20261224/README.md) · [九项难度与 Duke 五届数据](../US_Nine_Admissions_20261224.md)
 
-本表按保留读博机会重新排序，取代七项旧表中的选校建议。只记录比较，不修改申请状态或正式项目池。
+本表综合九项难度分析和原榜，按最新选校偏好排列。新序用于查找当前档案，原序只供对照。第 1–6 名为重点，第 7–10 名为研究备选，第 11–14 名为技术型补充，第 15–20 名待关键条件满足再考虑。独立比较，不修改申请状态。
 
-**三项先选 USC ECE MLDS、UC Irvine ECE 和 Duke CS。增加到四项，计入已计划的 Brown DECES。第五项选 USC Analytics。若五项都想保留论文路径，用 Georgia Tech CSE 替换 Analytics。**
+**前六项中，USC、UCI 和 Duke 走 ECE 机器学习路线，Georgia Tech、Brown 和 NYU Courant 走科学计算路线。前五项均有论文选项，Courant 以数值计算和毕业项目补充。**
 
-按多大 Physics Specialist、预计 2027 年 6 月毕业、CGPA 3.0/4.0、GRE 317/Q166、在加拿大申请美国校内全日制国际生评估。优先能完成有导师指导的 ML 研究，再比较数理、学习算法与计算训练，同时评估跨专业资格、剩余时间、费用及同校重复。顺序表示个人申请取舍，不代表学术排名或录取概率。
+本次按申请价值排序。先看能否用物理、数理和编程基础开展 ML 或科学计算研究，再看是否有导师和论文路径、先修能否证明、与已有申请有何互补。用课程和录取要求评估风险，避免把校名、CS 学位名称或申请费减免当成主要理由。
 
-已记录 CSC108、CSC148 与在读 Computational Physics、Time Series Analysis。MaNGA 为完成的一作手稿，当前 CV 记未投稿。Higgs 为使用公开模拟数据的在研项目。不能把二者写成已发表论文，也不能假定科研推荐信已经落实。
+多大 Physics Specialist，CGPA 3.01，GRE V151/Q166。已修 CSC108、CSC148，计算物理与时间序列按 CV 列在读。MaNGA 为完成未投稿的一作手稿，Higgs 为模拟数据在研项目。
 
-| 顺序 | 美国校内项目 · 点击查看 | 研究机制 | 方法匹配 / 申请难度 | 秋季节点 | 费用参考 USD | 主要理由 | 官方入口 |
-|---|---|---|---|---|---|---|---|
-| 01 | [**USC · ECE MLDS**](01_USC_ECE_MLDS.md) | 论文可选 | 高 / 冲刺 | **1/15** | 87,744 学费 | 物理直接对口，延续推断研究 | [官网](https://viterbigradadmission.usc.edu/programs/masters/msprograms/electrical-computer-engineering/ms-in-electrical-and-computer-engineering-machine-learning-and-data-science/) |
-| 02 | [**UC Irvine · ECE**](02_UCI_ECE.md) | 论文可选 | 高 / 冲刺 | **1/15 优先 · 1/31†** | 38,784/年含保险 | 估计理论、信号 ML 与原创论文 | [官网](https://engineering.uci.edu/dept/eecs/graduate/index.php) |
-| 03 | [**Duke · CS / AI-ML**](03_Duke_CS.md) | 论文可选 | 高 / 高冲刺 | **2/1** | 104,820 起学费 | CS 首选，概率 ML 加跨系课 | [官网](https://gradschool.duke.edu/academics/programs-degrees/computer-science-ms/) |
-| 04 | [**Brown · DECES**](04_Brown_DECES.md) | 论文可选 | 高 / 高冲刺 | **2/1 优先 · 4/1** | 79,016 学费 | 与两项物理科研最连贯 | [官网](https://graduateprograms.brown.edu/graduate-program/data-enabled-computational-engineering-and-science-scm) |
-| 05 | [**USC · Analytics**](05_USC_Analytics.md) | 定向研究 | 中 / 冲刺 | **1/15** | 76,776 学费 | 第二项申请费可减免，偏应用 | [官网](https://viterbigradadmission.usc.edu/programs/masters/msprograms/industrial-systems-engineering/ms-analytics/) |
-| 06 | [**Georgia Tech · CSE**](06_GT_CSE.md) | 论文可选 | 高 / 冲刺 | **2/1** | 待核 | 科学计算替代项，核 GRE | [官网](https://cse.gatech.edu/admissions-financial-aid) |
-| 07 | [**Johns Hopkins · CS / AI**](07_JHU_CS.md) | 论文可选 | 高 / 高冲刺 | **2/15†** | 68,670/年学费 | AI 入口合并，系统课有缺口 | [官网](https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-computer-science/) |
-| 08 | [**Duke · ECE**](08_Duke_ECE.md) | 论文可选 | 高 / 冲刺 | **1/16 · 2/25†** | 104,820 起估 | 信号与 ML，兼顾工程物理 | [官网](https://gradschool.duke.edu/academics/programs-degrees/electrical-and-computer-engineering-ms/) |
-| 09 | [**Northwestern · EE**](09_NW_EE.md) | 论文可选 | 高 / 冲刺 | **2/26†** | 23,662/季度 | 校方展示真实硕士论文 | [官网](https://www.mccormick.northwestern.edu/electrical-computer/academics/graduate/masters/electrical-engineering/) |
-| 10 | [**ASU · DSAE**](10_ASU_DSAE.md) | 论文可选 | 高 / 条件匹配 | **12/31 优先** | 待核 | 最早需决定，先核微积分 | [官网](https://degrees.asu.edu/masters-phd/major/ASU00/ESDSECDAMS/data-science-analytics-and-engineering-computing-and-decision-analytics-ms) |
-| 11 | [**Rochester · DS**](11_UR_DS.md) | 独立研究 | 高 / 条件匹配 | **1/5 · 2/15 · 5/15†** | 67,020–71,488* | 跨专业入口明确，可独研 | [官网](https://www.hajim.rochester.edu/dsc/graduate/ms.html) |
-| 12 | [**Texas A&M · CS**](12_TAMU_CS.md) | 论文必修 | 高 / 高冲刺 | **1/15** | 待核 | 论文必修，先核跨专业基础 | [官网](https://engineering.tamu.edu/cse/admissions-and-aid/graduate-admissions/index.html) |
-| 13 | [**NYU Tandon · CS**](13_NYU_CS.md) | 论文可选 | 高 / 高冲刺 | **2/15** | 待核 | 理科可申，补体系结构证据 | [官网](https://engineering.nyu.edu/academics/programs/computer-science-ms) |
-| 14 | [**Georgia Tech · MSCS**](14_GT_CS.md) | 论文可选 | 高 / 高冲刺 | **2/1** | 待核 | 论文量大，先修跨度也大 | [官网](https://www.cc.gatech.edu/ms-computer-science-admission-requirements) |
-| 15 | [**Brown · CS / AI-ML**](15_Brown_CS.md) | 研究项目 | 高 / 高冲刺 | **1/15** | 87,816 通用 | 新方向，推荐信需覆盖 CS | [官网](https://graduateprograms.brown.edu/graduate-program/computer-science-scm) |
-| 16 | [**Brown · ECE**](16_Brown_ECE.md) | 论文可选 | 中 / 高冲刺 | **2/1 优先 · 4/1** | 81,784 参考 | 备选论文路线，避免同校堆叠 | [官网](https://graduateprograms.brown.edu/graduate-program/electrical-and-computer-engineering-scm) |
-| 17 | [**UIUC · Statistics**](17_UIUC_Statistics.md) | 技术课程 | 高 / 条件匹配 | **3/1** | 待核 | 同校优于 MSIM，统计先行 | [官网](https://stat.illinois.edu/academics/graduate-programs/application-requirements) |
-| 18 | [**Wisconsin–Madison · DS**](18_UW_DS.md) | 限额研究 | 高 / 条件匹配 | **2/15** | 48,000 学费 | 统计计算扎实，研究上限低 | [官网](https://guide.wisc.edu/graduate/statistics/data-science-ms/) |
-| 19 | [**NYU Courant · SciComp**](19_NYU_SciComp.md) | 毕业项目 | 中 / 冲刺 | **2/12** | 待核 | 数值计算强，须自己选 ML | [官网](https://math.nyu.edu/dynamic/graduate/ms-gsas/admission/) |
-| 20 | [**Arizona · DS**](20_UA_DS.md) | 论文需核 | 中 / 条件匹配 | **3/1** | 18,017/学期示例 | 选技术方向，先确认导师 | [官网](https://infosci.arizona.edu/ms-data-science/admissions-cost) |
+| 新序 | 原序 | 美国校内项目 · 点击查看 | 研究机制 | 方法匹配 / 申请难度 | 秋季节点 | 费用参考 USD | 排序理由 | 官方入口 |
+|---|---|---|---|---|---|---|---|---|
+| **01** | 01 | [**USC · ECE MLDS**](01_USC_ECE_MLDS.md) | 论文可选 | 高 / 冲刺 | **1/15** | 87,744 学费 | 明确列出 Physics，概率、ML 和工程实现能承接两段研究。首学期后需另争取论文导师。 | [官网](https://viterbigradadmission.usc.edu/programs/masters/msprograms/electrical-computer-engineering/ms-in-electrical-and-computer-engineering-machine-learning-and-data-science/) |
+| **02** | 02 | [**UC Irvine · ECE**](02_UCI_ECE.md) | 论文可选 | 高 / 冲刺 | **1/15 优先 · 1/31†** | 38,784/年含保险 | 信号处理与统计估计能延续物理测量问题，Plan I 有原创研究。先核物理专业认定和补课。 | [官网](https://engineering.uci.edu/dept/eecs/graduate/index.php) |
+| **03** | 06 | [**Georgia Tech · CSE**](03_GT_CSE.md) | 论文可选 | 高 / 冲刺 | **2/1** | 待核 | 偏好两门计算课，允许申请者有部分先修缺口。可把星系推断扩展为计算误差与效率的论文。 | [官网](https://cse.gatech.edu/admissions-financial-aid) |
+| **04** | 04 | [**Brown · DECES**](04_Brown_DECES.md) | 论文可选 | 高 / 高冲刺 | **2/1 优先 · 4/1** | 79,016 学费 | 已列入申请计划，计算物理研究延续性强。与项目偏好的 3.4 有差距，论文路线须找到导师。 | [官网](https://graduateprograms.brown.edu/graduate-program/data-enabled-computational-engineering-and-science-scm) |
+| **05** | 08 | [**Duke · ECE ML/AI**](05_Duke_ECE.md) | 论文可选 | 高 / 冲刺 | **1/16 · 2/25†** | 104,820 起估 | 明确的 ML/AI 方向兼顾数学、代码和论文。转专业有说明空间，GPA 和学费是主要代价。 | [官网](https://gradschool.duke.edu/academics/programs-degrees/electrical-and-computer-engineering-ms/) |
+| **06** | 19 | [**NYU Courant · SciComp**](06_NYU_SciComp.md) | 毕业项目 | 高 / 冲刺 | **2/12** | 待核 | 科学计算和数值方法与物理背景高度吻合。ML 要靠选修，毕业项目不保证形成学术论文。 | [官网](https://math.nyu.edu/dynamic/graduate/ms-gsas/admission/) |
+| **07** | 09 | [**Northwestern · EE**](07_NW_EE.md) | 论文可选 | 高 / 冲刺 | **2/26†** | 23,662/季度 | 最直接的替代项。若更重视有明确论文机制的信号学习，可与 Courant 的数值路线二选一。 | [官网](https://www.mccormick.northwestern.edu/electrical-computer/academics/graduate/masters/electrical-engineering/) |
+| **08** | 16 | [**Brown · ECE**](08_Brown_ECE.md) | 论文可选 | 中 / 高冲刺 | **2/1 优先 · 4/1** | 81,784 参考 | 可将物理测量与模式识别结合。与 DECES 同校，新增价值取决于是否想深入成像或传感。 | [官网](https://graduateprograms.brown.edu/graduate-program/electrical-and-computer-engineering-scm) |
+| **09** | 10 | [**ASU · DSAE**](09_ASU_DSAE.md) | 论文可选 | 高 / 条件匹配 | **12/31 优先** | 待核 | 统计学习、计算和论文兼具。先核微积分、末 60 学时 GPA 与物理专业资格，再考虑加入。 | [官网](https://degrees.asu.edu/masters-phd/major/ASU00/ESDSECDAMS/data-science-analytics-and-engineering-computing-and-decision-analytics-ms) |
+| **10** | 03 | [**Duke · CS / AI-ML**](10_Duke_CS.md) | 论文可选 | 高 / 高冲刺 | **2/1** | 104,820 起学费 | 纯 CS 路径中最值得冲刺。数学与科研能支持概率 ML，尚缺离散数学和进阶算法的证明。 | [官网](https://gradschool.duke.edu/academics/programs-degrees/computer-science-ms/) |
+| **11** | 05 | [**USC · Analytics**](11_USC_Analytics.md) | 定向研究 | 中 / 冲刺 | **1/15** | 76,776 学费 | 保留为应用型首选。优化和数据管理有就业价值，同校并申也方便，定向研究不能替代论文。 | [官网](https://viterbigradadmission.usc.edu/programs/masters/msprograms/industrial-systems-engineering/ms-analytics/) |
+| **12** | 18 | [**Wisconsin–Madison · DS**](12_UW_DS.md) | 限额研究 | 高 / 条件匹配 | **2/15** | 48,000 学费 | 统计推断、算法与 ML 训练均衡，学费也有优势。可计入学位的研究只有 3 学分。 | [官网](https://guide.wisc.edu/graduate/statistics/data-science-ms/) |
+| **13** | 11 | [**Rochester · DS**](13_UR_DS.md) | 独立研究 | 高 / 条件匹配 | **1/5 · 2/15 · 5/15†** | 67,020–71,488* | 物理转入较自然。最多 6 学分可用于独立研究等替代安排，是否有导师是决定因素。 | [官网](https://www.hajim.rochester.edu/dsc/graduate/ms.html) |
+| **14** | 17 | [**UIUC · Statistics**](14_UIUC_Statistics.md) | 技术课程 | 高 / 条件匹配 | **3/1** | 待核 | 统计计算和学习比 MSIM 更对口。STAT 400 等值及可持续研究路径仍需核实。 | [官网](https://stat.illinois.edu/academics/graduate-programs/application-requirements) |
+| **15** | 12 | [**Texas A&M · CS**](15_TAMU_CS.md) | 论文必修 | 高 / 高冲刺 | **1/15** | 待核 | 必修论文有吸引力，但不确定本科 CS 基础能否支撑录取和研究型高阶课程。 | [官网](https://engineering.tamu.edu/cse/admissions-and-aid/graduate-admissions/index.html) |
+| **16** | 07 | [**Johns Hopkins · CS / AI**](16_JHU_CS.md) | 论文可选 | 高 / 高冲刺 | **2/15†** | 68,670/年学费 | 看重科研且免申请费。系统和多语言准备不足，AI 转入另有条件。 | [官网](https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-computer-science/) |
+| **17** | 13 | [**NYU Tandon · CS**](17_NYU_CS.md) | 论文可选 | 高 / 高冲刺 | **2/15** | 待核 | 有论文选项，物理背景可以申请。体系结构和 CS 辅修水平是缺口，优先同校 Courant。 | [官网](https://engineering.nyu.edu/academics/programs/computer-science-ms) |
+| **18** | 20 | [**Arizona · DS**](18_UA_DS.md) | 论文需核 | 中 / 条件匹配 | **3/1** | 18,017/学期示例 | 需同时确认跨院技术课与论文导师。两者未落实前，难保证满足研究与训练深度的要求。 | [官网](https://infosci.arizona.edu/ms-data-science/admissions-cost) |
+| **19** | 14 | [**Georgia Tech · MSCS**](19_GT_CS.md) | 论文可选 | 高 / 高冲刺 | **2/1** | 待核 | ML 与论文深度高，系统、算法及多语言的先修跨度大。优先把同校精力留给 CSE。 | [官网](https://www.cc.gatech.edu/ms-computer-science-admission-requirements) |
+| **20** | 15 | [**Brown · CS / AI-ML**](20_Brown_CS.md) | 研究项目 | 高 / 高冲刺 | **1/15** | 87,816 通用 | 物理科研推荐难同时覆盖 CS 课业评价。系统、离散数学和进阶课缺口叠加，当前最后考虑。 | [官网](https://graduateprograms.brown.edu/graduate-program/computer-science-scm) |
 
 † 为页面明确指向 2027 秋季的节点，其余为当前秋季通用日期，按 2026 年 12 月至 2027 年春季规划。个人网申、英语豁免、推荐信到账、实际名额均未核实。未列的最低或典型 GPA、每届人数、奖学金日期、学制与 2027 费率为待核。研究与就业判断按培养机制给出，无个人录取率、申博率或岗位保证。
 
-高冲刺、冲刺为 Reach 的不同风险水平，条件匹配为先修通过后的 Match。没有 Safe。方法匹配为高，表示能直接承接统计推断、ML 或科学计算经历。中等匹配主要依赖选修或额外导师安排。研究可选均须另争取，类型一栏只描述培养路径。
+高冲刺、冲刺为 Reach 的不同风险水平，条件匹配为先修通过后的 Match。没有 Safe。方法匹配为高，表示能直接承接统计推断、ML 或科学计算经历。中等匹配表示明确的研究方向或深度仍要靠选课和导师安排。研究可选均须另争取，类型一栏只描述培养路径。
 
 \* Rochester 用 30 学分和收费页 32 学分两种情景，须核账单。各校不同的计价周期和包含项目见单项。
 
@@ -43,50 +43,50 @@
 
 | 申请口径 | 3 项 | 增至 4 项 | 增至 5 项 |
 |---|---|---|---|
-| 保留原计划的 Brown DECES，计入总数 | USC ECE MLDS、UCI ECE、Brown DECES | 加 Duke CS | 加 USC Analytics |
-| 只算新增，Brown DECES 另计 | USC ECE MLDS、UCI ECE、Duke CS | 加 USC Analytics | 加 Georgia Tech CSE |
+| 保留已计划的 Brown DECES，计入总数 | USC ECE MLDS、UCI ECE、Brown DECES | 加 Georgia Tech CSE | 加 Duke ECE ML/AI |
+| 只算新增，Brown DECES 另计 | USC ECE MLDS、UCI ECE、Georgia Tech CSE | 加 Duke ECE ML/AI | 加 NYU Courant Scientific Computing |
 
-若主要目标是全程保留论文资格，优先用 GT CSE 替代 USC Analytics。若两者已同时列入且仍计划投五项，先核 Northwestern EE 的 Plan A。若 Duke 先修证据不足，优先换 Rochester DS 以降低跨专业风险。若必须有论文，则改看 Duke ECE，先确认 EE 基础。
+若数学与数值课成绩强，且能准备数学专项或符合实际情况的未参加说明，可把 Courant 提前。若要全部项目均可做论文，用 Northwestern EE Plan A 替代 Courant。Duke ECE 近五届整体录取比例为 38.3%，CS 为 24.2%，两者 2026–27 新生平均 GPA 均为 3.8。这些数据只用于校内比较，个人录取机会不可直接套算。
 
-## 01   先看研究能否真正发生
+## 01   为什么三项 ECE 和三项科学计算排在一起
 
-你的两段经历可以连成一个问题。用 620 个 MaNGA 星系做分层贝叶斯推断时，结论如何受到先验与观测误差影响？用模拟 Higgs 事件训练 MLP 后，分类器选择又如何影响物理参数的区间覆盖？这比泛泛说对 AI 感兴趣更能体现研究潜力。
+MaNGA 的分层贝叶斯推断与 Higgs 的 MLP 筛选都涉及模型可靠性。ECE 可以研究噪声、信号与估计，科学计算可以研究数值误差、抽样和模拟。两条路线都能把已有研究再往前推进一步。
 
-## 02   纯 CS 优先选 Duke 的原因
+## 02   先修要能用现有材料证明
 
-Duke 同时列出了概率 ML、理论算法、跨系课程与公开论文答辩。JHU 要中级 C++/Java 与系统等值经验，Brown CS 建议两位能评价 CS 课业的老师，Georgia Tech MSCS 不提供基础补课。按你已记录的准备，Duke 的核心缺口更集中在离散数学与算法。
+CSC108、CSC148 与科研编程适合 Georgia Tech CSE 和 Courant。PHY407 与 PHY408 分别支持数值计算和信号处理。纯 CS 常要求离散数学、系统和高阶算法。Brown CS 还建议准备两封能评价 CS 课业的教师信。
 
-## 03   把 Brown 计入后，如何控制总数
+## 03   区分写论文的机会和实际成果
 
-若保留原计划的 DECES 且总共只投三项，就选 USC ECE、UCI ECE、DECES。第四项加 Duke CS，第五项加 USC Analytics。若 3–5 项只算新增，前三项按上方组合，第四项加 Analytics，第五项加 Georgia Tech CSE。
+前五项都有论文选项，仍要落实导师、学分和足够长的研究时间。若已有适合的数值课题，Courant 也值得投。若每项都要求正式论文通道，可考虑第 7 名 Northwestern EE 的 Plan A。
 
-## 04   五项申请的共同风险
+## 04   只投三到五项时怎么选
 
-CGPA 3.0、GRE 317/Q166。两门编程课与科研可证明 Python、数据结构入门和实验能力，不能自动补齐概率统计、离散数学、计算机系统。若离散数学或算法证据不足，把 Duke CS 换成 Rochester DS，争取独立研究。若仍要写论文，先核 Duke ECE。
+计入已计划的 Brown DECES 时，三项选 USC ECE、UCI ECE、Brown DECES。第四项加 GT CSE，第五项加 Duke ECE。若只算新增，依次选 USC、UCI、GT、Duke、NYU Courant。
 
-## 05   一条具体的录取后选择规则
+## 05   哪些证据能改变选择
 
-向项目确认能否在第一年加入实验室、研究学分能否计入毕业、是否有最近的硕士论文及可指导教师。优先选择能连续研究两个学期、完成书面成果并获得导师学术评价的 offer。若回物理读博，还应看能否持续做有明确物理贡献的研究。
+若 Duke 的成绩差距或费用难以接受，且数学成绩和两封理科教师信较强，可提早选 Courant。若想增加技术型就业机会，考虑 USC Analytics。两种替代都会改变论文机会，六项均有落选风险。
 
-## 12 月 31 日前  |  ASU 优先轮是可选项
+## 准备阶段  |  核成绩与推荐材料
 
-先核首个本科最后 60 学时的 GPA及 Calculus I–III 等值。未满足前不因日期临近挤掉主申。Rochester 的 1/5 是优先日，2/15 为标准节点。若以 Rochester 替换 Duke，可争取 1/5 优先轮。
+先核数学和计算机单科成绩、概率统计等值材料与 GRE 有效期。若考虑 ASU 或 Rochester，再分别关注 12/31、1/5 优先轮。申请优先级与时间先后分开看。
 
-## 1 月上旬  |  先完成 USC ECE
+## 1 月上旬  |  USC ECE 优先
 
-USC 三项均列 1/15 秋季常规截止，12/15 奖学金考虑日已过。先付首项 $120，选好第二项后按说明申请 waiver code。ID 约 1–2 个工作日、代码再需 2–3 个工作日。第二项显示 $0 后再交。无代码不退款，第三项另付 $120，全校同轮上限三项。
+USC 秋季常规节点为 1/15，12/15 奖学金考虑日已过。若另选 Analytics，先付首项 $120，再申请第二项减免。ID 约 1–2 个工作日，代码再需 2–3 个工作日。第二项显示 $0 后再提交。
 
 ## 1 月 15 日  |  UCI 与 USC 分开准备
 
 UCI 优先截止 17:00 PST，相当于多伦多 20:00、北京次日 09:00。三封推荐、材料与适用成绩必须到齐。USC 的两项信均可选，如有具体科研评价，值得交信。不要把 UCI 的时间套用给 USC。
 
-## 1 月 16 日至 2 月 1 日  |  集中推荐信
+## 1 月 16 日至 2 月 1 日  |  Duke、GT 与 Brown
 
-Duke ECE 若替代 CS，1/16 前保证审理。Duke CS、Brown DECES 和 Georgia Tech CSE 以 2/1 为准备目标。Duke CS 与 GT CSE 要 GRE General，Brown DECES 建议提交。先核 ETS 成绩有效期和送分安排。
+Duke ECE 在 1/16 前保证审理，GRE 可选，须准备三封信和视频。GT CSE 以 School of CSE 为 home unit，2/1 截止且要求 GRE General。Brown DECES 以 2/1 为优先日，建议提交 GRE。
 
-## 2 月至 3 月  |  条件替换
+## 2 月 12 日及以后  |  Courant 与备选
 
-2/12 NYU Scientific Computing，2/15 JHU、NYU Tandon、Wisconsin 和 Rochester 标准轮，2/26 Northwestern EE，3/1 UIUC Statistics 与 Arizona。滚动审理不宜依赖最后一天。
+NYU Scientific Computing 按 2/12 准备，GRE General 不接收，数学专项无法参加须附说明。2/15 关注 JHU、NYU Tandon、Wisconsin 与 Rochester 标准轮，2/26 Northwestern EE，3/1 UIUC Statistics 与 Arizona。
 
 ## 时间与材料口径
 
@@ -139,9 +139,9 @@ Yanning Shen 的方向含机器学习、网络科学与统计信号处理。Glen
 
 明确列出 Physics，且可争取 thesis。与 UCI 相比，跨专业资格证据更明确。研究机会仍取决于首学期后的申请。
 
-## USC Analytics  /  保留 #05
+## USC Analytics  /  保留 #11
 
-预测、优化和数据管理是技术主线。争取第二项申请费减免，保留为应用补充。若要全部项目均有论文，换 #06。
+预测、优化和数据管理有应用价值。可争取第二项申请费减免，但仅有定向研究，作为前六项之外的应用补充。
 
 ## USC CS Scientists and Engineers  /  不选
 
@@ -151,13 +151,13 @@ Yanning Shen 的方向含机器学习、网络科学与统计信号处理。Glen
 
 依你的院校偏好排除。Boston CS 确有论文选项，AI 的 ML 方向以 capstone 或硕士项目收尾。两项通常 2.5–3 年，有较大一段基础转换训练。
 
-## UIUC MSIM  /  不选，改看 #17
+## UIUC MSIM  /  不选，改看 #14
 
 顾虑有依据。40 学分中 12 学分核心为 IS 507、IS 504、IS 515 或 IS 455。可以选数据挖掘、独立研究与可视化，但没有统一强制概率推断、ML 算法和数值计算序列。统计系 Analytics 对数学统计和统计学习的要求更明确。
 
 ## NYU Emerging Technologies  /  不选
 
-DS concentration 只占 12/30 学分，含 3 学分应用 capstone。灵活选修不保证系统训练。要研究优先 #13 Tandon CS，要数值计算看 #19 Courant。
+DS concentration 仅占 12/30 学分，含 3 学分应用 capstone。数值模拟优先 #06 Courant，已具备体系结构等先修再看 #17 Tandon CS。
 
 - USC转CS  https://www.cs.usc.edu/academic-programs/masters/scientists-and-engineers/
 - NEU-CS  https://catalog.northeastern.edu/graduate/computer-information-science/computer-science/computer-science-mscs-align/
@@ -174,7 +174,7 @@ O*NET 给出的 2025 年美国职业年薪中位数为软件开发 $135,980、�
 
 ## 面向 ML 工程与研究工程
 
-Duke CS、USC ECE 和 Georgia Tech CSE 可分别补理论算法、统计信号与高性能计算。要在面试中展示基线与消融、训练和推理成本、数据泄漏检查及可复现实验。即使转向 AI，仍须补数据结构、测试和系统性能分析。
+Duke ECE、USC ECE 和 Georgia Tech CSE 可分别补学习算法、统计信号与高性能计算。要在面试中展示基线与消融、训练和推理成本、数据泄漏检查及可复现实验。即使转向 AI，仍须补数据结构、测试和系统性能分析。
 
 ## 面向科学 ML 与计算物理
 
@@ -208,7 +208,7 @@ Columbia CS 对非相关背景提出至少四门 CS 课。CU Boulder 研究型 C
 
 ## 原档中值得再看的项目
 
-WashU AI Engineering 允许补基础，有 Bayesian Methods in ML、两学期 6 学分论文及答辩。QS 已核项目未达筛选线，最新 US News 名次未核实。如果补齐排名依据，优先替换 #20。年度早轮 12/31，常规 3/1，具体届别和早轮条款需核。
+WashU AI Engineering 允许补基础，有 Bayesian Methods in ML、两学期 6 学分论文及答辩。QS 已核项目未达筛选线，最新 US News 名次未核实。如果补齐排名依据，可重新评估是否进入前 20。年度早轮 12/31，常规 3/1，具体届别和早轮条款需核。
 
 ## 保留研究型 DS 的候补
 
@@ -239,8 +239,8 @@ JHU DS 有研究型 capstone，但本轮截止未核清。Texas A&M Statistical 
 
 | 旧档 | 本次去留理由 | 另核 |
 |---|---|---|
-| [Arizona DS](../../../ds-master/USA_Arizona_MS_Data_Science.md) | #20，先确认论文与跨院选课。 | 见旧档或单项 |
-| [ASU DSAE](../../../ds-master/USA_ASU_MS_DSAE_Computing_Decision.md) | #10，先查微积分与最后 60 学时。 | 见旧档或单项 |
+| [Arizona DS](../../../ds-master/USA_Arizona_MS_Data_Science.md) | #18，先确认论文与跨院选课。 | 见旧档或单项 |
+| [ASU DSAE](../../../ds-master/USA_ASU_MS_DSAE_Computing_Decision.md) | #09，先查微积分与最后 60 学时。 | 见旧档或单项 |
 | [Brown DECES](../../../ds-master/USA_Brown_ScM_DECES.md) | #04，已在计划内。 | 见旧档或单项 |
 | [Boston University MET Applied Data Analytics](../../../ds-master/USA_BU_MS_Applied_Data_Analytics.md) | 旧档所列论文路线须先修四门、达到 3.7 并找到导师。职业训练占比较高。 | [官网](https://www.bu.edu/met/degrees-certificates/ms-applied-data-analytics/) |
 | [UChicago MPCS](../../../ds-master/USA_Chicago_MS_Computer_Science_MPCS.md) | 转换与就业导向强，未核到适合本人的连续 ML 论文路径。 | [官网](https://masters.cs.uchicago.edu/) |
@@ -254,17 +254,17 @@ JHU DS 有研究型 capstone，但本轮截止未核清。Texas A&M Statistical 
 | [NYU CDS DS](../../../ds-master/USA_NYU_MS_Data_Science.md) | 有技术深度与 capstone，本轮截止未核清。 | [官网](https://bulletins.nyu.edu/graduate/arts-science/programs/data-science-ms/) |
 | [NYU Tandon Mathematical Sciences](../../../ds-master/USA_NYU_MS_Mathematical_Sciences_Tandon.md) | 可做 6 学分论文，ML 培养需另行组合。 | [官网](https://bulletins.nyu.edu/graduate/engineering/programs/mathematical-sciences-ms/) |
 | [NYU GSAS Mathematics](../../../ds-master/USA_NYU_MS_Mathematics_GSAS.md) | 旧档论文路径有 18 学分及 3.7 门槛，方向偏数学。 | [官网](https://bulletins.nyu.edu/graduate/arts-science/programs/mathematics-ms/) |
-| [NYU Courant Scientific Computing](../../../ds-master/USA_NYU_MS_Scientific_Computing.md) | #19，优先按更新的数学系 2/12 规划。 | [官网](https://math.nyu.edu/dynamic/graduate/ms-gsas/admission/) |
+| [NYU Courant Scientific Computing](../../../ds-master/USA_NYU_MS_Scientific_Computing.md) | #06，优先按更新的数学系 2/12 规划。 | [官网](https://math.nyu.edu/dynamic/graduate/ms-gsas/admission/) |
 | [Rice MDS](../../../ds-master/USA_Rice_MDS_OnCampus.md) | 非论文，应用交付主导。 | [官网](https://datascience.rice.edu/academics/professional-master-data-science) |
-| [Rochester DS](../../../ds-master/USA_Rochester_MS_Data_Science.md) | #11，独立研究替代项。 | 见旧档或单项 |
+| [Rochester DS](../../../ds-master/USA_Rochester_MS_Data_Science.md) | #13，独立研究替代项。 | 见旧档或单项 |
 | [Texas A&M Statistical DS](../../../ds-master/USA_TAMU_MS_Statistical_Data_Science.md) | 有论文，但官网 Fall 2026 标题与 2027 日期、申请入口冲突，暂不计入。 | [官网](https://artsci.tamu.edu/statistics/academics/graduate/statistics-admissions.html) |
 | [UCSD DS](../../../ds-master/USA_UCSD_MS_Data_Science.md) | 论文路线有价值，官网暂定 2026/12/2 截止已过，未按开放处理。 | [官网](https://datascience.ucsd.edu/graduate/graduate-admissions/) |
-| [UIUC Statistics Analytics](../../../ds-master/USA_UIUC_MS_Statistics_Analytics.md) | #17，比 MSIM 更符合三类技术训练。 | 见旧档或单项 |
+| [UIUC Statistics Analytics](../../../ds-master/USA_UIUC_MS_Statistics_Analytics.md) | #14，比 MSIM 更符合三类技术训练。 | 见旧档或单项 |
 | [USC Applied DS](../../../ds-master/USA_USC_MS_Applied_Data_Science.md) | 可做定向研究，无论文。USC 名额先给 ECE 和 Analytics。 | [官网](https://viterbigradadmission.usc.edu/programs/masters/msprograms/data-science/ms-applied-data-science/) |
 | [USC CS S&E](../../../ds-master/USA_USC_MS_CS_Scientists_Engineers.md) | 无论文，桥梁课占用时间。 | 见旧档或单项 |
 | [USC ECE MLDS](../../../ds-master/USA_USC_MS_ECE_ML_Data_Science.md) | #01，保留。 | 见旧档或单项 |
 | [WashU AI Engineering](../../../ds-master/USA_WashU_MS_AI_Engineering.md) | 技术条件很好，可补 CS 先修。有两学期 6 学分原创论文与答辩。排名依据待补，单列复核。 | [官网](https://bulletin.wustl.edu/grad/engineering/degrees/cse-artificial-intelligence-engineering-ms/) |
-| [Wisconsin–Madison DS](../../../ds-master/USA_Wisconsin_MS_Data_Science.md) | #18，最多 3 学分研究。 | 见旧档或单项 |
+| [Wisconsin–Madison DS](../../../ds-master/USA_Wisconsin_MS_Data_Science.md) | #12，最多 3 学分研究。 | 见旧档或单项 |
 
 | 旧档 | 本次去留理由 | 另核 |
 |---|---|---|

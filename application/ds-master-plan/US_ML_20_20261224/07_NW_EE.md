@@ -1,9 +1,10 @@
-# 09　Northwestern University · Master of Science in Electrical Engineering
+# 07　Northwestern University · Master of Science in Electrical Engineering
 
 [返回 20 项比较](README.md)　/　United States　/　Fall 2027　/　最近核对 2026-12-24
 
 | 项目 | 说明 |
 |---|---|
+| 申请优先级 | 07 · 研究备选（原序 09） |
 | 国家 / 学校 | United States · Northwestern University |
 | 学位 / 院系 | Master of Science in Electrical Engineering · McCormick / Electrical and Computer Engineering |
 | 方向 / 类型 | ECE · 研究可选 · 课程 / 论文 |
@@ -12,12 +13,16 @@
 | 推荐 / GRE / GPA | 至少 3 封，GRE 不要求。 |
 | 英语要求与豁免 | 非英语母语按校方要求核实，在读豁免未确认。 |
 | 费用与资助（USD） | TGS 硕士标准 $23,662/全日制季度，研究注册另核。无常规 terminal MS 资助。 未获书面资助按自费。 |
-| 届别人数 / 典型录取成绩 | 未核实 |
-| 匹配 / 难度 | 高 / 冲刺。校方展示真实硕士论文。 |
+| 新生人数 / 平均 GPA | 未核实 |
+| 匹配 / 难度 | 高 / 冲刺。有 ML 论文实例，或须补 EE 课。 |
 | 学校初筛参考 | QS 学科 2026 统计 46 |
 | 数学统计（建议组合） | 信息论、随机优化 |
 | 机器学习（建议组合） | 可靠 ML、深度学习 |
 | 计算与实现（建议组合） | 图像与信号算法 |
+
+## 本轮排序理由
+
+最直接的替代项。若更重视有明确论文机制的信号学习，可与 Courant 的数值路线二选一。
 
 ## 研究机制与读博准备
 

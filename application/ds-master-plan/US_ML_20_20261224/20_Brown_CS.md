@@ -1,9 +1,10 @@
-# 15　Brown University · Sc.M. in Computer Science · Artificial Intelligence & Machine Learning
+# 20　Brown University · Sc.M. in Computer Science · Artificial Intelligence & Machine Learning
 
 [返回 20 项比较](README.md)　/　United States　/　Fall 2027　/　最近核对 2026-12-24
 
 | 项目 | 说明 |
 |---|---|
+| 申请优先级 | 20 · 有条件再选（原序 15） |
 | 国家 / 学校 | United States · Brown University |
 | 学位 / 院系 | Sc.M. in Computer Science · Artificial Intelligence & Machine Learning · Department of Computer Science / 校内 |
 | 方向 / 类型 | CS · 课程或实践主导 · 研究项目 |
@@ -12,12 +13,16 @@
 | 推荐 / GRE / GPA | 外部 3 封，建议至少 2 位能评价 CS 课业的教师。GRE 鼓励。 |
 | 英语要求与豁免 | 加拿大（魁省除外）学位有豁免条款，在读审批时点待确认。 |
 | 费用与资助（USD） | 一般 CS 8 门 $87,816，新方向计费另核。 未获书面资助按自费。 |
-| 届别人数 / 典型录取成绩 | 未核实 |
-| 匹配 / 难度 | 高 / 高冲刺。新方向，推荐信需覆盖 CS。 |
+| 新生人数 / 平均 GPA | 未核实 |
+| 匹配 / 难度 | 高 / 高冲刺。进阶 CS 和课业推荐信均有缺口。 |
 | 学校初筛参考 | QS 2027 综合 66 |
 | 数学统计（建议组合） | 数学与算法基础 |
 | 机器学习（建议组合） | AI/ML、深度学习 |
 | 计算与实现（建议组合） | 系统、硬件与模型部署 |
+
+## 本轮排序理由
+
+物理科研推荐难同时覆盖 CS 课业评价。系统、离散数学和进阶课缺口叠加，当前最后考虑。
 
 ## 研究机制与读博准备
 
