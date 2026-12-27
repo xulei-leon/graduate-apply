@@ -2,6 +2,8 @@
 
 **申请进展（2026-12-20 申请人确认）**  [MSc Physics and Astronomy](../../../physics-master/McMaster_MSc_Physics_Astronomy.md) 已提交，待结果。[Computational Science and Engineering](../../../ds-master/Canada_McMaster_Computational_Science_Engineering.md) 也已提交，待结果。两项分别跟进，CSE 具体路径待核。[申请进展表](../../README.md#submissions)
 
+**推荐信（2026-12-27 申请人确认）**　UCL 导师已为物理和 CSE 两项申请提供推荐信，学校接收状态待核。普林斯顿导师未提供推荐信。
+
 > 科研描述更新：2026-11-02。Higgs 采用[当前在研项目口径](../../README.md#higgs-research-update-20261102)；原报告与招生／论文来源核查日期保留，本次未重新核查外部来源。
 
 > **导出件状态（2026-11-02）：** [Statement of Interest-Hongyi Xu-McMaster physics.docx](Statement%20of%20Interest-Hongyi%20Xu-McMaster%20physics.docx) 已于 2026-11-02 同步当前科研描述，并完成正文与排版核验。报告保留原有招生信息核查日期。

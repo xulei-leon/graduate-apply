@@ -72,7 +72,7 @@ BC 和 AC 在五个同种子比较中均比 ABCD 的名义区间更窄。Exact S
 - Built a common pyhf profile-likelihood signal-strength inference workflow and used exact Shapley attribution, event-group bootstrap, and conditional coverage diagnostics to assess feature contributions and interval reliability.
 - Output: manuscript draft with exploratory numerical results; authorship order and submission status to be confirmed.
 
-提交前仍需确认：导师姓名、作者顺序、导师对公开材料的许可及推荐意愿。个人技术工作由用户确认；不能由此推断第一作者身份、已投稿或强推荐已落实。
+提交前仍需确认：导师姓名、作者顺序、导师对公开材料的许可。2026-12-27，申请人确认 UCL 导师已为[7 项已提交申请](application/README.md#submissions)中除索邦物理外的 6 项提供推荐信。个人技术工作由用户确认；不能由此推断第一作者身份、已投稿或强推荐已落实。
 
 ## 研究作品与来源
 

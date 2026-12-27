@@ -2,6 +2,8 @@
 
 **申请进展（2026-12-20 申请人确认）**  [MSc Physics](../../../physics-master/UBC_MSc_Physics.md) 已提交，待结果。[申请进展表](../../README.md#submissions)
 
+**推荐信（2026-12-27 申请人确认）**　UCL 和普林斯顿大学的项目导师均已提供推荐信，学校接收状态待核。
+
 > **现行 SOI 篇幅核对（2026-11-02）：** 按空白分词、不含小标题，Perseverance 213 词、Independence 214 词，均为原稿已有超出 200 词要求的情况；本轮保留这两节 MaNGA 内容。涉及 Higgs 的 Teamwork and community 为 196 词，Research experience and research fit with UBC 为 496 词，分别在 200／500 词范围内。以上字数仅对应本地稿，实际递交版本未核。要求依据随原 DOCX 保存的[截图](assets/UBC-statement-of-interest-requirements.png)，未重新核查 portal。
 
 > 科研描述更新：2026-11-02。Higgs 采用[当前在研项目口径](../../README.md#higgs-research-update-20261102)；原报告与招生／论文来源核查日期保留，本次未重新核查外部来源。

@@ -1,5 +1,7 @@
 # 数据科学硕士申请规划
 
+**2026-12-27**　[美国五项目分析表](US_ML_Five_20261227.md) · Brown DECES、USC ECE MLDS、USC CS Data Science、Duke ECE ML/AI、UC Irvine ECE。
+
 **申请计划（2026-12-21）**　申请人确认[布朗大学 DECES](../../ds-master/USA_Brown_ScM_DECES.md) 为**计划申请**，与物理项目分开跟进。
 
 **申请进展（2026-12-20）**　申请人确认 [McMaster CSE](../../ds-master/Canada_McMaster_Computational_Science_Engineering.md) 已提交，待结果。具体学位及培养路径待核。与同校物理硕士分别列入[申请进展表](../README.md#submissions)。
@@ -12,7 +14,7 @@
 
 ## 学校档案与索引
 
-- [DS及CS转专业项目索引](../../ds-master/README.md)：原全球池50项/9地区，另有2026-10-19用户指定美国扩展7份/5校（其中1项停招），另新增加拿大McMaster CSE档案1份，2026-10-21再新增NYU四项，合计62份研究档案；美国26份、20所不同大学，加拿大6份，其他地区30份。档案数不等于有效申请数，资格缺口、官方来源、核查日期及状态见单项档案。
+- [DS及CS转专业项目索引](../../ds-master/README.md)：原全球池50项/9地区，另有2026-10-19用户指定美国扩展7份/5校（其中1项停招），另新增加拿大McMaster CSE档案1份，2026-10-21再新增NYU四项，另增USC CS Data Science、墨大 IT（AI），合计64份研究档案；美国27份、20所不同大学，加拿大6份，其他地区31份。档案数不等于有效申请数，资格缺口、官方来源、核查日期及状态见单项档案。
 
 ## 调研与规划文档
 

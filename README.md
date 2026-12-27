@@ -2,7 +2,9 @@
 
 **硕士申请进展（2026-12-21）**　申请人确认 [7 项已提交，待结果](application/README.md#submissions)。加拿大 5 项为 UBC 物理、McGill 物理、University of Alberta 物理、McMaster 物理及计算科学。法国 2 项为索邦物理和 IP Paris 物理。
 
-**计划申请 2 项**　美国布朗大学（Brown University）的[物理与计算工程硕士](application/README.md#planned)。
+2026-12-27，申请人确认，7 项已提交申请中，UCL 导师提供了 6 封推荐信，普林斯顿大学导师提供了 4 封。索邦物理没有推荐信。McMaster 物理和 CSE 均有 UCL 导师推荐，均无普林斯顿导师推荐。学校收信状态待核。
+
+**计划申请 4 项**　[Brown 两项及 USC 两项](application/README.md#planned)，USC 秋季常规截止为 **2027-01-15**。
 
 本仓库维护 HY 的 2027 年秋季研究生申请数据库，记录可核实的项目要求、导师匹配、截止日期和申请状态。项目条目应让后续维护者直接判断申请资格、所需材料、研究匹配度及待确认事项。
 
@@ -29,7 +31,7 @@
 |------|------|
 | [physics-phd/](physics-phd/) | 已暂停；保留美国、新加坡 direct-entry Physics PhD 项目与匹配导师档案，原至少40条覆盖目标暂不推进 |
 | [physics-master/](physics-master/) | Physics Master 本轮39所学校记录：加拿大12、澳大利亚2、美国10、法国5、德国5、瑞士5；其余地区及扩展档案保留，不计本轮 |
-| [ds-master/](ds-master/) | DS及用户指定CS转专业/计算科学硕士档案；原全球池50项，加美国扩展7份/5校（1项停招）及加拿大McMaster CSE 1份，加NYU四项，共62份研究档案、9地区；美国26份/20校、加拿大6份；含资格与排名待核项 |
+| [ds-master/](ds-master/) | DS及用户指定CS转专业/计算科学硕士档案；原全球池50项，加美国扩展7份/5校（1项停招）及加拿大McMaster CSE 1份，加NYU四项，另增USC CS Data Science、墨大 IT（AI），共64份研究档案、9地区；美国27份/20校、加拿大6份；含资格与排名待核项 |
 | [application/phy-master-plan/](application/phy-master-plan/) | 物理硕士39所学校地区候选总览、PDF、事实快照与来源访问审计 |
 | [application/ds-master-plan/](application/ds-master-plan/) | DS硕士综合调研、美国15校快照、美国七项、加拿大McMaster及NYU四项扩展档案、四校五项目和NYU总览（含官方来源） |
 | [country-differences.md](country-differences.md) | 国家差异参考资料 |

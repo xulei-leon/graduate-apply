@@ -1,48 +1,36 @@
-# University of Southern California — ECE / Machine Learning and Data Science（完整名称与资格待核）
+# University of Southern California — MS in Electrical and Computer Engineering - Machine Learning and Data Science
 
-地区：United States | 目标：Fall 2027 | 匹配：Unknown | 难度：Unknown（用户原列冲刺）
+United States · Fall 2027 · 计划申请 · 最后核对 2026-12-27
 
-用户给出的入口是 Google 搜索链接，不是招生证据。本条将 **MS ECE — Machine Learning and Data Science** 作为待核候选；不在未读到项目正文时擅自确定学位究竟使用 Electrical Engineering 还是 Electrical and Computer Engineering 的完整名称。
-
-| 字段 | 官方事实 / 证据边界 |
+| 字段 | 核查结果 |
 |---|---|
-| Country / University | United States；University of Southern California |
-| Program name / Track | 用户所列 ECE — Machine Learning and Data Science；当前正式学位名称、方向及 2027 招生状态未核实 |
-| Master type / Duration / Credits | 未核实；不从其他 ECE、CS 或 Applied Data Science 项目套用 |
-| Research / Thesis / Internship | 本路径是否有必修项目、thesis 或实习，以及研究机会和导师要求均未核实 |
-| GPA requirement | 最低及典型录取 GPA 未核实，不能认定 3.0 达标或有竞争力 |
-| Prerequisites | Physics 本科是否接受，是否须 EE/ECE 学位或特定工程背景，线性代数、概率、信号、优化及编程正式课程要求均未核实 |
-| GRE | Fall 2027 本项目要求未核实；不由其他项目档案自动继承 |
-| TOEFL / IELTS | 已读 USC 中央 Spring 2027 起的 Anglophone 学位豁免政策；U of T 本科在读的具体豁免审批待确认 |
-| Recommendation / Statement | 必需性、数量、题目和长度未核实 |
-| Cohort size | 本项目年度人数未核实 |
-| Deadline / Scholarship | Fall 2027 主截止及奖学金截止未核实 |
-| Tuition / Funding | 2027 单位学费、总费用、奖学金及 TA/RA 均未核实 |
-| Application fee | 中央列多数研究生项目 USD120；本项目及并申具体收费待系统确认 |
-| Multiple applications | 中央每 term 最多 3 个项目，同一账号；撤回不重置上限。与 CS Scientists and Engineers 的院内并申细则仍待核 |
-| Ranking evidence / Filter | QS 2027 综合 153；QS 2026 CS 73、Data Science and AI 47、Statistics 51–100；按允许相关学科通过 |
-| Eligibility / Status | Unknown / Waiting on source；Physics 入口与正式先修是首要缺口 |
-| Match | Unknown；从方向名称看值得核查，但没有当前课表不能升级为已确认 High |
-| Difficulty / Priority | Unknown；保留用户冲刺预算分类，资格闭环前不作为有效主申 |
-| Last verified | 2026-10-19：仅 USC 中央政策和排名；项目/院系 Last-attempted 同日，403 |
+| Country / University | United States · University of Southern California |
+| Program / Track | MS in Electrical and Computer Engineering - Machine Learning and Data Science |
+| 类型 / 学制 / 研究 | 授课型为主，32 units，费用示例按四学期，实际时长因选课而异。首学期后可申请 thesis 或 Directed Research，名额不保证 |
+| GPA / 先修 | Viterbi 无统一最低 GPA，典型录取 GPA 未核实。Physics 明列为相关背景。非相关背景参考 Electrical Engineering、Linear Systems、Math、Programming |
+| GRE / 英语 | 2027 不审 GRE。按 Viterbi FAQ，预计完成符合条件的英语国家本科可豁免，U of T 安省学位以 USC 审核为准 |
+| 材料 | Transcripts、Resume/CV、Personal Statement，推荐信可选 |
+| 人数 / 录取率 | 未核实项目级数据 |
+| 截止 | **2027-01-15**（秋季常规），奖学金考虑日 2026-12-15 已过 |
+| 费用 / 资助 | 2026–27 每学分 USD 2,742，纯学费 87,744，学杂费及住房 122,687，保险另计 7,044。2027–28 费率、TA/RA 未确认 |
+| 并申 | 第一项单独付 USD 120 并提交，选好第二项后申请减免码，预计 2–3 个工作日，第二项付款前输入。已付不退 |
+| 排名 | 沿用 USC 既有 QS 2026 CS 第 73、DS/AI 第 47 记录，本轮未重查 |
+| 匹配 / 难度 | High / Reach。Higgs 模拟中的 MLP、profile likelihood 与 bootstrap 可说明分类性能和参数估计精度为何要分开验证。 |
 
-## 对申请人的判断
+## 个人评估
 
-Higgs 项目的特征比较、MLP、bootstrap 与推断诊断，以及 MaNGA 的 Bayesian 模型，能构成申请 ML / DS 方向的具体动机。如果课程真正覆盖统计学习、优化、数值计算与数据系统，这条路径可能比重新补齐全部 CS 基础更贴近现有经验；这是待课表验证的比较假设。
+按[成绩整理](../application/phy-master-plan/02-ubc/UBC-coursework-and-physics-average.md) CGPA 3.01/4.00 和[课程审核](../physics-elective-audit-20261018.md)评估。累计成绩是竞争风险，无法从官网推算个人录取率。
 
-**物理本科接受与否比方向匹配更先决定是否可申请。** 不能把名称含 Data Science 理解为向所有 STEM 开放，也不能把电磁学等物理课程直接折算成工程先修。应以本科成绩单和课程大纲逐条对应正式条件。
+Higgs 模拟中的 MLP、profile likelihood 与 bootstrap 可说明分类性能和参数估计精度为何要分开验证。MaNGA 的 Bayesian MCMC 可衔接 EE 563 推断与估计、EE 592 逆问题。EE 483 数字信号处理和 EE 538 计算基础有能力测试或选课路径，属于培养要求。
 
-不要为同校并申提交两份几乎相同的 SOP：CS 路径应说明补足通用计算基础的目标，ECE ML/DS 路径应在资格及课表核实后说明数学、统计与 ML 训练需求。
+优先递交，准备线性系统和数理成绩证据，争取 UCL 导师具体评价独立贡献。
 
-## 官方入口与访问限制
+## 官方来源
 
-以下两个项目 URL 是本轮尝试的官方域名入口，均返回 403，**不能据此确认路径有效或题名正确**：
-
-1. https://viterbigradadmission.usc.edu/programs/masters/msprograms/electrical-computer-engineering/ms-electrical-engineering-machine-learning-and-data-science/
-2. https://minghsiehece.usc.edu/academics/masters/ms-electrical-engineering-machine-learning-and-data-science/
-3. 院系硕士入口（403）：https://minghsiehece.usc.edu/academics/masters/
-4. 中央 How to Apply（200，三项目及费用）：https://gradadm.usc.edu/domestic-students/how-to-apply/
-5. 中央语言政策（200）：https://gradadm.usc.edu/prospective-international-students/english-proficiency/
-6. 排名原始链接、并申原文及访问证据见[总览中的官方来源与政策证据](../application/ds-master-plan/CSDS_Master_Overview.md)。
-
-比较见[三校四项目总览](../application/ds-master-plan/CSDS_Master_Overview.md)。
+- https://viterbigradadmission.usc.edu/programs/masters/msprograms/electrical-computer-engineering/ms-in-electrical-and-computer-engineering-machine-learning-and-data-science/
+- https://minghsiehece.usc.edu/wp-content/uploads/2026/08/MSECE-MLDS-Requirements.pdf
+- https://viterbigradadmission.usc.edu/programs/masters/apply/ready-to-apply/
+- https://viterbigradadmission.usc.edu/programs/masters/faq/
+- https://viterbigradadmission.usc.edu/wp-content/uploads/2026/07/2nd-Progrm-Fee-Waiver-Request.pdf
+- https://gradadm.usc.edu/prospective-international-students/english-proficiency/
+- https://viterbigradadmission.usc.edu/wp-content/uploads/2026/03/2026-2027-Tuition-and-Fees-32.pdf

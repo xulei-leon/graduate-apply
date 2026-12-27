@@ -2,6 +2,8 @@
 
 **申请状态：已提交，待结果**（申请人于 2026-12-20 确认）。与 McMaster 物理分开登记，CSE 只计一项。[申请进展表](../application/README.md#submissions)
 
+**推荐信（2026-12-27 申请人确认）**　UCL 导师已提供推荐信，学校接收状态待核。普林斯顿导师未提供推荐信。
+
 地区：Canada | 目标：Fall 2027 | 方法匹配：High | 申请难度：Unknown | 档案核查：In progress
 
 本档案按用户指定，将同一 Computational Science and Engineering 项目页下的硕士路径合并记录；计作一个项目组，不将 MSc、MASc、MEng 重复计数。学科定位为计算科学与工程，不是通用 CS 转专业硕士。

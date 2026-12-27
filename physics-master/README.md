@@ -11,7 +11,7 @@
 
 GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研究或方法匹配，Reach/Match/Unknown为附条件申请判断，Offer received为用户确认状态；不提供无依据的个人百分比录取率，也没有Safe保证。Tufts与Texas A&M因独立硕士论文路径及研究重合而重点补入，其中Texas A&M系采用holistic review；不由此推断低GPA必然录取。
 
-加拿大不设排名过滤；Paris Cité和Bern按用户明确地区范围作为例外。Tufts以US News 2027全国第31通过，Texas A&M以仓库允许的QS Statistics 2026第46通过（其物理124，不冒充物理前100）。WashU最新US News证据仍待核，保留复核记录、暂不正式推荐；Alberta与Melbourne核心招生正文受限，具体缺口标在档案。2027未公布字段、导师名额、课程等效和个人资助均不编造。
+加拿大不设排名过滤；Paris Cité和Bern按用户明确地区范围作为例外。Tufts以US News 2027全国第31通过，Texas A&M以仓库允许的QS Statistics 2026第46通过（其物理124，不冒充物理前100）。WashU最新US News证据仍待核，保留复核记录、暂不正式推荐；Alberta核心招生正文受限，具体缺口标在档案。2027未公布字段、导师名额、课程等效和个人资助均不编造。
 
 申请人科研依据为MaNGA暗物质晕c–M Bayesian/PyMC研究及H→ZZ*→2e2μ的MLP、pyhf、特征归因和覆盖率诊断。作者顺序、投稿及潜在强推荐按最新背景保留证据边界。所有学校联系状态均未因本次调研改变。
 
@@ -261,15 +261,15 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 <tr style="background:#FFD9E6;" data-priority-application="true">
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><strong>重点申请</strong><br><a href="Melbourne_MSc_Physics.md">University of Melbourne — Master of Science (Physics)</a></td>
 <td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">QS World University Rankings 2027综合 22；QS Physics &amp; Astronomy 2026 57；最新QS综合或Physics &amp; Astronomy前100已核。</td>
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Academic / Research；旧档2年；当前手册正文受访问限制；旧档含major research project；本轮无法核到当前项目学分、论文及导师规则。<a href="https://study.unimelb.edu.au/find/courses/graduate/master-of-science-physics/how-to-apply/#key-application-dates" style="color:inherit"><br><br><strong>申请周期：</strong><br>启动待核 → March intake截止2026-11-30；July intake截止2027-05-31（2026-10-11用户提供官网原文）</a></td>
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">旧档记录相关本科约65%；官网403/challenge，不能作为此次已核2027资格或概率依据。 Typical admitted GPA未公开/未核；不以最低条件代替典型竞争水平。；Physics本科；量子、电磁、统计、实验及数学的具体现行门槛待核。</td>
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">当前未核实。；当前UofT学位免英语考试条件未核实。</td>
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><a href="https://study.unimelb.edu.au/find/courses/graduate/master-of-science-physics/how-to-apply/#key-application-dates">2027 March intake：2026-11-30；2027 July intake：2027-05-31</a>（2026-10-11用户提供官网原文）；申请启动、offer周期及奖学金单独截止仍待核。</td>
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2027学费未核实；须使用本人国际学生费率报价。；2027国际学费、奖学金、研究项目是否资助未核实。</td>
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Medium / Unknown；待官网恢复；不直接提交</td>
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">待官网恢复；不直接提交<br><br><strong><a href="https://study.unimelb.edu.au/find/courses/graduate/master-of-science-physics/">计算物理：待核</a></strong></td>
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">待核<br><br><strong>申请前联系导师：</strong><br><a href="https://study.unimelb.edu.au/find/courses/graduate/master-of-science-physics/entry-requirements/">待核：官网访问受限</a></td>
-<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">待核</td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><a href="https://handbook.unimelb.edu.au/2027/courses/mc-sciphy/print">Academic / Research，全日制 2 年，Research Project 100 分</a></td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Physics 等相关专业三年级相关课程最佳 50 分学分的 WAM 至少 65% 或等效，须二、三年级量子力学，建议三年级电动力学和统计物理</td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">GRE 未提及。入学前两年内完成全英文授课及考核的本科通常无需另考，须能证明授课与考核语言</td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top"><a href="https://study.unimelb.edu.au/find/courses/graduate/master-of-science-physics/how-to-apply/">2027 年 7 月入学截止 2027-05-31，3 月迟申至 2027-01-02，启动日待核</a>（2026-12-27）</td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">2027 国际生首年估算 AUD 64,640，奖学金及截止、TA/RA 待核</td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">Medium / Unknown，ML 课题取决于导师容量</td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">核对 PHY356 和 PHY456 的内容、成绩与层级等效</td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">提交 Supervisor Form，可能需导师同意，建议提前联系，推荐信待核</td>
+<td style="border:1px solid #d8e1e6;padding:6px;vertical-align:top">规模待核</td>
 </tr>
 </table>
 
@@ -278,7 +278,7 @@ GPA按CGPA3.0处理，分段成绩及逐课学时尚缺。High/Medium/Low为研�
 | 项目 | Cohort / 推荐与导师 / 状态 |
 |---|---|
 | ANU · Astronomy & Astrophysics | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；普通版课程招生页未列固定推荐信封数；6-unit research project需后续课程/导师安排，已获offer不等于有已确认research supervisor。；已获普通版Astronomy and Astrophysics offer（用户2026-10-02确认）；offer文件和具体条件尚未核实 |
-| Melbourne · MSc Physics | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。；推荐信、research supervisor和项目选择程序未核实。；排名已核；课程/招生正文受限，信息未闭环 |
+| Melbourne · MSc Physics | 规模、推荐信待核，需 Supervisor Form，导师容量与量子力学等效待核，2026-12-27 |
 
 ## 美国（10所）
 

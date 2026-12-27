@@ -3,29 +3,33 @@
 <a id="submissions"></a>
 ## 2027 入学硕士申请进展
 
-截至 2026-12-21，**6 所学校的 7 项申请已提交，待结果**。其中加拿大 5 项、法国 2 项，按专业分为物理 6 项、计算科学 1 项。另计划申请[布朗大学的 2 个硕士项目](#planned)。
+截至 2026-12-21，**6 所学校的 7 项申请已提交，待结果**。其中加拿大 5 项、法国 2 项，按专业分为物理 6 项、计算科学 1 项。截至 2026-12-27 另计划申请[Brown 与 USC 共 4 项](#planned)。
 
-申请人于 12 月 20 日确认首批 6 项，12 月 21 日补充确认 University of Alberta 物理硕士。确认日期不代表实际提交日。各项提交日期、回执编号、推荐信及材料接收情况尚未登记。
+申请人于 12 月 20 日确认首批 6 项，12 月 21 日补充确认 University of Alberta 物理硕士。确认日期不代表实际提交日。各项提交日期、回执编号及材料接收情况尚未登记。
 
-| 地区 | 学校 | 申请项目 | 申请状态 | 后续跟进 |
-|---|---|---|---|---|
-| 加拿大 | UBC | [MSc Physics](../physics-master/UBC_MSc_Physics.md) | **已提交** | 核对成绩单和 3 封推荐信的接收状态。此前记录的推荐截止日为 2026-12-31，以本人申请系统为准。 |
-| 加拿大 | McGill | [MSc Physics](../physics-master/McGill_MSc_Physics.md) | **已提交** | 核对 2 封推荐信是否收到、材料是否齐全，跟进院系通知。 |
-| 加拿大 | University of Alberta | [MSc Physics](../physics-master/UAlberta_MSc_Physics.md) | **已提交** | 按申请系统核对推荐信要求和材料接收情况，跟进补件、资助及录取通知。 |
-| 加拿大 | McMaster | [MSc Physics and Astronomy](../physics-master/McMaster_MSc_Physics_Astronomy.md) | **已提交** | 核对物理项目的推荐信和补件通知，单独跟进导师及资助消息。 |
-| 加拿大 | McMaster | [Computational Science and Engineering](../ds-master/Canada_McMaster_Computational_Science_Engineering.md) | **已提交** | 核对实际学位及 Thesis／Project 路径，单独跟进 CSE 材料。 |
-| 法国 | Sorbonne Université（索邦） | [Paris Physics Master](../physics-master/Sorbonne_Master_FundamentalPhysics.md) | **已提交** | 跟进索邦的补件和录取通知。联合项目只记录一次，Paris Cité 不另计。 |
-| 法国 | Institut Polytechnique de Paris（IP Paris） | [M1 Physics](../physics-master/IPParis_Master_Physics_HEP.md) | **已提交** | 按回执核对所选方向、轮次及推荐信接收情况，跟进结果通知。 |
+2026-12-27，申请人确认，7 项已提交申请中，UCL 导师提供了 6 封推荐信，普林斯顿大学导师提供了 4 封。索邦物理没有推荐信。McMaster 物理和 CSE 均有 UCL 导师推荐，均无普林斯顿导师推荐。学校收信状态待核。 Brown 和 USC 的 4 项计划申请另行确认推荐安排。
+
+| 地区 | 学校 | 申请项目 | 申请状态 | UCL 导师 | 普林斯顿导师 | 后续跟进 |
+|---|---|---|---|---|---|---|
+| 加拿大 | UBC | [MSc Physics](../physics-master/UBC_MSc_Physics.md) | **已提交** | 已提供 | 已提供 | 核对成绩单和 3 封推荐信的接收状态。此前记录的推荐截止日为 2026-12-31，以本人申请系统为准。 |
+| 加拿大 | McGill | [MSc Physics](../physics-master/McGill_MSc_Physics.md) | **已提交** | 已提供 | 已提供 | 核对 2 封推荐信是否收到、材料是否齐全，跟进院系通知。 |
+| 加拿大 | University of Alberta | [MSc Physics](../physics-master/UAlberta_MSc_Physics.md) | **已提交** | 已提供 | 已提供 | 按申请系统核对推荐信要求和材料接收情况，跟进补件、资助及录取通知。 |
+| 加拿大 | McMaster | [MSc Physics and Astronomy](../physics-master/McMaster_MSc_Physics_Astronomy.md) | **已提交** | 已提供 | 未提供 | 核对物理项目的推荐信和补件通知，单独跟进导师及资助消息。 |
+| 加拿大 | McMaster | [Computational Science and Engineering](../ds-master/Canada_McMaster_Computational_Science_Engineering.md) | **已提交** | 已提供 | 未提供 | 核对实际学位及 Thesis／Project 路径，单独跟进 CSE 材料。 |
+| 法国 | Sorbonne Université（索邦） | [Paris Physics Master](../physics-master/Sorbonne_Master_FundamentalPhysics.md) | **已提交** | 无推荐信 | 无推荐信 | 跟进索邦的补件和录取通知。联合项目只记录一次，Paris Cité 不另计。 |
+| 法国 | Institut Polytechnique de Paris（IP Paris） | [M1 Physics](../physics-master/IPParis_Master_Physics_HEP.md) | **已提交** | 已提供 | 已提供 | 按回执核对所选方向、轮次及推荐信接收情况，跟进结果通知。 |
 
 <a id="planned"></a>
 ### 计划申请
 
-2026-12-21，申请人确认计划申请美国 Brown University（布朗大学）的两个硕士项目。
+2026-12-21，申请人确认计划申请美国 Brown University（布朗大学）的两个硕士项目。2026-12-27 新增 USC 两项。
 
 | 申请项目 | 状态 | 下一步 |
 |---|---|---|
 | [Sc.M. in Physics](../physics-master/Brown_ScM_Physics.md) | **计划申请** | 物理项目的推荐信要求有 2 封和 3 封两种说法，先准备 3 位推荐人，再按系统清单确认。 |
 | [Sc.M. in Data-Enabled Computational Engineering and Science（DECES）](../ds-master/USA_Brown_ScM_DECES.md) | **计划申请** | 确定培养路径，准备计算工程文书及 3 封推荐信，单独跟进邀请。 |
+| [USC — MS in Electrical and Computer Engineering - Machine Learning and Data Science](../ds-master/USA_USC_MS_ECE_ML_Data_Science.md) | **计划申请** | **2027-01-15**。优先递交，准备线性系统和数理成绩证据，争取 UCL 导师具体评价独立贡献。 |
+| [USC — MS in Computer Science - Data Science](../ds-master/USA_USC_MS_CS_Data_Science.md) | **计划申请** | **2027-01-15**。递交前按教学大纲核对三门核心课，如 AI、操作系统、数据库等。当前证据不足，录取机会很低。 |
 
 <a id="higgs-research-update-20261102"></a>
 ## Higgs 科研描述更新（2026-11-02）
@@ -108,7 +112,7 @@ Schutz、Liu未入选的公开招生限制及多大天文取消决定仍保留�
 | GRE 与语言考试 | GRE 317 / Q166 已有记录；AW 和日期不完整；英语豁免须按项目确认 | 面向本轮加拿大研究咨询的 CV 暂不列考试项，只写实际语言教育背景 |
 | 旧奖项与设备 | 旧 CV 有 British Physics Olympiad Round 1 Top Gold，无年份；设备操作熟练度没有新证据 | 暂不列奖项和设备清单；可凭证书及实际经历补回 |
 | 电话与住址 | 仅见于 2025 年 CV | 省略旧地址和电话，保留学校与邮箱 |
-| 推荐人 | 姓名、推荐承诺尚未落实 | 不列推荐人或强推荐承诺；不把校外指导写为正式在 Princeton / UCL 任职 |
+| 推荐人 | UCL 导师已推荐 6 项，普林斯顿导师已推荐 4 项，推荐力度未知 | 不列推荐人或强推荐承诺；不把校外指导写为正式在 Princeton / UCL 任职 |
 
 当前待补：按实际阅读填写教授专属段落，并在使用前同步导出附件。成绩单核对按用户要求暂缓。
 

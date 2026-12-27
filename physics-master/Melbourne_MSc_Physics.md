@@ -1,33 +1,24 @@
 # University of Melbourne — Master of Science (Physics)
 
-**2027入学学校记录｜澳大利亚｜核查/访问尝试：2026-10-02**
+**Australia · 2026-12-27 已核 2027 手册与国际申请页，个人资格待核**
 
-本轮状态：**排名已核；课程/招生正文受限，信息未闭环**。申请资格仍以学校对正式成绩、课程及学位的审核为准。
-
-## 项目事实
-
-| 字段 | 官方事实或明确待核事项 |
+| 字段 | 结果 |
 |---|---|
-| Country / 国家 | 澳大利亚（Australia） |
-| University / 大学 | University of Melbourne |
-| Exact program / 学位 | Master of Science (Physics) |
-| Track / 专业方向 | Physics；具体研究方向见研究形式与先修字段 |
-| Master type / 项目类型 | Academic / Research |
-| Duration / 学制 | 旧档2年；当前手册正文受访问限制 |
-| Research / thesis | 旧档含major research project；本轮无法核到当前项目学分、论文及导师规则。 |
-| GPA / academic eligibility | 旧档记录相关本科约65%；官网403/challenge，不能作为此次已核2027资格或概率依据。 Typical admitted GPA未公开/未核；不以最低条件代替典型竞争水平。 |
-| GRE | 当前未核实。 |
-| TOEFL / IELTS / 授课语言 | 当前UofT学位免英语考试条件未核实。 |
-| Prerequisites / 先修 | Physics本科；量子、电磁、统计、实验及数学的具体现行门槛待核。 |
-| References / supervisor | 推荐信、research supervisor和项目选择程序未核实。 |
-| Recommendation required / 是否需要推荐信 | 待核 |
-| Recommendation count / 推荐数量 | 待核 |
-| Recommendation policy / 提交与例外 | 核心课程/entry网页正文访问受限，未核到该Physics MSc推荐信清单。 |
-| Cohort size / 年度规模 | 未公开年度硕士入学规模；不以在读人数、PhD名额或申请量代替。 |
-| Deadline / 主申请与奖学金 | 2027 Start Year (March intake)：30 November 2026；2027 Mid Year (July intake)：31 May 2027。奖学金单独截止日待核。 |
-| Deadline evidence / 时间依据 | 2027批次：用户2026-10-11提供官方How to apply页面原文；本机HTTPS请求仍返回403，未独立读取正文。 |
-| International tuition / 学费 | 2027学费未核实；须使用本人国际学生费率报价。 |
-| Funding / TA / RA | 2027国际学费、奖学金、研究项目是否资助未核实。 |
+| 类型与研究 | Academic / Research，全日制 2 年，Research Project 100 分 |
+| 专业与成绩 | Physics 等相关专业三年级相关课程最佳 50 分学分的 WAM 至少 65% 或等效，须二、三年级量子力学，建议三年级电动力学和统计物理 |
+| 考试 | GRE 未提及。入学前两年内完成全英文授课及考核的本科通常无需另考，须能证明授课与考核语言 |
+| 期限 | 2027 年 7 月入学截止 2027-05-31，3 月迟申至 2027-01-02，启动日待核 |
+| 学费与资助 | 2027 国际生首年估算 AUD 64,640，奖学金及截止、TA/RA 待核 |
+| Match / Difficulty | Medium / Unknown，ML 课题取决于导师容量 |
+| 课程等效 | 核对 PHY356 和 PHY456 的内容、成绩与层级等效 |
+| 导师与推荐 | 提交 Supervisor Form，可能需导师同意，建议提前联系，推荐信待核 |
+| 招生规模 | 规模待核 |
+
+Higgs MLP 与粒子物理计算方向契合，可向 Matthew Dolan 咨询，尚未确认名额。典型录取成绩和最终材料补交时限待核。
+
+- https://handbook.unimelb.edu.au/2027/courses/mc-sciphy/print
+- https://study.unimelb.edu.au/find/courses/graduate/master-of-science-physics/how-to-apply/
+- https://study.unimelb.edu.au/how-to-apply/english-language-requirements/graduate-english-language-requirements
 
 ## 排名及筛选
 
@@ -35,21 +26,7 @@ QS World University Rankings 2027综合 22；QS Physics & Astronomy 2026 57。
 
 最新QS综合或Physics & Astronomy前100已核。
 
-## 个人适配与申请判断
-
-| 维度 | 判断 |
-|---|---|
-| Match | Medium — 学校学科实力高且历史研究项目适合量化物理；当前未能验证具体训练内容，保守Medium。 |
-| Difficulty | Unknown；申请规划判断，非百分比录取率。 |
-| 申请优先级 | 待官网恢复；不直接提交；计算物理：待核 |
-| 当前资格焦点 | 核心课程及2027入口受限，当前资格未闭环。 |
-| 下一步 | 2027 July intake及截止日已有用户提供的官网原文；继续核学术资格、申请启动、offer周期及最终成绩和学位证明补交时限。 |
-
-HY：UofT Physics，CGPA3.0/4.0，GRE General317/Q166，预计2027年6月毕业。MaNGA暗物质晕c–M Bayesian/PyMC与Higgs四轻子统计推断可作为本人研究证据；手稿提交、作者顺序与强推荐按最新背景记录，不将探索性结果包装为已发表成果。CGPA不能代替final-year/last-two-years/major average，English degree不自动代表每校免试。
-
-## 备注与证据边界
-
-本轮尝试的2026 handbook地址未取得课程正文；HTTP200挑战页也不能证明页面地址或招生条款正确。
+## 历史核查记录（以顶部更新为准）
 
 ## 官方来源与本轮访问
 

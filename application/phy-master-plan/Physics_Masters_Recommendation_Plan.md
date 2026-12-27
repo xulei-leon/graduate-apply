@@ -1,12 +1,14 @@
 # 重点物理硕士推荐信使用方案｜2027 入学
 
-> **申请进展（截至 2026-12-21）**　申请人确认 UBC、McGill、Alberta、McMaster、Sorbonne 和 IP Paris 的 **6 项物理硕士申请已提交，待结果**。推荐信邀请、提交及接收情况仍待核，以下额度为原计划。Brown 物理为**计划申请**。McMaster CSE 已提交，另计 1 项，见[申请进展表](../README.md#submissions)。
+> **申请进展（截至 2026-12-27）**　申请人确认 UBC、McGill、Alberta、McMaster、Sorbonne 和 IP Paris 的 **6 项物理硕士申请已提交，待结果**。Brown 物理为**计划申请**。McMaster CSE 已提交，另计 1 项，见[申请进展表](../README.md#submissions)。
+
+> **推荐信进展**　2026-12-27，申请人确认，7 项已提交申请中，UCL 导师提供了 6 封推荐信，普林斯顿大学导师提供了 4 封。索邦物理没有推荐信。McMaster 物理和 CSE 均有 UCL 导师推荐，均无普林斯顿导师推荐。学校收信状态待核。 旧方案中的 B 指 UBC 教授，与 UCL 导师分开记录。剩余额度及后续项目安排待确认。
 
 [12 月 11 日复盘及当时的截止日期核查](../weekly-reviews/2026-12-11.md)
 
 > 科研描述更新：2026-11-02。Higgs 采用[当前在研项目口径](../README.md#higgs-research-update-20261102)；原报告与招生／论文来源核查日期保留，本次未重新核查外部来源。
 
-**更新：2026-11-13，按11-08提交同步Brown替换NYU的重点冲刺安排。** [Overview](Physics_Masters_Overview.md)与[PDF](Physics_Masters_Overview.pdf)现为39所已选、19所重点申请，其中 **8所红色加粗重点冲刺**。本方案按用户指定优先级安排推荐；排期参考[时间表](Physics_Masters_Timeline.md)，招生要求见[本日HTTPS来源记录](audit/recommendation-source-audit-20261009.md)。此处只记录预留额度，实际推荐和缴费情况待核。
+**更新：2026-11-13，按11-08提交同步Brown替换NYU的重点冲刺安排。** [Overview](Physics_Masters_Overview.md)与[PDF](Physics_Masters_Overview.pdf)现为39所已选、19所重点申请，其中 **8所红色加粗重点冲刺**。本方案按用户指定优先级安排推荐；排期参考[时间表](Physics_Masters_Timeline.md)，招生要求见[本日HTTPS来源记录](audit/recommendation-source-audit-20261009.md)。下文保留当时的额度计划，实际推荐情况见页首。
 
 **排期修订：2026-10-10。** 按2027年6月毕业计划，德国项目统一为2027冬季／10月入学；日期沿用时间表2026-10-09已核年度规则，2027批次仍待确认，本次未重新核查官网。
 
