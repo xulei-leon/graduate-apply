@@ -1,5 +1,7 @@
 # 数据科学硕士申请规划
 
+**文书归档（2026-12-28）**　Duke ECE · Machine Learning & AI · Fall 2027 · Statement of Purpose（英文审阅稿，595 词）　[Markdown](Duke_ECE_ML_AI_Statement_of_Purpose_en_review.md) · [Word](Duke_ECE_ML_AI_Statement_of_Purpose_en_review.docx) · [PDF](Duke_ECE_ML_AI_Statement_of_Purpose_en_review.pdf)
+
 **2026-12-27**　[美国五项目分析表](US_ML_Five_20261227.md) · Brown DECES、USC ECE MLDS、USC CS Data Science、Duke ECE ML/AI、UC Irvine ECE。
 
 **申请计划（2026-12-21）**　申请人确认[布朗大学 DECES](../../ds-master/USA_Brown_ScM_DECES.md) 为**计划申请**，与物理项目分开跟进。
