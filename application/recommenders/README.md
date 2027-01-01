@@ -1,6 +1,28 @@
 # 推荐人材料
 
-更新日期：2026-12-27。`recommenders` 为“推荐人”的英文目录名。本目录保存推荐信请求邮件、研究进展邮件及相关准备记录。
+更新日期：2026-12-31。本目录保存推荐信安排、请求邮件、研究进展邮件及相关准备记录。
+
+## Fall 2027 推荐信安排
+
+仅统计本表 7 个项目，每个项目每位推荐人计 1 封。McMaster 两项的 UCL 推荐信已提供，校方收信状态待核。多大两封为计划安排。表内 19 封包含已提供的信件。
+
+| 申请项目 | 截止日期（2027 年） | UCL | 普林斯顿 | 多大 | 中介协调推荐人 | 合计 |
+|---|---|---:|---:|---:|---:|---:|
+| UCI ECE | 1/15 | 1 | 1 | 0 | 1 | 3 |
+| Duke ECE – ML/AI | 1/16 | 1 | 1 | 0 | 1 | 3 |
+| McMaster Physics and Astronomy MSc | 1/31 奖学金优先，4/30 最终 | 1 | 0 | 1 | 0 | 2 |
+| Brown Physics | 2/1 | 1 | 1 | 1 | 0 | 3 |
+| Brown DECES | 2/1 | 1 | 1 | 1 | 0 | 3 |
+| Brown Data Science | 2/1 | 1 | 0 | 1 | 1 | 3 |
+| McMaster CSE MSc | 3/14（Visa） | 1 | 0 | 1 | 0 | 2 |
+| **合计** | | **7** | **4** | **5** | **3** | **19** |
+
+美国项目日期沿用申请人提供的表格。McMaster 两项均需两位推荐人，以下官网核对于 2026-12-31。
+
+- Physics and Astronomy 的研究生院列 1/31 为奖学金充分考虑日，申请审理至 4/30。院系建议国际生于 2/1 前交齐材料，故按较早的 1/31 安排。https://gs.mcmaster.ca/program/physics-and-astronomy/ 和 https://physics.mcmaster.ca/graduate-studies/how-to-apply/
+- Computational Science and Engineering 要求两封学术推荐信。September 2027 全部材料截止日为 Visa 3/14、Domestic 5/14。https://cse.mcmaster.ca/graduate-studies/application-process/
+
+## 推荐人邮件
 
 | 推荐人 | 材料 | 状态 |
 |---|---|---|
