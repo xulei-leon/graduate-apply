@@ -777,7 +777,7 @@ WashU · MA Physics已确认Fall 2027校级统一开窗为2026-09-01；MA截止�
 
 ## NYU计算物理/计算科学复核（2026-10-21）
 
-学校总数及地区、重点标记不变。已复核NYU Physics的32/36-credit路径、六选五核心及最多两门系外课限制；难度更新为Match–Reach（规划判断），课程样例4学期。招生网页本次403，年度12-30及GRE/语言沿原核查日期，2027仍待核。[NYU五项目比较](../application/ds-master-plan/NYU_Computational_Masters_20261021.md)及[单校档案](NYU_MS_Physics.md)已同步。
+学校总数及地区、重点标记不变。已复核NYU Physics的32/36-credit路径、六选五核心及最多两门系外课限制；难度更新为Match–Reach（规划判断），课程样例4学期。招生网页本次403，年度12-30及GRE/语言沿原核查日期，2027仍待核。[NYU五项目比较](../application/ds-master-archive/NYU_Computational_Masters_20261021.md)及[单校档案](NYU_MS_Physics.md)已同步。
 
 NYU专项补核（2026-10-21）：Thesis是Physics MS毕业路线，未见独立招生；未核本科GPA数字线，GSAS研究生阶段3.0不能当入学线。Fall2027按年度规则暂以2026-12-30 17:00ET准备，批次待portal确认。公开申请入口确认同term限一个GSAS项目，所有支持材料同截止。详见[NYU专项记录](NYU_MS_Physics.md)。
 

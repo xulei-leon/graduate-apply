@@ -41,6 +41,6 @@
 4. 中央 How to Apply（200；原国际入口重定向至此；三项目、费用、各系截止规则）：https://gradadm.usc.edu/domestic-students/how-to-apply/
 5. 中央 English Proficiency（200；Spring 2027 起）：https://gradadm.usc.edu/prospective-international-students/english-proficiency/
 6. Country Requirements（200，但本轮未获得 Canada 细项）：https://gradadm.usc.edu/prospective-international-students/country-requirements/
-7. QS 综合及学科官方 XLSX 链接见[总览中的官方来源与政策证据](../application/ds-master-plan/CSDS_Master_Overview.md)。
+7. QS 综合及学科官方 XLSX 链接见[总览中的官方来源与政策证据](../application/ds-master-archive/CSDS_Master_Overview.md)。
 
-比较见[三校四项目总览](../application/ds-master-plan/CSDS_Master_Overview.md)。
+比较见[三校四项目总览](../application/ds-master-archive/CSDS_Master_Overview.md)。

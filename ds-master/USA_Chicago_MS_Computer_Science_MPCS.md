@@ -43,4 +43,4 @@ MaNGA 的 Bayesian 推断及 Higgs 的 MLP / pyhf 工作可以支撑计算能力
 4. QS 2027 综合官方 XLSX：https://insights.qs.com/hubfs/Rankings%20Excel%20Reports/2027%20QS%20World%20University%20Rankings%201.1%20%28For%20qs.com%29.xlsx
 5. QS 2026 学科官方 XLSX：https://assets.foleon.com/eu-central-1/de-uploads-7e3kk3/49580/qs_world_university_rankings_by_subject_2026_-_public_results_v1.2f9796007052.xlsx
 
-比较、关键官方原文与来源记录见[三校四项目总览](../application/ds-master-plan/CSDS_Master_Overview.md)。
+比较、关键官方原文与来源记录见[三校四项目总览](../application/ds-master-archive/CSDS_Master_Overview.md)。

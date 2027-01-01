@@ -12,7 +12,7 @@ Bulletin样例为4学期；导师接收、2027名额、论文课题及资助未�
 
 官方来源：https://bulletins.nyu.edu/graduate/arts-science/programs/physics-ms/ ；https://bulletins.nyu.edu/courses/phys_ga/
 
-[五项目分析：Physics、Scientific Computing、两类Mathematics与Data Science](../application/ds-master-plan/NYU_Computational_Masters_20261021.md)。下方2026-10-02及后续历史补核保留原日期，不能当作2026-10-21招生网页复核成功。
+[五项目分析：Physics、Scientific Computing、两类Mathematics与Data Science](../application/ds-master-archive/NYU_Computational_Masters_20261021.md)。下方2026-10-02及后续历史补核保留原日期，不能当作2026-10-21招生网页复核成功。
 
 ## Physics Thesis招生、GPA与日期专项核查（2026-10-21）
 

@@ -32,11 +32,11 @@ MaNGA 项目的正文、结论和手稿状态保持原样；第三方论文的�
 
 ### 数据科学硕士报告与索引
 
-- [ds-master-plan/Brown_DECES_Outcomes.md](ds-master-plan/Brown_DECES_Outcomes.md)
-- [ds-master-plan/CSDS_Master_Overview.md](ds-master-plan/CSDS_Master_Overview.md)
-- [ds-master-plan/DS_Masters_Global_Survey_20261002.json](ds-master-plan/DS_Masters_Global_Survey_20261002.json)
-- [ds-master-plan/DS_Masters_Global_Survey_20261002.md](ds-master-plan/DS_Masters_Global_Survey_20261002.md)
-- [ds-master-plan/NYU_Computational_Masters_20261021.md](ds-master-plan/NYU_Computational_Masters_20261021.md)
+- [ds-master-archive/Brown_DECES_Outcomes.md](ds-master-archive/Brown_DECES_Outcomes.md)
+- [ds-master-archive/CSDS_Master_Overview.md](ds-master-archive/CSDS_Master_Overview.md)
+- [ds-master-archive/DS_Masters_Global_Survey_20261002.json](ds-master-archive/DS_Masters_Global_Survey_20261002.json)
+- [ds-master-archive/DS_Masters_Global_Survey_20261002.md](ds-master-archive/DS_Masters_Global_Survey_20261002.md)
+- [ds-master-archive/NYU_Computational_Masters_20261021.md](ds-master-archive/NYU_Computational_Masters_20261021.md)
 - [ds-master-plan/README.md](ds-master-plan/README.md)
 
 ### 物理硕士文书、套磁信与背景说明
@@ -99,7 +99,7 @@ MaNGA 项目的正文、结论和手稿状态保持原样；第三方论文的�
 - [phy-master-plan/03-alberta/SoP-Hongyi Xu-Alberta.docx](phy-master-plan/03-alberta/SoP-Hongyi%20Xu-Alberta.docx)
 - [phy-master-plan/04-mcmaster/Statement of Interest-Hongyi Xu-McMaster physics.docx](phy-master-plan/04-mcmaster/Statement%20of%20Interest-Hongyi%20Xu-McMaster%20physics.docx)
 - [phy-master-plan/Physics_Masters_Overview.pdf](phy-master-plan/Physics_Masters_Overview.pdf)
-- [ds-master-plan/DS_Masters_Global_Survey_20261002.pdf](ds-master-plan/DS_Masters_Global_Survey_20261002.pdf)
+- [ds-master-archive/DS_Masters_Global_Survey_20261002.pdf](ds-master-archive/DS_Masters_Global_Survey_20261002.pdf)
 
 ## 核验与使用限制
 

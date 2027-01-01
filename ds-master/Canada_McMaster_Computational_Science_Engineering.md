@@ -57,7 +57,7 @@
 5. 页面所链 MEng Calendar；未读取完整要求：https://academiccalendars.romcmaster.ca/preview_program.php?catoid=64&poid=32701
 6. 申请入口；HTTPS 可读正文未显示 CSE 各批次开放／截止日期：https://applygrad.mcmaster.ca/portal/start_your_app
 
-Last-verified / Last-attempted：2026-10-19，分别适用于已取得正文的字段和访问受限项。完整比较见[CS / DS与计算科学项目总览](../application/ds-master-plan/CSDS_Master_Overview.md)。
+Last-verified / Last-attempted：2026-10-19，分别适用于已取得正文的字段和访问受限项。完整比较见[CS / DS与计算科学项目总览](../application/ds-master-archive/CSDS_Master_Overview.md)。
 
 
 ### 申请材料进展（2026-11-20，仅本地文件核对）

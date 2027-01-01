@@ -50,4 +50,4 @@
 
 已成功读取的页面支持上述具体事实。Data Science招生站403或TLS失败，2027缺项保留待核；其他共用年度规则仍须核对2027 portal，不以HTTP200推定个人资格。
 
-[NYU五项目分析](../application/ds-master-plan/NYU_Computational_Masters_20261021.md) · [目录索引](README.md)
+[NYU五项目分析](../application/ds-master-archive/NYU_Computational_Masters_20261021.md) · [目录索引](README.md)

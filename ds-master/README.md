@@ -4,19 +4,19 @@
 
 本目录存放每个DS / Analytics / Applied Statistics / ML及用户指定CS转专业、计算科学硕士项目的独立档案，并按地区维护索引，与 `physics-master/` 的项目档案组织方式一致。综合调研和申请策略见 [申请规划目录](../application/ds-master-plan/README.md)。
 
-2026-10-02全球调研：**50项 / 9地区 / 美国15所，其他地区各最多5项**。完整报告：[中文Markdown](../application/ds-master-plan/DS_Masters_Global_Survey_20261002.md)。美国决策速查：[15所分层推荐](../application/ds-master-plan/USA_DS_Masters_15_20261002.md)。PDF位于申请规划目录，文件名同报告。
+2026-10-02全球调研：**50项 / 9地区 / 美国15所，其他地区各最多5项**。完整报告：[中文Markdown](../application/ds-master-archive/DS_Masters_Global_Survey_20261002.md)。美国决策速查：[15所分层推荐](../application/ds-master-archive/USA_DS_Masters_15_20261002.md)。PDF位于申请规划目录，文件名同报告。
 
-2026-10-19美国扩展档案共**7份 / 5校 / 1项停招**，下方单列索引；新增加拿大McMaster CSE档案1份；Chicago、USC两项、Brown及McMaster集中见[四校五项目总览](../application/ds-master-plan/CSDS_Master_Overview.md)。2026-10-21新增NYU计算科学及相邻硕士4份（Scientific Computing、GSAS Mathematics、Tandon Mathematical Sciences、Data Science）。2026-12-27新增USC CS Data Science、墨大 IT（AI）。当前共**64份项目研究档案 / 9地区**：美国27份、20所不同大学，加拿大6份，其他地区31份；不是64项有效申请。原全球池50项及其PDF/JSON保留原快照口径。独立档案不因总览缩减而删除，排名及资格仍以各项记录为准。
+2026-10-19美国扩展档案共**7份 / 5校 / 1项停招**，下方单列索引；新增加拿大McMaster CSE档案1份；Chicago、USC两项、Brown及McMaster集中见[四校五项目总览](../application/ds-master-archive/CSDS_Master_Overview.md)。2026-10-21新增NYU计算科学及相邻硕士4份（Scientific Computing、GSAS Mathematics、Tandon Mathematical Sciences、Data Science）。2026-12-27新增USC CS Data Science、墨大 IT（AI）。当前共**64份项目研究档案 / 9地区**：美国27份、20所不同大学，加拿大6份，其他地区31份；不是64项有效申请。原全球池50项及其PDF/JSON保留原快照口径。独立档案不因总览缩减而删除，排名及资格仍以各项记录为准。
 
 本轮为官方事实与强项目候选池，非加拿大最新排名门槛已逐项核对；2027未公布/未读取字段和个人资格仍有未闭合项，不将候选记录标成全部Verified。美国按背景可行性筛选；其他地区按综合课程/研究/项目实力选择前列候选，非官方国内名次。
 
-历史策略：[加拿大DS、分析与相邻硕士扩展](../application/ds-master-plan/Canada_Data_Science_Masters.md)，不计本次五项；[EXAMPLE_UBC_MDS.md](../application/ds-master-plan/EXAMPLE_UBC_MDS.md)为模板，不计入目标。
+历史策略：[加拿大DS、分析与相邻硕士扩展](../application/ds-master-archive/Canada_Data_Science_Masters.md)，不计本次五项；[EXAMPLE_UBC_MDS.md](../application/ds-master-archive/EXAMPLE_UBC_MDS.md)为模板，不计入目标。
 
 Match评价方法匹配；Difficulty评价规划难度，不是保证。High不等于高录取率。
 
 ## NYU计算科学及相邻项目扩展（2026-10-21，4份／1校）
 
-与既有Physics MS合并见[五项目分析](../application/ds-master-plan/NYU_Computational_Masters_20261021.md)。四项均为United States of America、New York University；QS2027综合58已直接读取官方XLSX，满足筛选。档案均In progress，不代表2027资格已确认；人数及2027完整费用均待核。官方4学期均为样例，不作学制保证。
+与既有Physics MS合并见[五项目分析](../application/ds-master-archive/NYU_Computational_Masters_20261021.md)。四项均为United States of America、New York University；QS2027综合58已直接读取官方XLSX，满足筛选。档案均In progress，不代表2027资格已确认；人数及2027完整费用均待核。官方4学期均为样例，不作学制保证。
 
 | 档案 / 项目 | 类型 / 学制 / 研究 | GPA / 先修 | GRE / 语言 / 推荐 | 名额 | 截止 / 资助 | Match / Difficulty | 官方来源 / 日期 / 状态 |
 |---|---|---|---|---|---|---|---|
@@ -27,7 +27,7 @@ Match评价方法匹配；Difficulty评价规划难度，不是保证。High不�
 
 ## 用户指定美国扩展项目（截至2026-12-27，8份／5校）
 
-先建立各项目档案，再同步本表。Chicago、USC两项、Brown及加拿大McMaster的比较、官方来源与访问限制已合并至[四校五项目总览](../application/ds-master-plan/CSDS_Master_Overview.md)；本表八项的完整项目事实仍见各自档案。以下不并入原美国15校快照。全部Country为United States；未知人数、2027未公布费用或核心资格不会因建档而变为已确认。
+先建立各项目档案，再同步本表。Chicago、USC两项、Brown及加拿大McMaster的比较、官方来源与访问限制已合并至[四校五项目总览](../application/ds-master-archive/CSDS_Master_Overview.md)；本表八项的完整项目事实仍见各自档案。以下不并入原美国15校快照。全部Country为United States；未知人数、2027未公布费用或核心资格不会因建档而变为已确认。
 
 | 档案 / 项目 | 类型 / 学制 / 研究 | GPA / 先修 | GRE / 语言 / 推荐 | 名额 | 截止 / 资助 | Match / Difficulty | 官方来源 / 日期 / 状态 |
 |---|---|---|---|---|---|---|---|

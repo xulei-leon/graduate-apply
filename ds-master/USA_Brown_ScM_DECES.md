@@ -53,12 +53,12 @@
 
 1. 项目、GPA、GRE、语言、推荐、路径及截止：https://graduateprograms.brown.edu/graduate-program/data-enabled-computational-engineering-and-science-scm
 2. 2026–2027 学费及计算假设：https://sfs.brown.edu/tuition-and-fees/graduate
-3. QS 原始链接及页顶/详细表差异见[总览中的官方来源与政策证据](../application/ds-master-plan/CSDS_Master_Overview.md)。
+3. QS 原始链接及页顶/详细表差异见[总览中的官方来源与政策证据](../application/ds-master-archive/CSDS_Master_Overview.md)。
 4. 年度 September 1 开放日、完整审议及余位滚动规则：https://computational.engineering.brown.edu/admission
 5. 截止规则交叉核对：https://computational.engineering.brown.edu/frequently-asked-questions
 6. 校级截止表：https://masters.brown.edu/admissions/tuition-aid/deadlines-credits
 7. 公开申请入口；登录后 Fall 2027 状态未核：https://apply.professional.brown.edu/portal/app-management
 
-完整比较见[四校五项目总览](../application/ds-master-plan/CSDS_Master_Overview.md)。
+完整比较见[四校五项目总览](../application/ds-master-archive/CSDS_Master_Overview.md)。
 
-培养设置、官方校友去向及就业／读博分析见[Brown DECES：培养设置与毕业去向](../application/ds-master-plan/Brown_DECES_Outcomes.md)。
+培养设置、官方校友去向及就业／读博分析见[Brown DECES：培养设置与毕业去向](../application/ds-master-archive/Brown_DECES_Outcomes.md)。
