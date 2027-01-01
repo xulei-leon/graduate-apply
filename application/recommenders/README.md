@@ -1,14 +1,14 @@
 # 推荐人材料
 
-更新日期：2026-12-31。本目录保存推荐信安排、请求邮件、研究进展邮件及相关准备记录。
+更新日期：2027-01-01。本目录保存推荐信安排、请求邮件、研究进展邮件及相关准备记录。
 
 ## Fall 2027 推荐信安排
 
 仅统计本表 7 个项目，每个项目每位推荐人计 1 封。McMaster 两项的 UCL 推荐信已提供，校方收信状态待核。多大两封为计划安排。表内 19 封包含已提供的信件。
 
-| 申请项目 | 截止日期（2027 年） | UCL | 普林斯顿 | 多大 | 中介协调推荐人 | 合计 |
+| 申请项目 | 截止日期（2027 年） | UCL | 普林斯顿 | 多大 | 中介推荐信 | 合计 |
 |---|---|---:|---:|---:|---:|---:|
-| UCI ECE | 1/15 | 1 | 1 | 0 | 1 | 3 |
+| UCI ECE | 1/15 17:00 PST 优先（含支持材料），1/31 最终 | 1 | 1 | 0 | 1 | 3 |
 | Duke ECE – ML/AI | 1/16 | 1 | 1 | 0 | 1 | 3 |
 | McMaster Physics and Astronomy MSc | 1/31 奖学金优先，4/30 最终 | 1 | 0 | 1 | 0 | 2 |
 | Brown Physics | 2/1 | 1 | 1 | 1 | 0 | 3 |
@@ -17,7 +17,9 @@
 | McMaster CSE MSc | 3/14（Visa） | 1 | 0 | 1 | 0 | 2 |
 | **合计** | | **7** | **4** | **5** | **3** | **19** |
 
-美国项目日期沿用申请人提供的表格。McMaster 两项均需两位推荐人，以下官网核对于 2026-12-31。
+2027-01-01 直接 HTTPS 补核：[UCI](https://engineering.uci.edu/dept/eecs/graduate/deadlines.php)明确 Fall 2027 优先截止 1/15 17:00 PST（北京时间 1/16 09:00），含全部支持材料及电子推荐信；[Duke](https://gradschool.duke.edu/academics/programs-degrees/electrical-and-computer-engineering-ms/)明确 2027-01-16 前提交保证审理、之后至 02-25 按余位，未列精确时刻。Brown 三项的 02-01 为官网 Fall 年度节点，2027 系统批次仍待核；Physics 校级 3 封／院系 2 封冲突保留，仍按 3 位准备。McMaster 日期本轮复核与 12-31 记录一致。
+
+本表覆盖两项已提交 McMaster 和五项待申请美国项目；USC 未列推荐安排不等于取消申请。McMaster 两封多大信仍为计划；其余五项美国申请共 15 封安排尚无逐项邀请／提交／学校 received 记录。以上 19 封与已提交七项申请的 UCL 6 封／普林斯顿 4 封部分重叠，不能相加为全局总量。执行优先级与证据见[本周复盘](../weekly-reviews/2027-01-01.md)。
 
 - Physics and Astronomy 的研究生院列 1/31 为奖学金充分考虑日，申请审理至 4/30。院系建议国际生于 2/1 前交齐材料，故按较早的 1/31 安排。https://gs.mcmaster.ca/program/physics-and-astronomy/ 和 https://physics.mcmaster.ca/graduate-studies/how-to-apply/
 - Computational Science and Engineering 要求两封学术推荐信。September 2027 全部材料截止日为 Visa 3/14、Domestic 5/14。https://cse.mcmaster.ca/graduate-studies/application-process/

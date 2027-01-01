@@ -3,11 +3,11 @@
 <a id="submissions"></a>
 ## 2027 入学硕士申请进展
 
-截至 2026-12-21，**6 所学校的 7 项申请已提交，待结果**。其中加拿大 5 项、法国 2 项，按专业分为物理 6 项、计算科学 1 项。截至 2026-12-27 另计划申请[Brown 与 USC 共 4 项](#planned)。
+截至 2026-12-21，**6 所学校的 7 项申请已提交，待结果**。其中加拿大 5 项、法国 2 项，按专业分为物理 6 项、计算科学 1 项。2027-01-01 对账另有 [7 项计划／准备记录](#planned)：UCI、Duke、Brown 三项及 USC 两项；USC 是否继续投入待确认。[本周复盘与下一周安排](weekly-reviews/2027-01-01.md)。
 
 申请人于 12 月 20 日确认首批 6 项，12 月 21 日补充确认 University of Alberta 物理硕士。确认日期不代表实际提交日。各项提交日期、回执编号及材料接收情况尚未登记。
 
-2026-12-27，申请人确认，7 项已提交申请中，UCL 导师提供了 6 封推荐信，普林斯顿大学导师提供了 4 封。索邦物理没有推荐信。McMaster 物理和 CSE 均有 UCL 导师推荐，均无普林斯顿导师推荐。学校收信状态待核。 Brown 和 USC 的 4 项计划申请另行确认推荐安排。
+2026-12-27，申请人确认，7 项已提交申请中，UCL 导师提供了 6 封推荐信，普林斯顿大学导师提供了 4 封。索邦物理没有推荐信。McMaster 物理和 CSE 均有 UCL 导师推荐，均无普林斯顿导师推荐。学校收信状态待核。现行[七项目推荐安排](recommenders/README.md)包含上述 McMaster 两项及五项待申请美国项目，不能与历史提供量简单相加。
 
 | 地区 | 学校 | 申请项目 | 申请状态 | UCL 导师 | 普林斯顿导师 | 后续跟进 |
 |---|---|---|---|---|---|---|
@@ -22,14 +22,17 @@
 <a id="planned"></a>
 ### 计划申请
 
-2026-12-21，申请人确认计划申请美国 Brown University（布朗大学）的两个硕士项目。2026-12-27 新增 USC 两项。
+2027-01-01 按当前材料目录、推荐表及独立档案对账：现行推荐表覆盖 UCI、Duke 和 Brown 三项；USC 两项沿 12-27 计划保留，是否继续投入待确认。新材料目录的“6 校 7 项”包含已提交的 McMaster CSE 和已获条件录取的 Sydney MCS，且未列 Brown Physics 与 USC CS–DS，不能用目录数量代替待申请数量。未见以下项目的新增递交回执。
 
 | 申请项目 | 状态 | 下一步 |
 |---|---|---|
+| [UCI — MS in Electrical and Computer Engineering](ds-master-plan/05-UCI-ECE/UCI_ECE.md) | **准备中**（已列推荐安排） | Fall 2027 优先 **01-15 17:00 PST＝北京时间 01-16 09:00**，包括支持材料与推荐；最终 01-31。核 Physics 跨专业资格、在读英语豁免并准备 SOP／Personal History。 |
+| [Duke — MS in ECE, Machine Learning & AI](ds-master-plan/01-Duke-ECE-MLAI/Duke_ECE_ML_AI.md) | **准备中**（已列推荐安排） | **2027-01-16** 前提交保证审理，之后至 02-25 按余位；SOP、个人经历与五道补充题已有中英文稿，仍须最终核对并完成视频、3 封推荐。 |
 | [Sc.M. in Physics](../physics-master/Brown_ScM_Physics.md) | **计划申请** | 物理项目的推荐信要求有 2 封和 3 封两种说法，先准备 3 位推荐人，再按系统清单确认。 |
 | [Sc.M. in Data-Enabled Computational Engineering and Science（DECES）](../ds-master/USA_Brown_ScM_DECES.md) | **计划申请** | 确定培养路径，准备计算工程文书及 3 封推荐信，单独跟进邀请。 |
-| [USC — MS in Electrical and Computer Engineering - Machine Learning and Data Science](../ds-master/USA_USC_MS_ECE_ML_Data_Science.md) | **计划申请** | **2027-01-15**。优先递交，准备线性系统和数理成绩证据，争取 UCL 导师具体评价独立贡献。 |
-| [USC — MS in Computer Science - Data Science](../ds-master/USA_USC_MS_CS_Data_Science.md) | **计划申请** | **2027-01-15**。递交前按教学大纲核对三门核心课，如 AI、操作系统、数据库等。当前证据不足，录取机会很低。 |
+| [Master of Science in Data Science](ds-master-plan/03-Brown-DS/Brown_Data_Science.md) | **准备中**（已列推荐安排） | Fall 年度 **02-01**；3 封推荐、两道各 250 词项目短答与视频，另按本人系统核通用短文及先修填写项。 |
+| [USC — MS in Electrical and Computer Engineering - Machine Learning and Data Science](../ds-master/USA_USC_MS_ECE_ML_Data_Science.md) | **12-27 计划保留，是否继续投入待确认** | 既有 **2027-01-15** 节点，本轮项目页 403 未重核。推荐表已移除 USC，材料目录仍保留 ECE；不据此推定已取消申请。 |
+| [USC — MS in Computer Science - Data Science](../ds-master/USA_USC_MS_CS_Data_Science.md) | **12-27 计划保留，是否继续投入待确认** | 既有 **2027-01-15** 节点。未列入新材料目录；三门核心 CS 课程证据不足，先确认资格与继续投入的决定，不擅自取消。 |
 
 <a id="higgs-research-update-20261102"></a>
 ## Higgs 科研描述更新（2026-11-02）

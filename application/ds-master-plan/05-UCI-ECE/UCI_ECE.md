@@ -75,3 +75,7 @@ Yanning Shen 的方向含机器学习、网络科学与统计信号处理。Glen
 - 成像  https://engineering.uci.edu/directory/healey_glenn.php
 - 资助说明  https://engineering.uci.edu/dept/eecs/graduate/financial-aid.php
 - QS 2026 学科  https://assets.foleon.com/eu-central-1/de-uploads-7e3kk3/49580/qs_world_university_rankings_by_subject_2026_-_public_results_v1.2f9796007052.xlsx
+
+## 截止字段复核（2027-01-01）
+
+直接 HTTPS 读取[官方 Fall 2027 截止页](https://engineering.uci.edu/dept/eecs/graduate/deadlines.php)：优先截止为 **2027-01-15 17:00 PST（北京时间 2027-01-16 09:00）**，费用、申请及全部支持材料／分数须到齐，包含电子推荐信。其后可提交至 01-31；该页没有另列最终日的精确时刻。只核截止字段，不代表跨专业资格、在读英语豁免或材料齐全已确认。[本周安排](../../weekly-reviews/2027-01-01.md)。

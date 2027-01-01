@@ -1,5 +1,7 @@
 # Data Science Master Applications
 
+> **本周对账（2027-01-01）**　[周复盘与安排](../application/weekly-reviews/2027-01-01.md)：64 份研究档案与 64 个独立索引链接一致；0 Verified。USC 两项现以“计划申请”记录，Melbourne 两项资格待核，不再沿用旧 62 份统计。研究档案数、新材料目录的 6 校 7 项、实际申请状态分别统计；[当前材料清单](../application/ds-master-plan/README.md)。
+
 ## Scope
 
 本目录存放每个DS / Analytics / Applied Statistics / ML及用户指定CS转专业、计算科学硕士项目的独立档案，并按地区维护索引，与 `physics-master/` 的项目档案组织方式一致。综合调研和申请策略见 [申请规划目录](../application/ds-master-plan/README.md)。

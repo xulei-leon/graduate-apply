@@ -289,3 +289,7 @@ ScM项目、院系及公开入口可读，Fall列未标2027年份的02-01优先�
 - https://apply.professional.brown.edu/portal/app-management
 
 逐项证据见[本轮核查记录](../application/phy-master-plan/audit/application-opening-source-audit-20261124.md)。
+
+## 日期与推荐字段复核（2027-01-01）
+
+直接 HTTPS 读取[校级项目页](https://graduateprograms.brown.edu/graduate-program/physics-scm)与[院系页](https://physics.brown.edu/academics/graduate/masters-degree-program)：Fall 02-01 优先／04-01 最终仍未标入学年份；校级要求 3 封、院系要求 2 封的冲突仍在。现行推荐安排保留 UCL、普林斯顿、多大三位，实际封数按本人系统确认；不能把推荐安排视为已邀请或 received。校级 personal statement 为 1000–1500 词。只复核所列字段，其他资格及周期边界不变。[本周复盘](../application/weekly-reviews/2027-01-01.md)。

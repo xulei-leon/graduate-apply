@@ -42,3 +42,7 @@
 - 课程  https://computational.engineering.brown.edu/courses
 - 费用  https://sfs.brown.edu/tuition-and-fees/graduate
 - QS 2027 综合  https://insights.qs.com/hubfs/Rankings%20Excel%20Reports/2027%20QS%20World%20University%20Rankings%201.1%20%28For%20qs.com%29.xlsx
+
+## 招生字段复核（2027-01-01）
+
+直接 HTTPS 读取 https://computational.engineering.brown.edu/admission ：仍为 02-01 充分考虑、之后按余位滚动至 04-01，05-01 仅限 Brown 本校 fifth-year；页面未明确 Fall 2027 年份。3 封推荐，GRE recommended；Physical Sciences 可申请，GPA≥3.4 是 strongest preference。保持 02-01 准备目标，2027 系统、本人英语豁免与推荐到账仍待核；不把偏好当硬性最低线。[本周安排](../../weekly-reviews/2027-01-01.md)。

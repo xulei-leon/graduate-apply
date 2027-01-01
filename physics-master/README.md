@@ -1,5 +1,7 @@
 # Physics Master — 2027六国学校索引
 
+> **本周执行复盘（2027-01-01）**　[本周进展与下一周安排](../application/weekly-reviews/2027-01-01.md)：39 校／19 优先／8 冲刺，6 项物理已提交，McMaster CSE 另计 1 项。当前先核已提交材料接收状态，再准备 Brown Physics；校级 3 封／院系 2 封冲突仍在，按 3 位准备。旧日期核查段保留原日期。
+
 > **申请进展（截至 2026-12-21）**　申请人确认 UBC、McGill、Alberta、McMaster、Sorbonne 和 IP Paris 的 **6 项物理硕士申请已提交，待结果**。Brown 物理为**计划申请**。McMaster CSE 已提交，另计 1 项，见[申请进展表](../application/README.md#submissions)。
 
 法国五校国际生数据：[2020—2025 五年统计与证据](../application/phy-master-plan/20-france/Five_Universities_Physics_Master_International_2020_2025.md)。四校有连续五年 SISE 国际流动物理硕士主要注册数；IP Paris 有官方国际生占比范围，未核逐年人数。国际新生、申请、offer 和录取率序列未核实。General Physics 的 2026—2027 项目总容量为 35，非国际专属配额；不改变学校数量。**Last-verified：2026-10-07。**
@@ -765,7 +767,7 @@ WashU · MA Physics已确认Fall 2027校级统一开窗为2026-09-01；MA截止�
 
 ## 当前对账状态（2026-10-17）
 
-39所学校档案与本页39个学校行均存在且无重复；地区合计12＋2＋10＋5＋5＋5＝39。当前优先19所、其中冲刺8所，UBC标记与总览及推荐信方案同步；加拿大优先数为6。以上取代旧18／7统计，历史段落保留原日期。ANU条件录取及2027-07-26开学见[个人offer档案](../offers/ANU.md)；Sydney MCS另计offer、不增计物理项目。[最新周复盘](../application/weekly-reviews/2026-12-11.md)。
+39所学校档案与本页39个学校行均存在且无重复；地区合计12＋2＋10＋5＋5＋5＝39。当前优先19所、其中冲刺8所，UBC标记与总览及推荐信方案同步；加拿大优先数为6。以上取代旧18／7统计，历史段落保留原日期。ANU条件录取及2027-07-26开学见[个人offer档案](../offers/ANU.md)；Sydney MCS另计offer、不增计物理项目。[最新周复盘](../application/weekly-reviews/2027-01-01.md)。
 
 ## 2027申请启动复核（2026-10-16）
 

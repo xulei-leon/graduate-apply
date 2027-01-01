@@ -44,3 +44,9 @@ ML/AI 方向允许 MS 走论文路线，最多两段各 3 学分研究及论文�
 - ML方向  https://ece.duke.edu/academics/masters/machine-learning-ai/
 - 录取  https://gradschool.duke.edu/about/statistics/electrical-and-computer-engineering-master-s-admissions-and-enrollment-statistics/
 - QS 2026 学科  https://assets.foleon.com/eu-central-1/de-uploads-7e3kk3/49580/qs_world_university_rankings_by_subject_2026_-_public_results_v1.2f9796007052.xlsx
+
+## 日期与材料字段复核（2027-01-01）
+
+直接 HTTPS 读取上述 Graduate School 项目页，明确 **2027-01-16 前提交保证审理，其后至 2027-02-25 按余位审理**；3 封推荐、SOP、简历及录制视频，五道 ECE Supplemental Questions 与现有草稿主题一致。该页未给精确截止时刻／时区，仍须按本人 portal 核对。只复核这些字段，不将整份档案或本人材料状态记为 Verified。
+
+当前材料：[SOP](Duke_ECE_ML_AI_Statement_of_Purpose_en.md)、[Life Experiences](Duke_ECE_Life_Experiences_en.md)、[五道补充题](Duke_ECE_Supplemental_Questions_en.md)均已有中英文稿，尚须定稿、核 portal 篇幅及视频／推荐执行状态。[本周安排](../../weekly-reviews/2027-01-01.md)。
